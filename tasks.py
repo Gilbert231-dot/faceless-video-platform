@@ -19,7 +19,9 @@ from video_compile import (compile_video, get_duration, EXTRACT_FACTOR,
                            FOOTAGE_MODE)
 from reddit_fetcher import get_reddit_story_with_fallback
 from script_gen import generate_story_script, adapt_reddit_story
-from config import FAST_MODE, DEBUG_MODE, USE_CAPTIONS, VOICE_SPEED, platform_tags
+from config import (FAST_MODE, DEBUG_MODE, USE_CAPTIONS, VOICE_SPEED, platform_tags,
+                    AUTOMATION_PAUSED, automation_pause_reason,
+                    require_automation_active)
 
 # ElevenLabs Voice IDs
 MALE_VOICE_ID = "loZFKb410q0XFUiYDx8U"  # Custom Gen Z voice
@@ -305,7 +307,12 @@ def generate_single_video(title, script, part_label=None, topic=None,
                           include_title_in_script=True, subreddit=None,
                           voice_id=None, intro_frame=None):
     """Generate a single video with proper Part 1/Part 2 voiceover handling."""
-    
+
+    # THE SPEND CHOKE POINT: this is the first thing every render path (the
+    # Reddit task, the batch task, the fallback task) calls, and the voiceover
+    # below is where ElevenLabs money is actually spent. Refuse here.
+    require_automation_active()
+
     # Build the script with proper Part handling
     if part_label == "Part 2":
         full_script = f"{part_label}. {title}. {script}"
@@ -398,6 +405,9 @@ def generate_single_video(title, script, part_label=None, topic=None,
 @app.task
 def generate_video_from_reddit(subreddit=None, mark_used=True, force_real=False):
     """Generate a video using real Reddit stories from your local data."""
+    if AUTOMATION_PAUSED:
+        print("\u23f8\ufe0f " + automation_pause_reason())
+        return {"status": "paused", "detail": automation_pause_reason()}
     try:
         if DEBUG_MODE:
             print("\n🔬 DEBUG MODE ACTIVE")
@@ -804,6 +814,10 @@ def generate_video_from_reddit(subreddit=None, mark_used=True, force_real=False)
 @app.task
 def generate_videos_batch(subreddit=None, count=5, force_real=False):
     """Generate multiple videos in one go."""
+    if AUTOMATION_PAUSED:
+        print("\u23f8\ufe0f " + automation_pause_reason())
+        return {"status": "paused", "detail": automation_pause_reason(),
+                "total_attempted": 0, "total_generated": 0, "results": []}
     print(f"\n📦 BATCH GENERATION: {count} videos")
     print(f"   Debug mode: {'ON (stories safe)' if DEBUG_MODE else 'OFF (stories consumed)'}")
     print(f"   Captions: {'ON' if USE_CAPTIONS else 'OFF'}")
@@ -842,6 +856,9 @@ def generate_videos_batch(subreddit=None, count=5, force_real=False):
 @app.task
 def generate_video(topic=None, subreddit=None, use_reddit=False):
     """Original task - kept for compatibility."""
+    if AUTOMATION_PAUSED:
+        print("\u23f8\ufe0f " + automation_pause_reason())
+        return {"status": "paused", "detail": automation_pause_reason()}
     try:
         if use_reddit:
             used_subreddit, title, raw_story = get_reddit_story_with_fallback()

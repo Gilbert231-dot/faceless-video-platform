@@ -111,21 +111,28 @@ Optional but recommended — automatic refresh-token rotation (see Part 4):
 ## Part 2 — Pause / Play the whole automation
 
 The most common reason to pause is running low on ElevenLabs credits. There is
-a kill switch for the **entire** pipeline (generation + YouTube + TikTok):
+a kill switch for the **entire** pipeline (generation + YouTube + TikTok), and it
+is the **same single file** for the cloud runs and for anything on your laptop:
 
-- **⏸️ PAUSE:** in the repo (GitHub web UI) click **Add file → Create new
-  file**, name it exactly **`AUTOMATION_PAUSED`** (any content, e.g. a dash),
-  and commit.
-- **▶️ RESUME:** open `AUTOMATION_PAUSED` and delete it (click the file →
-  the trash icon → commit).
+- **⏸️ PAUSE:** create a file named exactly **`AUTOMATION_PAUSED`** at the repo
+  root (GitHub web UI: **Add file → Create new file**, any content; locally:
+  just drop the file in `faceless-video-platform/`), and commit.
+- **▶️ RESUME:** delete `AUTOMATION_PAUSED` (GitHub: click the file → the trash
+  icon → commit; locally: delete the file).
 
-When paused:
-- The daily cron still fires (its expression is due 01:00 UTC, though GitHub's
-  best-effort scheduler actually starts it around 05:30 UTC), but the **generate
-  job is skipped** — zero ElevenLabs credits spent, zero stories consumed,
-  nothing posted.
-- The run shows green in Actions with "generate skipped" and a message saying
-  it's paused.
+What it stops:
+- **CI** — the daily cron still fires (its expression is due 01:00 UTC, though
+  GitHub's best-effort scheduler actually starts it around 05:30 UTC), but the
+  **generate job is skipped** — zero ElevenLabs credits spent, zero stories
+  consumed, nothing posted. The run shows green with "generate skipped".
+- **Local** — `tasks.py`, `main.py`, `voiceover.py` and `narrate_story.py` all
+  refuse to render (they read the same file via `config.py`), so a Celery/uvicorn
+  run on the laptop cannot spend credits behind the switch either. They return a
+  `status: "paused"` result / raise `AutomationPaused` instead of generating.
+
+One-off override (without deleting the file): set `AUTOMATION_PAUSED=false` in
+the environment, e.g. `AUTOMATION_PAUSED=false python narrate_story.py ...`,
+to allow a single deliberate render while the switch stays on for everything else.
 
 Fastest emergency stop (if you don't want to touch files): set
 `ELEVENLABS_API_KEY` to any invalid value in Settings → Secrets — the very

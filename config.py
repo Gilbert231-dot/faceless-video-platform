@@ -163,6 +163,61 @@ GAMEPLAY_LIBRARY = os.path.join(PROJECT_ROOT, "gameplay_library")
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 os.makedirs(GAMEPLAY_LIBRARY, exist_ok=True)
 
+# ===========================
+# AUTOMATION PAUSE SWITCH
+# ===========================
+# ONE kill switch for the whole pipeline, honoured in BOTH places:
+#   * CI     - generate_video.yml / performance.yml skip their jobs when the
+#              file exists at the repo root (that part always worked).
+#   * LOCAL  - tasks.py, main.py, voiceover.py and narrate_story.py refuse to
+#              render (and so never spend ElevenLabs credits or consume a
+#              story) when the same switch is on. This is the part that used
+#              to be missing: a Celery/uvicorn run on the laptop sailed past
+#              the workflow's check and billed ElevenLabs anyway.
+#
+# The switch is ON when either is true:
+#   * a file named AUTOMATION_PAUSED exists at the repo root (what CI checks),
+#   * or env AUTOMATION_PAUSED is truthy (1/true/yes/on).
+# An explicit env AUTOMATION_PAUSED=0/false resumes even with the file present,
+# so a deliberate one-off (e.g. auditioning one voice in narrate_story.py)
+# does not require deleting the file.
+REPO_ROOT = os.path.dirname(os.path.abspath(__file__))
+AUTOMATION_PAUSED_FILE = os.path.join(REPO_ROOT, "AUTOMATION_PAUSED")
+
+_env_pause = os.getenv("AUTOMATION_PAUSED")
+if _env_pause is not None:
+    AUTOMATION_PAUSED = _env_pause.strip().lower() in ("1", "true", "yes", "on")
+    AUTOMATION_PAUSE_SOURCE = "the AUTOMATION_PAUSED environment variable"
+else:
+    AUTOMATION_PAUSED = os.path.exists(AUTOMATION_PAUSED_FILE)
+    AUTOMATION_PAUSE_SOURCE = f"the file {AUTOMATION_PAUSED_FILE}"
+
+
+class AutomationPaused(RuntimeError):
+    """Raised when video generation is attempted with the pause switch on."""
+
+
+def automation_pause_reason() -> str:
+    """A one-line, actionable explanation of why generation is paused."""
+    if _env_pause is not None and AUTOMATION_PAUSED:
+        resume = "Unset AUTOMATION_PAUSED (or set it to false) to resume."
+    else:
+        resume = ("Delete the AUTOMATION_PAUSED file (or set AUTOMATION_PAUSED=false) "
+                  "to resume.")
+    return (f"Automation is PAUSED ({AUTOMATION_PAUSE_SOURCE} is in place) - "
+            "no video is generated, so no ElevenLabs credits are spent and no "
+            f"story is consumed. {resume}")
+
+
+def require_automation_active() -> None:
+    """Raise AutomationPaused if the kill switch is on. Call before spending."""
+    if AUTOMATION_PAUSED:
+        raise AutomationPaused(automation_pause_reason())
+
+
+if AUTOMATION_PAUSED:
+    print("\u23f8\ufe0f " + automation_pause_reason())
+
 # --- Optional: Fallback if API keys are missing ---
 if not GROQ_API_KEY:
     print("⚠️ WARNING: GROQ_API_KEY not found in environment variables.")

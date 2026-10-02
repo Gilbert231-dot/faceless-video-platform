@@ -1,8 +1,8 @@
-from fastapi import FastAPI
+from fastapi import FastAPI, HTTPException
 from fastapi.staticfiles import StaticFiles
 from tasks import generate_video
 from celery.result import AsyncResult
-from config import OUTPUT_DIR
+from config import OUTPUT_DIR, AUTOMATION_PAUSED, automation_pause_reason
 
 app = FastAPI()
 
@@ -16,6 +16,10 @@ def read_root():
 
 @app.get("/generate")
 def start_generation(topic: str):
+    # Same kill switch as the CLI pipeline and the CI workflows: never queue a
+    # render (and never spend ElevenLabs credits) while paused.
+    if AUTOMATION_PAUSED:
+        raise HTTPException(status_code=503, detail=automation_pause_reason())
     task = generate_video.delay(topic)
     return {"task_id": task.id, "status": "processing"}
 

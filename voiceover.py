@@ -11,6 +11,7 @@ from config import (
     PAUSE_MIN_KEPT_SEC, PAUSE_THRESHOLD,
     VOICE_LEVEL_NORMALIZE, VOICE_LUFS_TARGET, VOICE_TP_MAX, VOICE_LRA_TARGET,
     FEMALE_VOICE_BOOST_DB,
+    require_automation_active,
 )
 
 # Try the new ElevenLabs import style (v1.0.0+)
@@ -274,7 +275,13 @@ def generate_voiceover(script: str, voice_id: Optional[str] = None) -> Tuple[str
     """
     if voice_id is None:
         voice_id = DEFAULT_VOICE_ID
-    
+
+    # THE LAST GATE BEFORE ELEVENLABS: this is the one function that actually
+    # bills a synthesis, so it honours the pause switch itself rather than
+    # trusting every caller to have checked. Nothing above this line has spent
+    # anything, so the failure costs nothing.
+    require_automation_active()
+
     # LAST-LINE DEFENSE (belt and suspenders): re-run the full tts_clean pass
     # even if a script somehow slipped past clean_script_for_tts — "ale" -> "",
     # markdown/brackets stripped, acronyms expanded, "I'm" -> "I am". The
