@@ -1,0 +1,67 @@
+{
+  "family_title": "Flooded Garden, Stolen Water",
+  "archetype": "Neighbour steals what the narrator pays for -> exposed by evidence",
+  "premise_summary": "A landlord of six static‑caravan flats discovers his neighbour, a water‑company field tech, diverted a drain to flood his garden and siphon water, then denies it until paper proof forces a permanent sanction.",
+  "narrator": {
+    "name": "Nina Alvarez",
+    "age": 38,
+    "job": "Landlord of six caravan flats",
+    "one_line_situation": "My garden flooded overnight and the water bill stayed flat, so I knew someone was stealing my water."
+  },
+  "villain": {
+    "name": "Victor Chen",
+    "relationship": "Neighbour, lives in the adjoining caravan and works for AquaFlow Utilities",
+    "motive_that_makes_sense": "Wanted free water for his own garden and to pressure me into lowering his rent",
+    "what_they_want": "Unlimited water without paying and leverage over my tenancy negotiations"
+  },
+  "side_characters": [
+    {
+      "name": "Sam Patel",
+      "role": "Tenant in Flat 4",
+      "what_they_saw": "Saw the drain pipe rerouted behind the garden wall on the night of the flood"
+    },
+    {
+      "name": "Liam Ortiz",
+      "role": "AquaFlow field engineer",
+      "what_they_saw": "Read the meter live and heard the water flow rate spike while the meter stayed unchanged"
+    }
+  ],
+  "setting": "Riverside Caravan Park, Oak County, summer 2025",
+  "backstory": {
+    "narrator_before": "I’ve owned and managed the six‑flat caravan park for five years, collecting $2,400 monthly rent and paying a $320 water bill each month.",
+    "relation": "Victor Chen has been my next‑door neighbour for three years, employed as a field technician for the local water utility",
+    "stake": "If the tenancy for Flat 3 isn’t renewed in April I’ll lose $12,000 in annual rent and the park’s reputation will suffer",
+    "last_normal_day": "I was pruning the rosemary on June 12, 2025, when I noticed a new sprinkler head in my garden"
+  },
+  "the_injustice": "One evening Victor slipped a hose into my drainage ditch, rerouting half the park’s supply into his own plot. The next morning my garden was a swamp, but the water meter still showed the usual 12 cubic metres. When I called AquaFlow, the operator blamed me for a leak and threatened a $1,500 fine for wastage. Victor laughed and said the water was ‘just spilling over.’",
+  "escalation_ladder": [
+    "I noticed a slow drip under the garden bench and fixed it myself",
+    "The next bill showed no increase despite the garden being underwater",
+    "Victor moved a valve to divert water into his own irrigation system",
+    "Heavy rain turned the garden into a pond; tenants complained of mold",
+    "AquaFlow sent an engineer who publicly stated my usage was normal and implied I was over‑watering",
+    "The park manager held a meeting where I was accused of mismanaging water resources"
+  ],
+  "powerlessness_beat": "During the emergency meeting in the park office, the manager read Victor’s claim aloud, the other landlords snickered, and the water board’s representative wrote a formal notice accusing me of waste. My tenants posted on the community board, calling me ‘petty’ and ‘irresponsible,’ and I was forced to pay a provisional $800 surcharge while the investigation dragged on.",
+  "evidence": [
+    "Photos of the rerouted pipe with timestamps (June 13 2025)",
+    "Meter reading logs from AquaFlow showing 12 m³ on June 12‑14",
+    "Email chain with AquaFlow support confirming my complaint (June 15)",
+    "Sam Patel’s signed statement describing the pipe movement",
+    "Video clip of water flowing from Victor’s hose into his garden (June 13)"
+  ],
+  "vindication": "When Engineer Liam Ortiz inspected the site on June 20, he measured the flow at Victor’s tap and found an illegal back‑feed. He filed a violation report that triggered a formal disciplinary hearing. AquaFlow’s board revoked Victor’s field‑technician licence and recorded the breach in their public registry, barring him from any water‑utility work for five years.",
+  "anchors": [
+    "$320 monthly water bill",
+    "Six flats, each $400 rent",
+    "June 12 2025 garden pruning",
+    "June 13 2025 pipe photos",
+    "June 20 2025 engineer report",
+    "“Your meter reads 12 m³, but the flow is double,” Liam said"
+  ],
+  "villains_secret": "Victor knew the back‑flow valve he installed was illegal and that the utility’s internal audit software would flag any unregistered diversion, but he counted on the chaos to hide it.",
+  "series_hooks": [
+    "Sam Patel’s POV: how a tenant’s small observation sparked the proof",
+    "Liam Ortiz’s POV: the engineer who uncovered the illegal diversion and faced pressure from his own company"
+  ]
+}

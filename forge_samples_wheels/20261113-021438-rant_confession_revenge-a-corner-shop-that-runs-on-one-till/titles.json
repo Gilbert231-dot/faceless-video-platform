@@ -1,0 +1,49 @@
+{
+  "titles": {
+    "origin": "Maya cut my Wi-Fi on game night, and the city fined her $3,500.",
+    "villain": "I unplugged the router because game night mattered, and I owe $3,500."
+  },
+  "audit": {
+    "origin": {
+      "title": "Maya cut my Wi-Fi on game night, and the city fined her $3,500.",
+      "chars": 63,
+      "words": 13,
+      "hook_hits": [],
+      "bracket_tag": "",
+      "label_hit": "",
+      "first_person": true,
+      "outcome_hits": [
+        "fined her"
+      ],
+      "ending_second": true,
+      "issues": [],
+      "ok": true
+    },
+    "villain": {
+      "title": "I unplugged the router because game night mattered, and I owe $3,500.",
+      "chars": 69,
+      "words": 12,
+      "hook_hits": [],
+      "bracket_tag": "",
+      "label_hit": "",
+      "first_person": true,
+      "admission": true,
+      "excuse": true,
+      "cost": true,
+      "act_open": true,
+      "admission_first": true,
+      "denial_hits": [],
+      "issues": [],
+      "ok": true
+    },
+    "accounts": 2,
+    "violations": 0,
+    "ok": true
+  },
+  "pass": {
+    "applied": false,
+    "violations_before": 0,
+    "issues": [],
+    "reason": "audit clean - no repair needed"
+  }
+}

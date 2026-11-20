@@ -1,0 +1,66 @@
+{
+  "family_title": "Handshake to Severance: The Nephew's Fallout",
+  "archetype": "Corporate injustice -> vindicated exit",
+  "premise_summary": "A manager on a handshake rolling contract at a solicitor's office above a bank is scapegoated by the managing director's nephew for a mis‑logged delivery, risking the promised shop handover.",
+  "narrator": {
+    "name": "Maya Liu",
+    "age": 38,
+    "job": "Operations Manager at Harbor Legal Services",
+    "one_line_situation": "I was the go‑to person for the shop lease renewal when they threw me under the bus."
+  },
+  "villain": {
+    "name": "Ethan Morales",
+    "relationship": "nephew of Managing Director Victor Morales",
+    "motive_that_makes_sense": "protect family reputation and secure his own promotion",
+    "what_they_want": "to be seen as decisive leader and claim the upcoming shop acquisition"
+  },
+  "side_characters": [
+    {
+      "name": "Carlos Diaz",
+      "role": "Senior Partner who signed the rolling contract",
+      "what_they_saw": "the meeting where the delivery mix‑up was blamed on Maya"
+    },
+    {
+      "name": "Jenna Lee",
+      "role": "Junior associate who stayed quiet",
+      "what_they_saw": "Maya being escorted out of the conference room"
+    }
+  ],
+  "setting": "Downtown Harbor City, 2024 – solicitor's office on the third floor above Harbor Bank",
+  "backstory": {
+    "narrator_before": "Maya had been the operations backbone for five years, coordinating client files and the pending shop lease; she supported her aging mother and funded her brother's tuition",
+    "relation": "Ethan Morales, nephew of the firm's Managing Director, had been Maya's indirect supervisor for two years since the firm merged with his uncle’s company",
+    "stake": "If the shop lease fell through, the retiring owner would lose the promised buyer and Maya’s team would lose a key revenue stream",
+    "last_normal_day": "On June 10, Maya spent the morning reviewing the final lease documents while sipping her usual flat white at the office kitchen"
+  },
+  "the_injustice": "During a routine audit, Ethan claimed the delivery of legal documents to the retiring shop owner was logged under the wrong driver, alleging Maya had altered the record to hide a missing file. He presented a fabricated note and demanded immediate action, despite Maya having no authority over courier logs.",
+  "escalation_ladder": [
+    "Accused of falsifying the delivery log and given a verbal warning",
+    "Issued a written warning for \"gross negligence\" in client handling",
+    "Demoted to administrative clerk with a 30% salary cut",
+    "Formally terminated on July 2, 2024 citing breach of trust",
+    "Negative reference entered into the firm's internal HR system, flagged for future employers"
+  ],
+  "powerlessness_beat": "At the quarterly all‑hands meeting of 120 staff, Ethan stood up, announced Maya had betrayed the firm by tampering with delivery records, and ordered her to collect her belongings. Security escorted her out while the room watched, and the live‑stream captured her stunned face for the entire firm.",
+  "evidence": [
+    "Email from courier driver confirming the original delivery logged under his name (June 12, 2024)",
+    "GPS timestamp data showing the vehicle route matched the driver’s schedule",
+    "Signed receipt from the shop owner approving the handover",
+    "Witness statement from Senior Partner Carlos Diaz recalling Maya’s innocence",
+    "Company HR policy stating a rolling contract requires 60‑day notice before termination"
+  ],
+  "vindication": "Maya leveraged the collected evidence during her exit interview, securing a severance package equal to 18 months' salary and a clean release. Shortly after, her former apprentice Marco Silva, now owner of Harbor Depot, offered her a logistics director role paying 25% more, effectively turning the loss into a career upgrade.",
+  "anchors": [
+    "June 12, 2024 – delivery logged under driver’s ID #4521",
+    "Driver’s email timestamp 09:14 AM confirming correct log",
+    "Severance package amount $112,500 paid on July 15, 2024",
+    "HR termination notice dated July 3, 2024",
+    "Quote: \"I never signed that form,\" Maya whispered to Carlos"
+  ],
+  "villains_secret": "Ethan knew he had personally signed the delivery log under the driver’s name to cover up his unauthorized use of the company van for a personal move, and he blamed Maya to deflect suspicion.",
+  "series_hooks": [
+    "Carlos Diaz’s POV: reflecting on signing the rolling contract and confronting the fallout when the HR board reviews his decision",
+    "Marco Silva’s POV: hiring Maya, discovering Ethan’s sabotage, and filing a formal complaint that leads to Ethan’s professional ban",
+    "Jenna Lee’s POV: living with the guilt of staying silent, later testifying before the firm's ethics committee and exposing the nepotistic pressure"
+  ]
+}

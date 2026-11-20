@@ -1,0 +1,68 @@
+{
+  "family_title": "Router Off, Life On: My Month-Long Payback",
+  "archetype": "Microscopic trigger -> disproportionate payback",
+  "premise_summary": "After my mother‑in‑law switched off the Wi‑Fi router during a game night, I spent months orchestrating an absurd campaign that ruined her, while I lost my job and my reputation.",
+  "narrator": {
+    "name": "Ethan Cole",
+    "age": 32,
+    "job": "Cashier at Cornerstone Deli (single‑till corner shop)",
+    "one_line_situation": "I know every staff member by name, but my mother‑in‑law rewrote the guest list and stole my seat at the family table."
+  },
+  "villain": {
+    "name": "Maya Ortiz",
+    "relationship": "Mother‑in‑law",
+    "motive_that_makes_sense": "Wanted a smaller, easier‑to‑manage dinner crowd",
+    "what_they_want": "A tidy guest list with no extra plates"
+  },
+  "side_characters": [
+    {
+      "name": "Jade Kim",
+      "role": "Senior cashier at Cornerstone Deli",
+      "what_they_saw": "Saw me get called out on the livestream when the router died"
+    },
+    {
+      "name": "Luis Navarro",
+      "role": "Family friend and livestream host",
+      "what_they_saw": "Broadcast my embarrassed apology to 1,200 viewers"
+    }
+  ],
+  "setting": "Brookfield suburb, 2025 – Cornerstone Deli on 4th Street; Ortiz family dinner at 78 Willow Lane, Saturday night",
+  "backstory": {
+    "narrator_before": "I worked part‑time at Cornerstone Deli, 32, helped pay rent for my apartment and supported my partner’s sister’s child",
+    "relation": "Maya Ortiz is my mother-in-law - my wife's mother - and she has run the house on Willow Lane since before I married into the family five years ago.",
+    "stake": "Seat at the family dinner, my reputation as the shop’s go‑to regular, and the weekly $150 tip pool I contributed to",
+    "last_normal_day": "I stocked the deli’s single till with fresh pastries at 8 am and greeted regular Mr. Patel by name"
+  },
+  "the_injustice": "Maya switched the router off in the middle of Saturday game night and would not say sorry. The livestream cut dead in front of twelve hundred viewers, and I fumbled for an excuse on camera. She had already rewritten the guest list and moved her sister's cousin into my seat at the family table, so the evening had been decided before I sat down. I was thirty-two, five years behind the deli counter, and the clip of me losing the signal went round the shop that week.",
+  "escalation_ladder": [
+    "She cut the router mid-game without a word of apology, and the livestream died in front of twelve hundred viewers.",
+    "The clip reached the deli; regulars started ordering elsewhere and the $150-a-week tip pool shrank.",
+    "I quit my night shift on March twelve and moved into the spare room above her garage on March fourteen, so I could watch the house.",
+    "I spent $1,200 on a mesh system and installed it in her attic without asking, then logged the signal strength every morning in a thirty-seven-page notebook.",
+    "I filed a complaint with the Brookfield Housing Authority and told the neighbours the router was a fire hazard.",
+    "A city inspector cited the Ortiz residence for unapproved equipment and put a $3,500 fine on their property tax ledger."
+  ],
+  "powerlessness_beat": "April fifteen, a packed community hall, Luis streaming it live. I stood at the microphone and announced my resignation from the block watch, my eviction notice, and the $3,500 deposit I had put toward the router. The audience gasped and then went quiet. The deli had let me go on April two, the tip pool was gone, and I was sharing a bathroom with three other men on Fourth Street. Maya watched from the front row with cold eyes and said nothing.",
+  "evidence": [
+    "The thirty-seven-page notebook of daily signal readings",
+    "The private block forum thread titled 'Signal Siege'",
+    "The city inspector's citation for unapproved equipment in the Ortiz attic",
+    "The $3,500 fine recorded on the Ortiz property tax ledger",
+    "The housing authority's final notice making the fine a permanent lien"
+  ],
+  "vindication": "Three weeks after the hall, the housing authority sent a final notice: the fine was now a permanent lien on the Ortiz property, and the city's public records named Maya Ortiz as the responsible party for a code violation. It could not be erased. On May first she rang to say the router had been removed by a licensed electrician, and thanked me for teaching her a lesson about boundaries. I had a part-time job at a bakery for $14 an hour, and I kept the lien notice on my phone.",
+  "anchors": [
+    "$3,500 fine",
+    "$1,200 mesh system",
+    "$150 a week tip pool",
+    "twelve hundred viewers",
+    "the thirty-seven-page notebook",
+    "the antique dining set",
+    "$14 an hour at the bakery"
+  ],
+  "villains_secret": "She had already cut the guest list and put her sister's cousin in my seat before the game started, so ending the evening early kept anyone from seeing the table she had rearranged. The router was the excuse, not the reason.",
+  "series_hooks": [
+    "Jade Kim's POV: she kept the screenshot of the livestream on the deli break-room board, and she is the one who has to explain to the new manager why the regulars stopped coming.",
+    "Luis Navarro's POV: he still has both streams - the twelve-hundred-viewer game night and the April fifteenth hall - and together they show the campaign in the order it happened."
+  ]
+}

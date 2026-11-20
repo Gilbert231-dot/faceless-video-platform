@@ -1,0 +1,1049 @@
+{
+  "archetype": "parental_favouritism",
+  "archetype_label": "Parental favouritism -> the overlooked child stops paying",
+  "premise": {
+    "archetype": "parental_favouritism",
+    "world": "a christening the narrator arranged",
+    "narrator_role": "the one who came back from the city to hold it together",
+    "villain": "the brother-in-law who has opinions about how it should all be done",
+    "injustice": "got a phone call at work to go and collect the favourite's car",
+    "stakes": "a thank-you that is not followed by a request",
+    "vindication": "the favourite is asked to explain the arrangement to the family and cannot"
+  },
+  "premise_summary": "Parental favouritism -> the overlooked child stops paying — the one who came back from the city to hold it together at a christening the narrator arranged, up against the brother-in-law who has opinions about how it should all be done: got a phone call at work to go and collect the favourite's car (at stake: a thank-you that is not followed by a request; won by the favourite is asked to explain the arrangement to the family and cannot).",
+  "model": "openai/gpt-oss-120b",
+  "style_card": true,
+  "created_at": "2026-11-10T09:45:59+00:00",
+  "out_dir": "D:\\Desktop\\faceless_project\\faceless-video-platform\\forge_samples_wheels\\20261110-094559-parental_favouritism-a-christening-the-narrator-arranged",
+  "files": {
+    "bible.json": "bible.json",
+    "origin.md": "origin.md",
+    "villain_pov.md": "villain_pov.md",
+    "titles.json": "titles.json",
+    "critique.json": "critique.json",
+    "bystander_pov.md": "bystander_pov.md"
+  },
+  "rhythm": {
+    "origin": {
+      "applied": true,
+      "stage": "split only — rewrite rejected",
+      "reason": "rewrite left the median at 13.0 (needs under 11)",
+      "split_count": 6,
+      "before": {
+        "sentences": 45,
+        "median": 15,
+        "pct_over_hard": 17.8,
+        "longest": 62,
+        "words": 721
+      },
+      "after": {
+        "sentences": 51,
+        "median": 12,
+        "pct_over_hard": 13.7,
+        "longest": 62,
+        "words": 721
+      },
+      "rejected_candidate": {
+        "sentences": 50,
+        "median": 13.0,
+        "pct_over_hard": 12.0,
+        "longest": 62,
+        "words": 718
+      }
+    },
+    "villain_pov": {
+      "applied": true,
+      "stage": "model rewrite",
+      "attempts": 1,
+      "before": {
+        "sentences": 31,
+        "median": 13,
+        "pct_over_hard": 19.4,
+        "longest": 34,
+        "words": 471
+      },
+      "after": {
+        "sentences": 44,
+        "median": 10.5,
+        "pct_over_hard": 4.5,
+        "longest": 29,
+        "words": 472
+      },
+      "landing": {
+        "restored": false,
+        "question": "",
+        "reason": "this account does not have to land on a question"
+      }
+    },
+    "bystander_pov": {
+      "applied": true,
+      "stage": "split only — rewrite rejected",
+      "reason": "rewrite left the median at 14 (needs under 11)",
+      "split_count": 6,
+      "before": {
+        "sentences": 43,
+        "median": 15,
+        "pct_over_hard": 20.9,
+        "longest": 39,
+        "words": 712
+      },
+      "after": {
+        "sentences": 49,
+        "median": 14,
+        "pct_over_hard": 16.3,
+        "longest": 33,
+        "words": 712
+      },
+      "rejected_candidate": {
+        "sentences": 49,
+        "median": 14,
+        "pct_over_hard": 16.3,
+        "longest": 33,
+        "words": 712
+      }
+    }
+  },
+  "repair": {
+    "origin": {
+      "applied": false,
+      "violations_before": 3,
+      "issues": [
+        "1 sentence(s) only report a feeling: I felt the heat rise in my cheeks as every gaze landed on me.. Attach each one to an action.",
+        "14% of sentences run past 20 words. Split them at their clause joints."
+      ],
+      "violations_after": 3,
+      "reason": "rewrite did not reduce the violations (3 -> 3)",
+      "landing": {
+        "salvaged": false,
+        "question": "",
+        "reason": "the draft already lands on a question"
+      }
+    },
+    "villain_pov": {
+      "applied": false,
+      "violations_before": 5,
+      "issues": [
+        "3 sentence(s) only report a feeling: I knew it was wrong the moment I altered the numbers.; I was not shifting blame.; I watched her hand over the money.. Attach each one to an action.",
+        "15.9% of this account is the narrator thinking out loud - a first-person opinion with no number, quote or name in it (I knew it was wrong the moment I altered the numbers.; I thought everyone else would have done the same in my shoes.; I saw her routine and realized she could absorb another expense without raising questions.; I hoped she’d take the call, call the dealership, and hand over the re). Each one either states a fact the viewer can check or gets cut; do not replace it with another opinion.",
+        "1 sentence(s) restate something the viewer already has: I forged the budget.. Cut or replace them.",
+        "The account ends on an excuse, not an admission. Its last admission sits too early. Close it on one last, plainly stated admission of what they did, built only from facts already here."
+      ],
+      "violations_after": 4,
+      "reason": "rewrite dropped ['uncle', 'vikram']",
+      "landing": {
+        "salvaged": false,
+        "question": "",
+        "reason": "this account does not have to land on a question"
+      }
+    },
+    "bystander_pov": {
+      "applied": true,
+      "violations_before": 5,
+      "issues": [
+        "1 comparison(s) present: like a. Say what each thing WAS instead.",
+        "2 sentence(s) only report a feeling: I was sitting at the kitchen table, knitting, when the argument spilled into the hallway.; We watched the whole thing, said nothing, and carried on with the rest of the day’s celebrations.. Attach each one to an action.",
+        "1 sentence(s) restate something the viewer already has: “Why am I paying for Sam’s car?”. Cut or replace them.",
+        "16% of sentences run past 20 words. Split them at their clause joints."
+      ],
+      "violations_after": 4,
+      "fixed": 1,
+      "landing": {
+        "restored": false,
+        "question": "",
+        "reason": "the rewrite kept its landing"
+      }
+    }
+  },
+  "bible_cast_check": {
+    "assigned_villain": "the brother-in-law who has opinions about how it should all be done",
+    "off_premise": [],
+    "corrected": true
+  },
+  "length_guard": {
+    "applied": true,
+    "before": 678,
+    "after": 721,
+    "band": [
+      690,
+      753
+    ],
+    "minutes": "2:52",
+    "landing": {
+      "restored": false,
+      "question": "",
+      "reason": "the rewrite kept its landing"
+    },
+    "attempts": 2,
+    "tried": [
+      {
+        "words": 678,
+        "reason": "the 14 words it added are room, not story: The hallway smelled of incense, and distant children laughed, masking the growing unease silently."
+      },
+      {
+        "words": 721,
+        "reason": null
+      }
+    ],
+    "short_by": 0,
+    "over_by": 0,
+    "in_contract": true,
+    "failed": false
+  },
+  "arc_check": {
+    "applied": true,
+    "before_words": 721,
+    "after_words": 704,
+    "locate_calls": 1,
+    "repair_calls": 1,
+    "locate": {
+      "arc": {
+        "sentences": 51,
+        "words": 721,
+        "climax_window_pct": [
+          60.0,
+          85.0
+        ],
+        "positions": {
+          "hook_end": 37.6,
+          "climax": 79.9,
+          "landing": 85.0
+        },
+        "match": {
+          "hook_end": "exact",
+          "climax": "exact",
+          "landing": "exact"
+        },
+        "quotes": {
+          "hook_end_quote": "From that moment I vowed to separate my work from family obligations forever completely.",
+          "climax_quote": "I presented the evidence to the Riverside Consumer Affairs Board.",
+          "landing_quote": "They ruled the Patel family owed me $1,500 in reimbursement and issued a corrective notice to the family, forcing them to acknowledge the improper charges."
+        },
+        "verified": true,
+        "climax_in_band": true,
+        "hook_early": false,
+        "landing_after_climax": true,
+        "notes": [
+          "the setup runs past 20% of the story"
+        ]
+      },
+      "turn_pct": 79.9,
+      "humiliation_pct": 61.165048543689316,
+      "quotes": {
+        "setup_end": "From that moment I vowed to separate my work from family obligations forever completely.",
+        "public_beat": "After the prayers, Mom declared publicly that I would no longer be the family’s financial point of contact.",
+        "turn": "I presented the evidence to the Riverside Consumer Affairs Board.",
+        "landing": "They ruled the Patel family owed me $1,500 in reimbursement and issued a corrective notice to the family, forcing them to acknowledge the improper charges."
+      }
+    },
+    "strategy": "cut",
+    "removed": 2,
+    "removed_sentences": [
+      "While I waited, my client called, asking for a quick logo tweak.",
+      "“Why are you covering this?”"
+    ],
+    "repair_chars": 2,
+    "after": {
+      "arc": {
+        "sentences": 49,
+        "words": 704,
+        "climax_window_pct": [
+          60.0,
+          85.0
+        ],
+        "positions": {
+          "hook_end": 36.1,
+          "climax": 79.4,
+          "landing": 84.7
+        },
+        "match": {
+          "hook_end": "exact",
+          "climax": "exact",
+          "landing": "exact"
+        },
+        "quotes": {
+          "hook_end_quote": "From that moment I vowed to separate my work from family obligations forever completely.",
+          "climax_quote": "I presented the evidence to the Riverside Consumer Affairs Board.",
+          "landing_quote": "They ruled the Patel family owed me $1,500 in reimbursement and issued a corrective notice to the family, forcing them to acknowledge the improper charges."
+        },
+        "verified": true,
+        "climax_in_band": true,
+        "hook_early": false,
+        "landing_after_climax": true,
+        "notes": [
+          "the setup runs past 20% of the story"
+        ]
+      },
+      "humiliation_pct": 60.22727272727273
+    },
+    "split_count": 0,
+    "reason": "peak moved into band",
+    "attempts": 1
+  },
+  "origin_audit": {
+    "words": 708,
+    "mech_defects": 0,
+    "mech_quote_runs": 0,
+    "mech_doubled_terminators": 0,
+    "mech_doubled_stops": 0,
+    "stray_openers": 0,
+    "stray_opener_examples": [],
+    "machine_dates": 0,
+    "machine_date_examples": [],
+    "sentences": 49,
+    "avg_words_per_sentence": 14.4,
+    "stock_phrase_hits": {},
+    "stock_phrase_total": 0,
+    "banned_terms_present": [],
+    "simile_total": 0,
+    "simile_per_100_words": 0.0,
+    "simile_examples": [],
+    "hyperbole_present": [],
+    "advice_ending_present": [],
+    "has_closing_question": true,
+    "closing_question": "Do you think I should have walked away from the family entirely after that?",
+    "last_sentence": "Do you think I should have walked away from the family entirely after that?",
+    "closing_question_repeat": true,
+    "closing_question_repeat_of": "Do you think I should have walked away from the family entirely after that?",
+    "median_words_per_sentence": 13,
+    "pct_sentences_over_hard": 14.3,
+    "longest_sentence": 65,
+    "restated_sentences": 0,
+    "restated_pct": 0.0,
+    "restated_examples": [],
+    "anchored_pct": 59.2,
+    "reaction_only_sentences": 1,
+    "reaction_only_examples": [
+      "I felt the heat rise in my cheeks as every gaze landed on me."
+    ],
+    "filler_sentences": 1,
+    "filler_words": 6,
+    "filler_pct": 0.8,
+    "filler_examples": [
+      "The garden buzzed with distant chatter."
+    ],
+    "commentary_sentences": 2,
+    "commentary_pct": 4.1,
+    "commentary_examples": [
+      "I felt the heat rise in my cheeks as every gaze landed on me.",
+      "I tried to keep my composure."
+    ],
+    "own_sentences": 1,
+    "justify_sentences": 0,
+    "defused_own_sentences": 0,
+    "guilt_denial_sentences": 0,
+    "guilt_denial_examples": [],
+    "excess_excuses": 0,
+    "own_examples": [
+      "Do you think I should have walked away from the family entirely after that?"
+    ],
+    "defused_examples": [],
+    "shape_opens_on_admission": false,
+    "shape_closes_on_admission": true,
+    "shape_excuses_before_admission": 0,
+    "shape_excuse_inside_frac": 0.0,
+    "shape_registers": 0,
+    "shape_register_names": [],
+    "shape_ends_defused": false,
+    "shape_ends_on_excuse": false,
+    "onlookers": 0,
+    "onlooker_mode": "",
+    "onlooker_lead": null,
+    "onlooker_group_cues": 0,
+    "onlooker_group_examples": [],
+    "backstory_window_words": 232,
+    "backstory_sentences": 1,
+    "backstory_words": 26,
+    "backstory_tenure": true,
+    "backstory_relationship": true,
+    "backstory_examples": [
+      "I had spent five years as the Patel family’s go-to fixer, and that morning I was finishing the christening program Sam h"
+    ],
+    "backstory_overlong": false
+  },
+  "length_guard_povs": {
+    "villain_pov": {
+      "applied": true,
+      "before": 463,
+      "after": 700,
+      "band": [
+        690,
+        753
+      ],
+      "minutes": "2:47",
+      "landing": {
+        "restored": false,
+        "question": "",
+        "reason": "this account does not have to land on a question"
+      },
+      "attempts": 1,
+      "tried": [
+        {
+          "words": 700,
+          "reason": null
+        }
+      ],
+      "short_by": 0,
+      "over_by": 0,
+      "in_contract": true,
+      "failed": false
+    },
+    "bystander_pov": {
+      "applied": true,
+      "before": 797,
+      "after": 712,
+      "band": [
+        690,
+        753
+      ],
+      "minutes": "2:50",
+      "landing": {
+        "restored": false,
+        "question": "",
+        "reason": "the rewrite kept its landing"
+      },
+      "attempts": 1,
+      "tried": [
+        {
+          "words": 712,
+          "reason": null
+        }
+      ],
+      "short_by": 0,
+      "over_by": 0,
+      "in_contract": true,
+      "failed": false
+    }
+  },
+  "remorse_pass": {
+    "applied": false,
+    "shortfall_before": 1,
+    "issues": [
+      "The account ends on an excuse, not an admission. Its last admission sits too early. Close it on one last, plainly stated admission of what they did, built only from facts already here."
+    ],
+    "shortfall_after": 1,
+    "reason": "rewrite did not add a confession (1 -> 1)"
+  },
+  "villain_padding": {
+    "at": "2026-11-10T09:59:42+00:00",
+    "before": {
+      "words": 472,
+      "sentences": 46,
+      "padding_sentences": 0,
+      "beats": {
+        "collapse_ok": false,
+        "last_ok": false,
+        "name_ok": false,
+        "ok": false
+      },
+      "problems": [
+        "the collapse starts at sentence 19, not by sentence 2",
+        "the last line is not the cost: it names no part of the permanent consequence",
+        "the name he used for her is never given in his own first person"
+      ]
+    },
+    "dropped": [],
+    "applied": false,
+    "reason": "no sentence is padding",
+    "after": {
+      "words": 472,
+      "sentences": 46,
+      "padding_sentences": 0,
+      "beats": {
+        "collapse_ok": false,
+        "last_ok": false,
+        "name_ok": false,
+        "ok": false
+      },
+      "problems": [
+        "the collapse starts at sentence 19, not by sentence 2",
+        "the last line is not the cost: it names no part of the permanent consequence",
+        "the name he used for her is never given in his own first person"
+      ]
+    }
+  },
+  "villain_audit": {
+    "words": 702,
+    "mech_defects": 0,
+    "mech_quote_runs": 0,
+    "mech_doubled_terminators": 0,
+    "mech_doubled_stops": 0,
+    "stray_openers": 0,
+    "stray_opener_examples": [],
+    "machine_dates": 0,
+    "machine_date_examples": [],
+    "sentences": 67,
+    "avg_words_per_sentence": 10.5,
+    "stock_phrase_hits": {},
+    "stock_phrase_total": 0,
+    "banned_terms_present": [],
+    "simile_total": 1,
+    "simile_per_100_words": 0.14,
+    "simile_examples": [
+      "like a"
+    ],
+    "hyperbole_present": [],
+    "advice_ending_present": [],
+    "has_closing_question": false,
+    "closing_question": "",
+    "last_sentence": "I forged the budget.",
+    "closing_question_repeat": false,
+    "closing_question_repeat_of": "",
+    "median_words_per_sentence": 10,
+    "pct_sentences_over_hard": 3.0,
+    "longest_sentence": 21,
+    "restated_sentences": 2,
+    "restated_pct": 3.0,
+    "restated_examples": [
+      "I imagined her signing the receipt without a second thought.",
+      "I forged the budget."
+    ],
+    "anchored_pct": 40.3,
+    "reaction_only_sentences": 6,
+    "reaction_only_examples": [
+      "I knew it was wrong the moment I altered the numbers.",
+      "I was not shifting blame.",
+      "I watched her hand over the money."
+    ],
+    "filler_sentences": 1,
+    "filler_words": 10,
+    "filler_pct": 1.4,
+    "filler_examples": [
+      "The numbers glowed on the screen, masking the looming disaster."
+    ],
+    "commentary_sentences": 9,
+    "commentary_pct": 13.4,
+    "commentary_examples": [
+      "I knew it was wrong the moment I altered the numbers.",
+      "I thought everyone else would have done the same in my shoes.",
+      "I saw her routine and realized she could absorb another expense without raising questions.",
+      "I hoped she’d take the call, book the tow, and hand over the receipt.",
+      "I let her dig into her savings because I knew she’d never question the request."
+    ],
+    "own_sentences": 4,
+    "justify_sentences": 0,
+    "defused_own_sentences": 0,
+    "guilt_denial_sentences": 0,
+    "guilt_denial_examples": [],
+    "excess_excuses": 0,
+    "own_examples": [
+      "I forged the family budget and made Maya cover the car.",
+      "I knew it was wrong the moment I altered the numbers.",
+      "I did it because I couldn’t let anyone see the $8,000 credit‑card debt."
+    ],
+    "defused_examples": [],
+    "shape_opens_on_admission": true,
+    "shape_closes_on_admission": false,
+    "shape_excuses_before_admission": 0,
+    "shape_excuse_inside_frac": 0.67,
+    "shape_registers": 2,
+    "shape_register_names": [
+      "in_my_shoes",
+      "power"
+    ],
+    "shape_ends_defused": false,
+    "shape_ends_on_excuse": false,
+    "onlookers": 0,
+    "onlooker_mode": "",
+    "onlooker_lead": null,
+    "onlooker_group_cues": 0,
+    "onlooker_group_examples": [],
+    "backstory_window_words": 221,
+    "backstory_sentences": 1,
+    "backstory_words": 9,
+    "backstory_tenure": true,
+    "backstory_relationship": true,
+    "backstory_examples": [
+      "For five years Maya acted as the family’s fixer."
+    ],
+    "backstory_overlong": false
+  },
+  "villain_remorse": {
+    "shape_n": 67,
+    "shape_ends_defused": false,
+    "shape_ends_on_excuse": false,
+    "shape_opens_on_admission": true,
+    "shape_closes_on_admission": false,
+    "shape_excuses_before_admission": 0,
+    "shape_excuse_inside_frac": 0.67,
+    "shape_registers": 2,
+    "shape_register_names": [
+      "in_my_shoes",
+      "power"
+    ],
+    "shape_own_positions": [
+      0,
+      1,
+      2,
+      30
+    ],
+    "own_sentences": 4,
+    "justify_sentences": 0,
+    "defused_own_sentences": 0,
+    "guilt_denial_sentences": 0,
+    "excess_excuses": 0,
+    "own_pct": 6.0,
+    "own_examples": [
+      "I forged the family budget and made Maya cover the car.",
+      "I knew it was wrong the moment I altered the numbers.",
+      "I did it because I couldn’t let anyone see the $8,000 credit‑card debt."
+    ],
+    "defused_examples": [],
+    "guilt_denial_examples": []
+  },
+  "scrub": {
+    "bystander_pov.md": {}
+  },
+  "drift": {
+    "origin": {
+      "words": 708,
+      "questions": 2,
+      "questions_per_100": 0.28,
+      "question_target_per_100": 0.52,
+      "sentence_median": 13,
+      "sentence_target": 8,
+      "tense": "past",
+      "past_markers": 7,
+      "present_markers": 0,
+      "closing_question_required": true,
+      "closing_question": true,
+      "stock_phrases": 0,
+      "machine_dates": 0,
+      "flags": [
+        "sentence median 13 is 5 words from the card's 8"
+      ],
+      "clean": false
+    },
+    "villain": {
+      "words": 702,
+      "questions": 0,
+      "questions_per_100": 0.0,
+      "question_target_per_100": 0.52,
+      "sentence_median": 10,
+      "sentence_target": 8,
+      "tense": "past",
+      "past_markers": 22,
+      "present_markers": 0,
+      "closing_question_required": false,
+      "closing_question": false,
+      "stock_phrases": 0,
+      "machine_dates": 0,
+      "flags": [
+        "questions are sparse (0.00 per 100 words against the card's 0.52)"
+      ],
+      "clean": false
+    },
+    "bystander": {
+      "words": 707,
+      "questions": 2,
+      "questions_per_100": 0.28,
+      "question_target_per_100": 0.52,
+      "sentence_median": 11,
+      "sentence_target": 8,
+      "tense": "past",
+      "past_markers": 6,
+      "present_markers": 0,
+      "closing_question_required": true,
+      "closing_question": true,
+      "stock_phrases": 0,
+      "machine_dates": 0,
+      "flags": [],
+      "clean": true
+    }
+  },
+  "family_overlap": {
+    "applied": true,
+    "before": 108,
+    "after": 34,
+    "ok": false,
+    "pairs": {
+      "origin~villain_pov": 0,
+      "origin~bystander_pov": 34,
+      "villain_pov~bystander_pov": 0
+    },
+    "longest": {
+      "pair": "origin~bystander_pov",
+      "words": 12,
+      "run": "loud enough for the whole family to hear Mom followed Maya has"
+    },
+    "runs": [
+      "am i paying for sam's car",
+      "back covering the tow and the",
+      "being our bank the room fell",
+      "covering the tow and the venue",
+      "enough for the whole family to",
+      "family to hear mom followed maya",
+      "family will be better off without",
+      "for the whole family to hear"
+    ],
+    "repaired": {
+      "villain_pov": {
+        "before": 3,
+        "after": 103
+      },
+      "bystander_pov": {
+        "before": 103,
+        "after": 34
+      }
+    }
+  },
+  "continuity": {
+    "applied": true,
+    "ok": true,
+    "before": 1,
+    "after": 0,
+    "passes": 2,
+    "disagreed": false,
+    "ownership_before": 0,
+    "ownership_after": 0,
+    "claims_before": 2,
+    "claims_after": 2,
+    "repaired": {
+      "villain_pov": {
+        "accepted": true,
+        "words": 698,
+        "window": [
+          690,
+          753
+        ],
+        "before": 1,
+        "after": 0,
+        "fixed": 1,
+        "kept": [],
+        "commentary_pct": 13.4,
+        "still_over_commentary": false,
+        "attempts": [],
+        "still": [],
+        "moved": [],
+        "softened": false,
+        "reason": "",
+        "ownership_before": 0,
+        "ownership_after": 0,
+        "claims_before": 2,
+        "claims_after": 2,
+        "still_claims": [
+          "I called the dealership, told them I needed a tow, and booked a $1,200 service.",
+          "Later that afternoon, Mom asked me for another $300 to lock in the venue deposit."
+        ],
+        "in_place": true,
+        "added": [
+          "I heard Leena whisper, “Family will be better off without her.”"
+        ]
+      }
+    },
+    "calls": 5,
+    "accounts": {
+      "villain_pov": {
+        "ok": true,
+        "contradictions": [],
+        "unverified": []
+      }
+    },
+    "missed": [],
+    "history": [
+      {
+        "round": 1,
+        "before": 1,
+        "after": 0,
+        "own_before": 0,
+        "own_after": 0,
+        "claim_before": 2,
+        "claim_after": 2,
+        "applied": true
+      }
+    ],
+    "candidates": {}
+  },
+  "length_contract": {
+    "accounts": {
+      "origin": {
+        "words": 708,
+        "band": [
+          690,
+          753
+        ],
+        "short_by": 0,
+        "over_by": 0,
+        "ok": true
+      },
+      "villain_pov": {
+        "words": 702,
+        "band": [
+          690,
+          753
+        ],
+        "short_by": 0,
+        "over_by": 0,
+        "ok": true
+      },
+      "bystander_pov": {
+        "words": 707,
+        "band": [
+          690,
+          753
+        ],
+        "short_by": 0,
+        "over_by": 0,
+        "ok": true
+      }
+    },
+    "ok": true,
+    "missed": []
+  },
+  "filler": {
+    "accounts": {
+      "origin": {
+        "filler_words": 6,
+        "filler_sentences": 1,
+        "pct": 0.8,
+        "examples": [
+          "The garden buzzed with distant chatter."
+        ],
+        "ok": true
+      },
+      "villain_pov": {
+        "filler_words": 10,
+        "filler_sentences": 1,
+        "pct": 1.4,
+        "examples": [
+          "The numbers glowed on the screen, masking the looming disaster."
+        ],
+        "ok": true
+      },
+      "bystander_pov": {
+        "filler_words": 0,
+        "filler_sentences": 0,
+        "pct": 0.0,
+        "examples": [],
+        "ok": true
+      }
+    },
+    "ok": true,
+    "missed": [],
+    "limit_pct": 6.0
+  },
+  "commentary": {
+    "accounts": {
+      "origin": {
+        "sentences": 2,
+        "pct": 4.1,
+        "examples": [
+          "I felt the heat rise in my cheeks as every gaze landed on me.",
+          "I tried to keep my composure."
+        ],
+        "ok": true
+      },
+      "villain_pov": {
+        "sentences": 9,
+        "pct": 13.4,
+        "examples": [
+          "I knew it was wrong the moment I altered the numbers.",
+          "I thought everyone else would have done the same in my shoes.",
+          "I saw her routine and realized she could absorb another expense without raising questions.",
+          "I hoped she’d take the call, book the tow, and hand over the receipt.",
+          "I let her dig into her savings because I knew she’d never question the request."
+        ],
+        "ok": true
+      },
+      "bystander_pov": {
+        "sentences": 0,
+        "pct": 0.0,
+        "examples": [],
+        "ok": true
+      }
+    },
+    "ok": true,
+    "missed": [],
+    "limit_pct": 15.0
+  },
+  "titles": {
+    "final": {
+      "origin": "I paid the tow and venue deposit, then the family accused me of theft",
+      "villain": "I forged the family budget to hide my $8,000 credit‑card debt"
+    },
+    "audit": {
+      "origin": {
+        "title": "I paid the tow and venue deposit, then the family accused me of theft",
+        "chars": 69,
+        "words": 14,
+        "hook_hits": [],
+        "bracket_tag": "",
+        "label_hit": "",
+        "first_person": true,
+        "spoiler_hits": [],
+        "issues": [],
+        "ok": true
+      },
+      "villain": {
+        "title": "I forged the family budget to hide my $8,000 credit‑card debt",
+        "chars": 61,
+        "words": 11,
+        "hook_hits": [],
+        "bracket_tag": "",
+        "label_hit": "",
+        "first_person": true,
+        "admission": true,
+        "excuse": false,
+        "act_open": true,
+        "admission_first": true,
+        "denial_hits": [],
+        "issues": [
+          "it carries no trace of the excuse, so it reads as a flat confession rather than a person defending themselves."
+        ],
+        "ok": false
+      },
+      "accounts": 2,
+      "violations": 1,
+      "ok": false
+    },
+    "pass": {
+      "applied": false,
+      "violations_before": 1,
+      "issues": [
+        "the title of the person who did it: it carries no trace of the excuse, so it reads as a flat confession rather than a person defending themselves."
+      ],
+      "violations_after": 1,
+      "reason": "rewrite did not reduce the problems (1 -> 1)"
+    }
+  },
+  "arc": {
+    "sentences": 49,
+    "words": 708,
+    "climax_window_pct": [
+      60.0,
+      85.0
+    ],
+    "positions": {
+      "hook_end": null,
+      "climax": null,
+      "landing": null
+    },
+    "match": {
+      "hook_end": "empty quote",
+      "climax": "empty quote",
+      "landing": "empty quote"
+    },
+    "quotes": {},
+    "verified": false,
+    "climax_in_band": null,
+    "hook_early": null,
+    "landing_after_climax": null,
+    "notes": [
+      "the climax could not be located in the draft (empty quote)"
+    ]
+  },
+  "overall": 8,
+  "publishable": false,
+  "publishable_blocked_by": [
+    "family_overlap",
+    "titles"
+  ],
+  "closing_questions": {
+    "origin": "Do you think I should have walked away from the family entirely after that?",
+    "bystander": "Now that the board’s decision is final, I still wonder: should Maya have let the family keep draining her, or was it right to fight back, even if it broke the fragile peace?"
+  },
+  "resumed_at": "2026-11-19T03:16:26+00:00",
+  "bystander_audit": {
+    "words": 707,
+    "mech_defects": 0,
+    "mech_quote_runs": 0,
+    "mech_doubled_terminators": 0,
+    "mech_doubled_stops": 0,
+    "stray_openers": 0,
+    "stray_opener_examples": [],
+    "machine_dates": 0,
+    "machine_date_examples": [],
+    "sentences": 59,
+    "avg_words_per_sentence": 12.0,
+    "stock_phrase_hits": {},
+    "stock_phrase_total": 0,
+    "banned_terms_present": [],
+    "simile_total": 1,
+    "simile_per_100_words": 0.14,
+    "simile_examples": [
+      "like a"
+    ],
+    "hyperbole_present": [],
+    "advice_ending_present": [],
+    "has_closing_question": true,
+    "closing_question": "Now that the board’s decision is final, I still wonder: should Maya have let the family keep draining her, or was it right to fight back, even if it broke the fragile peace?",
+    "last_sentence": "Now that the board’s decision is final, I still wonder: should Maya have let the family keep draining her, or was it right to fight back, even if it broke the fragile peace?",
+    "closing_question_repeat": false,
+    "closing_question_repeat_of": "",
+    "median_words_per_sentence": 11,
+    "pct_sentences_over_hard": 6.8,
+    "longest_sentence": 33,
+    "restated_sentences": 0,
+    "restated_pct": 0.0,
+    "restated_examples": [],
+    "anchored_pct": 52.5,
+    "reaction_only_sentences": 3,
+    "reaction_only_examples": [
+      "I was sitting at the kitchen table, knitting, as I slipped a stitch and heard the argument spill into the hallway.",
+      "We watched the scene unfold.",
+      "We watched the whole thing, said nothing, and then carried on with the rest of the day’s celebrations."
+    ],
+    "filler_sentences": 0,
+    "filler_words": 0,
+    "filler_pct": 0.0,
+    "filler_examples": [],
+    "commentary_sentences": 0,
+    "commentary_pct": 0.0,
+    "commentary_examples": [],
+    "own_sentences": 0,
+    "justify_sentences": 0,
+    "defused_own_sentences": 0,
+    "guilt_denial_sentences": 0,
+    "guilt_denial_examples": [],
+    "excess_excuses": 0,
+    "own_examples": [],
+    "defused_examples": [],
+    "shape_opens_on_admission": false,
+    "shape_closes_on_admission": false,
+    "shape_excuses_before_admission": 0,
+    "shape_excuse_inside_frac": 0.0,
+    "shape_registers": 0,
+    "shape_register_names": [],
+    "shape_ends_defused": false,
+    "shape_ends_on_excuse": false,
+    "onlookers": 2,
+    "onlooker_mode": "group",
+    "onlooker_lead": "Grandma Asha Patel",
+    "onlooker_group_cues": 3,
+    "onlooker_group_examples": [
+      "the rest of us",
+      "none of us",
+      "we watched"
+    ],
+    "backstory_window_words": 222,
+    "backstory_sentences": 1,
+    "backstory_words": 32,
+    "backstory_tenure": true,
+    "backstory_relationship": true,
+    "backstory_examples": [
+      "She slipped her laptop into her bag, kissed Leena goodbye, and headed out with the same determination she’d shown for fi"
+    ],
+    "backstory_overlong": false
+  },
+  "bystander_scene": {
+    "onlookers": 2,
+    "lead": "Grandma Asha Patel",
+    "lead_role": "matriarch",
+    "why": [
+      "saw"
+    ],
+    "others": [
+      "Uncle Vikram Shah"
+    ],
+    "scores": {
+      "Grandma Asha Patel": 3,
+      "Uncle Vikram Shah": 3
+    }
+  },
+  "generation": {
+    "calls": 7,
+    "retries": 0,
+    "seconds_waited": 313.8,
+    "seconds_total": 342.1,
+    "tokens_used": 23270
+  }
+}

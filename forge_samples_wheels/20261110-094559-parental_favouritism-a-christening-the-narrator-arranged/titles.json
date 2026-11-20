@@ -1,0 +1,52 @@
+{
+  "titles": {
+    "origin": "Rohan forged my family's budget, and our family cut him off.",
+    "villain": "I forged the budget because debt piled up, and I lost my family with it."
+  },
+  "audit": {
+    "origin": {
+      "title": "Rohan forged my family's budget, and our family cut him off.",
+      "chars": 60,
+      "words": 11,
+      "hook_hits": [],
+      "bracket_tag": "",
+      "label_hit": "",
+      "first_person": true,
+      "outcome_hits": [
+        "our family cut him off"
+      ],
+      "ending_second": true,
+      "issues": [],
+      "ok": true
+    },
+    "villain": {
+      "title": "I forged the budget because debt piled up, and I lost my family with it.",
+      "chars": 72,
+      "words": 15,
+      "hook_hits": [],
+      "bracket_tag": "",
+      "label_hit": "",
+      "first_person": true,
+      "admission": true,
+      "excuse": true,
+      "cost": true,
+      "act_open": true,
+      "admission_first": true,
+      "denial_hits": [],
+      "issues": [],
+      "ok": true
+    },
+    "accounts": 2,
+    "violations": 0,
+    "ok": true
+  },
+  "pass": {
+    "applied": false,
+    "violations_before": 1,
+    "issues": [
+      "the title of the person who did it: it carries no trace of the excuse, so it reads as a flat confession rather than a person defending themselves."
+    ],
+    "violations_after": 1,
+    "reason": "rewrite did not reduce the problems (1 -> 1)"
+  }
+}

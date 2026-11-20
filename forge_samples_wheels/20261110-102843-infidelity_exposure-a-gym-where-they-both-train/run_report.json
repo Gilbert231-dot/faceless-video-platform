@@ -1,0 +1,1019 @@
+{
+  "archetype": "infidelity_exposure",
+  "archetype_label": "Betrayal exposed at the moment it costs the betrayer most",
+  "premise": {
+    "archetype": "infidelity_exposure",
+    "world": "a gym where they both train",
+    "narrator_role": "the one who looks after the other's mother",
+    "villain": "the husband whose mother thinks he is at work",
+    "injustice": "brought the other person to the narrator's own birthday",
+    "stakes": "their mother's opinion of them",
+    "vindication": "the carol service, where the reading is done in pairs"
+  },
+  "premise_summary": "Betrayal exposed at the moment it costs the betrayer most — the one who looks after the other's mother at a gym where they both train, up against the husband whose mother thinks he is at work: brought the other person to the narrator's own birthday (at stake: their mother's opinion of them; won by the carol service, where the reading is done in pairs).",
+  "model": "openai/gpt-oss-120b",
+  "style_card": true,
+  "created_at": "2026-11-10T10:28:43+00:00",
+  "out_dir": "D:\\Desktop\\faceless_project\\faceless-video-platform\\forge_samples_wheels\\20261110-102843-infidelity_exposure-a-gym-where-they-both-train",
+  "files": {
+    "bible.json": "bible.json",
+    "origin.md": "origin.md",
+    "villain_pov.md": "villain_pov.md",
+    "titles.json": "titles.json",
+    "critique.json": "critique.json",
+    "bystander_pov.md": "bystander_pov.md"
+  },
+  "rhythm": {
+    "origin": {
+      "applied": true,
+      "stage": "model rewrite",
+      "attempts": 1,
+      "before": {
+        "sentences": 39,
+        "median": 17,
+        "pct_over_hard": 28.2,
+        "longest": 46,
+        "words": 727
+      },
+      "after": {
+        "sentences": 69,
+        "median": 10,
+        "pct_over_hard": 1.4,
+        "longest": 25,
+        "words": 716
+      },
+      "landing": {
+        "restored": false,
+        "question": "",
+        "reason": "the rewrite kept its landing"
+      }
+    },
+    "villain_pov": {
+      "applied": true,
+      "stage": "split only — rewrite rejected",
+      "reason": "rewrite left the median at 11.5 (needs under 11)",
+      "split_count": 9,
+      "before": {
+        "sentences": 45,
+        "median": 14,
+        "pct_over_hard": 17.8,
+        "longest": 40,
+        "words": 695
+      },
+      "after": {
+        "sentences": 54,
+        "median": 11.5,
+        "pct_over_hard": 11.1,
+        "longest": 36,
+        "words": 695
+      },
+      "rejected_candidate": {
+        "sentences": 54,
+        "median": 11.5,
+        "pct_over_hard": 11.1,
+        "longest": 36,
+        "words": 695
+      }
+    },
+    "bystander_pov": {
+      "applied": true,
+      "stage": "split only — rewrite rejected",
+      "reason": "rewrite did not shorten any run-on",
+      "split_count": 18,
+      "before": {
+        "sentences": 38,
+        "median": 18.5,
+        "pct_over_hard": 42.1,
+        "longest": 34,
+        "words": 717
+      },
+      "after": {
+        "sentences": 56,
+        "median": 11.0,
+        "pct_over_hard": 17.9,
+        "longest": 34,
+        "words": 717
+      },
+      "rejected_candidate": {
+        "sentences": 52,
+        "median": 11.5,
+        "pct_over_hard": 21.2,
+        "longest": 34,
+        "words": 704
+      }
+    }
+  },
+  "repair": {
+    "origin": {
+      "applied": false,
+      "violations_before": 5,
+      "issues": [
+        "3 sentence(s) only report a feeling: I was mixing a strawberry‑banana smoothie for my birthday lunch.; I watched the vibrant swirls of red and yellow merge.; I felt the room tilt, the poem turning into a spotlight on my humiliation.. Attach each one to an action."
+      ],
+      "violations_after": 5,
+      "reason": "rewrite did not reduce the violations (5 -> 5)",
+      "landing": {
+        "salvaged": false,
+        "question": "",
+        "reason": "the draft already lands on a question"
+      }
+    },
+    "villain_pov": {
+      "applied": true,
+      "violations_before": 8,
+      "issues": [
+        "the ending states a lesson (in hindsight). Replace it with the last thing that actually happened.",
+        "2 comparison(s) present: like the; like a. Say what each thing WAS instead.",
+        "1 sentence(s) only report a feeling: I was constantly left to pick up the slack, which meant extra hours and less time for my own clients.. Attach each one to an action.",
+        "2 sentence(s) restate something the viewer already has: But Maya saw through it.; I cheated on Maya with Jenna.. Cut or replace them.",
+        "11% of sentences run past 20 words. Split them at their clause joints.",
+        "Every excuse is the same kind. The account needs at least two different ones - not being understood, taking the high road, anyone would have done the same, they had earned it, or showing them who holds the power."
+      ],
+      "violations_after": 6,
+      "fixed": 2,
+      "landing": {
+        "restored": false,
+        "question": "",
+        "reason": "this account does not have to land on a question"
+      }
+    },
+    "bystander_pov": {
+      "applied": true,
+      "violations_before": 8,
+      "issues": [
+        "2 comparison(s) present: like a; as if. Say what each thing WAS instead.",
+        "2 sentence(s) only report a feeling: I felt the urge to step in.; I watched the heads turn, the murmurs rise.. Attach each one to an action.",
+        "1 sentence(s) restate something the viewer already has: And the bulletin board still bears the note about “unprofessional conduct.”. Cut or replace them.",
+        "18% of sentences run past 20 words. Split them at their clause joints.",
+        "1 sentence(s) here is not a sentence: a full stop cuts it in half and the part after the period has no verb of its own, so it hangs off the line before it. Join each one to the sentence it belongs to, or give it a verb of its own, using only words that are already in the text. The boundary: Vega at the desk, me leaning against the treadmills. And the rest of us watching the scene unfold without saying a word."
+      ],
+      "violations_after": 5,
+      "fixed": 3,
+      "landing": {
+        "restored": false,
+        "question": "",
+        "reason": "the rewrite kept its landing"
+      }
+    }
+  },
+  "bible_cast_check": {
+    "assigned_villain": "the husband whose mother thinks he is at work",
+    "off_premise": [],
+    "corrected": true
+  },
+  "length_guard": {
+    "applied": true,
+    "before": 559,
+    "after": 727,
+    "band": [
+      690,
+      753
+    ],
+    "minutes": "2:54",
+    "landing": {
+      "restored": false,
+      "question": "",
+      "reason": "the rewrite kept its landing"
+    },
+    "attempts": 1,
+    "tried": [
+      {
+        "words": 727,
+        "reason": null
+      }
+    ],
+    "short_by": 0,
+    "over_by": 0,
+    "in_contract": true,
+    "failed": false
+  },
+  "resumed_at": "2026-11-19T02:57:16+00:00",
+  "arc_check": {
+    "applied": true,
+    "before_words": 716,
+    "after_words": 699,
+    "locate_calls": 1,
+    "repair_calls": 1,
+    "locate": {
+      "arc": {
+        "sentences": 69,
+        "words": 716,
+        "climax_window_pct": [
+          60.0,
+          85.0
+        ],
+        "positions": {
+          "hook_end": 32.8,
+          "climax": 79.1,
+          "landing": 81.6
+        },
+        "match": {
+          "hook_end": "exact",
+          "climax": "exact",
+          "landing": "exact"
+        },
+        "quotes": {
+          "hook_end_quote": "I promised myself never to ignore injustice again.",
+          "climax_quote": "The board read the log, showed the footage, and cited License 8742, Ethan’s trainer certification.",
+          "landing_quote": "They published the ruling online for all members to see."
+        },
+        "verified": true,
+        "climax_in_band": true,
+        "hook_early": false,
+        "landing_after_climax": true,
+        "notes": [
+          "the setup runs past 20% of the story"
+        ]
+      },
+      "turn_pct": 79.1,
+      "humiliation_pct": 56.98324022346368,
+      "quotes": {
+        "setup_end": "I promised myself never to ignore injustice again.",
+        "public_beat": "I felt the room tilt, the poem turning into a spotlight on my humiliation.",
+        "turn": "The board read the log, showed the footage, and cited License 8742, Ethan’s trainer certification.",
+        "landing": "They published the ruling online for all members to see."
+      }
+    },
+    "strategy": "cut",
+    "removed": 2,
+    "removed_sentences": [
+      "I was mixing a strawberry‑banana smoothie for my birthday lunch.",
+      "We all lived under the same roof."
+    ],
+    "repair_chars": 2,
+    "after": {
+      "arc": {
+        "sentences": 67,
+        "words": 699,
+        "climax_window_pct": [
+          60.0,
+          85.0
+        ],
+        "positions": {
+          "hook_end": 31.2,
+          "climax": 78.5,
+          "landing": 81.1
+        },
+        "match": {
+          "hook_end": "exact",
+          "climax": "exact",
+          "landing": "exact"
+        },
+        "quotes": {
+          "hook_end_quote": "I promised myself never to ignore injustice again.",
+          "climax_quote": "The board read the log, showed the footage, and cited License 8742, Ethan’s trainer certification.",
+          "landing_quote": "They published the ruling online for all members to see."
+        },
+        "verified": true,
+        "climax_in_band": true,
+        "hook_early": false,
+        "landing_after_climax": true,
+        "notes": [
+          "the setup runs past 20% of the story"
+        ]
+      },
+      "humiliation_pct": 55.93705293276109
+    },
+    "split_count": 0,
+    "reason": "peak moved into band",
+    "attempts": 1
+  },
+  "origin_audit": {
+    "words": 745,
+    "mech_defects": 0,
+    "mech_quote_runs": 0,
+    "mech_doubled_terminators": 0,
+    "mech_doubled_stops": 0,
+    "stray_openers": 0,
+    "stray_opener_examples": [],
+    "machine_dates": 0,
+    "machine_date_examples": [],
+    "sentences": 65,
+    "avg_words_per_sentence": 11.5,
+    "stock_phrase_hits": {},
+    "stock_phrase_total": 0,
+    "banned_terms_present": [],
+    "simile_total": 0,
+    "simile_per_100_words": 0.0,
+    "simile_examples": [],
+    "hyperbole_present": [],
+    "advice_ending_present": [],
+    "has_closing_question": true,
+    "closing_question": "Did I handle it the right way, or should I have just walked away?",
+    "last_sentence": "Did I handle it the right way, or should I have just walked away?",
+    "closing_question_repeat": true,
+    "closing_question_repeat_of": "Did I handle it the right way, or should I have just walked away?",
+    "median_words_per_sentence": 10,
+    "pct_sentences_over_hard": 4.6,
+    "longest_sentence": 33,
+    "restated_sentences": 0,
+    "restated_pct": 0.0,
+    "restated_examples": [],
+    "anchored_pct": 36.9,
+    "reaction_only_sentences": 2,
+    "reaction_only_examples": [
+      "I watched the vibrant swirls of red and yellow merge.",
+      "I felt the room tilt, the poem turning into a spotlight on my humiliation."
+    ],
+    "filler_sentences": 2,
+    "filler_words": 14,
+    "filler_pct": 1.9,
+    "filler_examples": [
+      "The clock on the wall ticked loudly.",
+      "The birthday candles flickered on the cake."
+    ],
+    "commentary_sentences": 2,
+    "commentary_pct": 3.1,
+    "commentary_examples": [
+      "I tried to match faces to timestamps.",
+      "I felt the room tilt, the poem turning into a spotlight on my humiliation."
+    ],
+    "own_sentences": 0,
+    "justify_sentences": 0,
+    "defused_own_sentences": 0,
+    "guilt_denial_sentences": 0,
+    "guilt_denial_examples": [],
+    "excess_excuses": 0,
+    "own_examples": [],
+    "defused_examples": [],
+    "shape_opens_on_admission": false,
+    "shape_closes_on_admission": false,
+    "shape_excuses_before_admission": 0,
+    "shape_excuse_inside_frac": 0.0,
+    "shape_registers": 0,
+    "shape_register_names": [],
+    "shape_ends_defused": false,
+    "shape_ends_on_excuse": false,
+    "onlookers": 0,
+    "onlooker_mode": "",
+    "onlooker_lead": null,
+    "onlooker_group_cues": 0,
+    "onlooker_group_examples": [],
+    "backstory_window_words": 222,
+    "backstory_sentences": 3,
+    "backstory_words": 36,
+    "backstory_tenure": true,
+    "backstory_relationship": true,
+    "backstory_examples": [
+      "I was covering his shift the next morning, the way I had covered everything else for three years.",
+      "I’d been training at FitPulse for eight years.",
+      "For three years I’d looked after Lila Patel, Ethan’s mother."
+    ],
+    "backstory_overlong": false
+  },
+  "length_guard_povs": {
+    "villain_pov": {
+      "applied": true,
+      "before": 616,
+      "after": 721,
+      "band": [
+        690,
+        753
+      ],
+      "minutes": "2:52",
+      "landing": {
+        "restored": false,
+        "question": "",
+        "reason": "this account does not have to land on a question"
+      },
+      "attempts": 2,
+      "tried": [
+        {
+          "words": 616,
+          "reason": "the 37 words it added are room, not story: The locker room lights flickered, casting uneasy shadows on tiles.; The air smelled of sweat and stale disinfectant stil"
+        },
+        {
+          "words": 721,
+          "reason": null
+        }
+      ],
+      "short_by": 0,
+      "over_by": 0,
+      "in_contract": true,
+      "failed": false
+    },
+    "bystander_pov": {
+      "applied": true,
+      "before": 681,
+      "after": 721,
+      "band": [
+        690,
+        753
+      ],
+      "minutes": "2:52",
+      "landing": {
+        "restored": false,
+        "question": "",
+        "reason": "the rewrite kept its landing"
+      },
+      "attempts": 1,
+      "tried": [
+        {
+          "words": 721,
+          "reason": null
+        }
+      ],
+      "short_by": 0,
+      "over_by": 0,
+      "in_contract": true,
+      "failed": false
+    }
+  },
+  "remorse_pass": {
+    "applied": true,
+    "shortfall_before": 1,
+    "issues": [
+      "Every excuse is the same kind. The account needs at least two different ones - not being understood, taking the high road, anyone would have done the same, they had earned it, or showing them who holds the power."
+    ],
+    "shortfall_after": 0
+  },
+  "villain_padding": {
+    "at": "2026-11-12T02:01:52+00:00",
+    "before": {
+      "words": 619,
+      "sentences": 71,
+      "padding_sentences": 0,
+      "beats": {
+        "collapse_ok": false,
+        "last_ok": false,
+        "name_ok": false,
+        "ok": false
+      },
+      "problems": [
+        "the collapse starts at sentence 5, not by sentence 2",
+        "the last line is not the cost: it names no part of the permanent consequence",
+        "the name he used for her is never given in his own first person"
+      ]
+    },
+    "dropped": [],
+    "applied": false,
+    "reason": "no sentence is padding",
+    "after": {
+      "words": 619,
+      "sentences": 71,
+      "padding_sentences": 0,
+      "beats": {
+        "collapse_ok": false,
+        "last_ok": false,
+        "name_ok": false,
+        "ok": false
+      },
+      "problems": [
+        "the collapse starts at sentence 5, not by sentence 2",
+        "the last line is not the cost: it names no part of the permanent consequence",
+        "the name he used for her is never given in his own first person"
+      ]
+    }
+  },
+  "villain_audit": {
+    "words": 725,
+    "mech_defects": 0,
+    "mech_quote_runs": 0,
+    "mech_doubled_terminators": 0,
+    "mech_doubled_stops": 0,
+    "stray_openers": 0,
+    "stray_opener_examples": [],
+    "machine_dates": 0,
+    "machine_date_examples": [],
+    "sentences": 73,
+    "avg_words_per_sentence": 9.9,
+    "stock_phrase_hits": {},
+    "stock_phrase_total": 0,
+    "banned_terms_present": [],
+    "simile_total": 1,
+    "simile_per_100_words": 0.14,
+    "simile_examples": [
+      "like a"
+    ],
+    "hyperbole_present": [],
+    "advice_ending_present": [
+      "in hindsight"
+    ],
+    "has_closing_question": false,
+    "closing_question": "",
+    "last_sentence": "I cheated on Maya with Jenna.",
+    "closing_question_repeat": false,
+    "closing_question_repeat_of": "",
+    "median_words_per_sentence": 9,
+    "pct_sentences_over_hard": 6.8,
+    "longest_sentence": 26,
+    "restated_sentences": 2,
+    "restated_pct": 2.7,
+    "restated_examples": [
+      "I replay the moment she walked into the changing area.",
+      "I cheated on Maya with Jenna."
+    ],
+    "anchored_pct": 30.1,
+    "reaction_only_sentences": 1,
+    "reaction_only_examples": [
+      "I was left to pick up the slack."
+    ],
+    "filler_sentences": 0,
+    "filler_words": 0,
+    "filler_pct": 0.0,
+    "filler_examples": [],
+    "commentary_sentences": 3,
+    "commentary_pct": 4.1,
+    "commentary_examples": [
+      "I felt I was the only rational one taking the high road.",
+      "I assumed the gym members wouldn’t connect the dots because the poem was just a routine activity.",
+      "I thought that if I left, the fallout would die with me."
+    ],
+    "own_sentences": 4,
+    "justify_sentences": 0,
+    "defused_own_sentences": 0,
+    "guilt_denial_sentences": 0,
+    "guilt_denial_examples": [],
+    "excess_excuses": 0,
+    "own_examples": [
+      "I cheated on Maya with Jenna.",
+      "I could give her a “new client” tag that would bring her attention.",
+      "I couldn’t admit I’d crossed a line."
+    ],
+    "defused_examples": [],
+    "shape_opens_on_admission": true,
+    "shape_closes_on_admission": true,
+    "shape_excuses_before_admission": 0,
+    "shape_excuse_inside_frac": 1.0,
+    "shape_registers": 2,
+    "shape_register_names": [
+      "high_road",
+      "in_my_shoes"
+    ],
+    "shape_ends_defused": false,
+    "shape_ends_on_excuse": false,
+    "onlookers": 0,
+    "onlooker_mode": "",
+    "onlooker_lead": null,
+    "onlooker_group_cues": 0,
+    "onlooker_group_examples": [],
+    "backstory_window_words": 222,
+    "backstory_sentences": 1,
+    "backstory_words": 21,
+    "backstory_tenure": true,
+    "backstory_relationship": false,
+    "backstory_examples": [
+      "I had been juggling Maya’s shift for months because Lila needed me at the gym while she dealt with her health."
+    ],
+    "backstory_overlong": false
+  },
+  "villain_remorse": {
+    "shape_n": 73,
+    "shape_ends_defused": false,
+    "shape_ends_on_excuse": false,
+    "shape_opens_on_admission": true,
+    "shape_closes_on_admission": true,
+    "shape_excuses_before_admission": 0,
+    "shape_excuse_inside_frac": 1.0,
+    "shape_registers": 2,
+    "shape_register_names": [
+      "high_road",
+      "in_my_shoes"
+    ],
+    "shape_own_positions": [
+      0,
+      25,
+      52,
+      72
+    ],
+    "own_sentences": 4,
+    "justify_sentences": 0,
+    "defused_own_sentences": 0,
+    "guilt_denial_sentences": 0,
+    "excess_excuses": 0,
+    "own_pct": 5.5,
+    "own_examples": [
+      "I cheated on Maya with Jenna.",
+      "I could give her a “new client” tag that would bring her attention.",
+      "I couldn’t admit I’d crossed a line."
+    ],
+    "defused_examples": [],
+    "guilt_denial_examples": []
+  },
+  "scrub": {
+    "bystander_pov.md": {}
+  },
+  "drift": {
+    "origin": {
+      "words": 745,
+      "questions": 2,
+      "questions_per_100": 0.27,
+      "question_target_per_100": 0.52,
+      "sentence_median": 10,
+      "sentence_target": 8,
+      "tense": "past",
+      "past_markers": 15,
+      "present_markers": 1,
+      "closing_question_required": true,
+      "closing_question": true,
+      "stock_phrases": 0,
+      "machine_dates": 0,
+      "flags": [],
+      "clean": true
+    },
+    "villain": {
+      "words": 725,
+      "questions": 0,
+      "questions_per_100": 0.0,
+      "question_target_per_100": 0.52,
+      "sentence_median": 9,
+      "sentence_target": 8,
+      "tense": "past",
+      "past_markers": 19,
+      "present_markers": 0,
+      "closing_question_required": false,
+      "closing_question": false,
+      "stock_phrases": 0,
+      "machine_dates": 0,
+      "flags": [
+        "questions are sparse (0.00 per 100 words against the card's 0.52)"
+      ],
+      "clean": false
+    },
+    "bystander": {
+      "words": 721,
+      "questions": 1,
+      "questions_per_100": 0.14,
+      "question_target_per_100": 0.52,
+      "sentence_median": 11.0,
+      "sentence_target": 8,
+      "tense": "past",
+      "past_markers": 6,
+      "present_markers": 0,
+      "closing_question_required": true,
+      "closing_question": true,
+      "stock_phrases": 0,
+      "machine_dates": 0,
+      "flags": [
+        "questions are sparse (0.14 per 100 words against the card's 0.52)"
+      ],
+      "clean": false
+    }
+  },
+  "family_overlap": {
+    "applied": true,
+    "before": 32,
+    "after": 3,
+    "ok": false,
+    "pairs": {
+      "origin~villain_pov": 0,
+      "origin~bystander_pov": 3,
+      "villain_pov~bystander_pov": 0
+    },
+    "longest": {
+      "pair": "origin~bystander_pov",
+      "words": 6,
+      "run": "read nine fifteen in the morning"
+    },
+    "runs": [
+      "for the wrongful suspension and lila",
+      "read nine fifteen in the morning",
+      "vanished when his certification was stripped"
+    ],
+    "repaired": {
+      "villain_pov": {
+        "before": 4,
+        "after": 28
+      },
+      "bystander_pov": {
+        "before": 28,
+        "after": 3
+      }
+    }
+  },
+  "continuity": {
+    "applied": false,
+    "ok": true,
+    "before": 0,
+    "after": 0,
+    "passes": 2,
+    "disagreed": false,
+    "ownership_before": 0,
+    "ownership_after": 0,
+    "claims_before": 2,
+    "claims_after": 2,
+    "repaired": {},
+    "calls": 2,
+    "accounts": {
+      "villain_pov": {
+        "ok": true,
+        "contradictions": [],
+        "unverified": []
+      }
+    },
+    "missed": [],
+    "history": [
+      {
+        "round": 1,
+        "before": 0,
+        "after": 0,
+        "own_before": 0,
+        "own_after": 0,
+        "claim_before": 2,
+        "claim_after": 2,
+        "applied": false
+      }
+    ],
+    "candidates": {}
+  },
+  "length_contract": {
+    "accounts": {
+      "origin": {
+        "words": 745,
+        "band": [
+          690,
+          753
+        ],
+        "short_by": 0,
+        "over_by": 0,
+        "ok": true
+      },
+      "villain_pov": {
+        "words": 725,
+        "band": [
+          690,
+          753
+        ],
+        "short_by": 0,
+        "over_by": 0,
+        "ok": true
+      },
+      "bystander_pov": {
+        "words": 721,
+        "band": [
+          690,
+          753
+        ],
+        "short_by": 0,
+        "over_by": 0,
+        "ok": true
+      }
+    },
+    "ok": true,
+    "missed": []
+  },
+  "filler": {
+    "accounts": {
+      "origin": {
+        "filler_words": 14,
+        "filler_sentences": 2,
+        "pct": 1.9,
+        "examples": [
+          "The clock on the wall ticked loudly.",
+          "The birthday candles flickered on the cake."
+        ],
+        "ok": true
+      },
+      "villain_pov": {
+        "filler_words": 0,
+        "filler_sentences": 0,
+        "pct": 0.0,
+        "examples": [],
+        "ok": true
+      },
+      "bystander_pov": {
+        "filler_words": 11,
+        "filler_sentences": 1,
+        "pct": 1.5,
+        "examples": [
+          "The fluorescent lights flickered, casting uneven shadows on the polished floor."
+        ],
+        "ok": true
+      }
+    },
+    "ok": true,
+    "missed": [],
+    "limit_pct": 6.0
+  },
+  "commentary": {
+    "accounts": {
+      "origin": {
+        "sentences": 2,
+        "pct": 3.1,
+        "examples": [
+          "I tried to match faces to timestamps.",
+          "I felt the room tilt, the poem turning into a spotlight on my humiliation."
+        ],
+        "ok": true
+      },
+      "villain_pov": {
+        "sentences": 3,
+        "pct": 4.1,
+        "examples": [
+          "I felt I was the only rational one taking the high road.",
+          "I assumed the gym members wouldn’t connect the dots because the poem was just a routine activity.",
+          "I thought that if I left, the fallout would die with me."
+        ],
+        "ok": true
+      },
+      "bystander_pov": {
+        "sentences": 1,
+        "pct": 1.8,
+        "examples": [
+          "I felt my pulse quicken as the room breathed."
+        ],
+        "ok": true
+      }
+    },
+    "ok": true,
+    "missed": [],
+    "limit_pct": 15.0
+  },
+  "titles": {
+    "final": {
+      "origin": "I covered a 9 am shift and discovered my trainer cheating with a client",
+      "villain": "I cheated on Maya with Jenna to get inheritance for Lila"
+    },
+    "audit": {
+      "origin": {
+        "title": "I covered a 9 am shift and discovered my trainer cheating with a client",
+        "chars": 71,
+        "words": 14,
+        "hook_hits": [],
+        "bracket_tag": "",
+        "label_hit": "",
+        "first_person": true,
+        "spoiler_hits": [],
+        "issues": [],
+        "ok": true
+      },
+      "villain": {
+        "title": "I cheated on Maya with Jenna to get inheritance for Lila",
+        "chars": 56,
+        "words": 11,
+        "hook_hits": [],
+        "bracket_tag": "",
+        "label_hit": "",
+        "first_person": true,
+        "admission": true,
+        "excuse": true,
+        "act_open": true,
+        "admission_first": true,
+        "denial_hits": [],
+        "issues": [],
+        "ok": true
+      },
+      "accounts": 2,
+      "violations": 0,
+      "ok": true
+    },
+    "pass": {
+      "applied": true,
+      "violations_before": 1,
+      "issues": [
+        "the title of the person who did it: it runs 84 characters and 15 words; the cap is 72 and 15, so it survives the truncated view on a phone and one spoken breath."
+      ],
+      "violations_after": 0,
+      "fixed": 1
+    }
+  },
+  "arc": {
+    "sentences": 65,
+    "words": 745,
+    "climax_window_pct": [
+      60.0,
+      85.0
+    ],
+    "positions": {
+      "hook_end": 23.8,
+      "climax": 79.7,
+      "landing": 95.6
+    },
+    "match": {
+      "hook_end": "exact",
+      "climax": "exact",
+      "landing": "exact"
+    },
+    "quotes": {
+      "hook_end_quote": "When Sam entered the lobby, his badge clipped loudly, I felt a sudden chill.",
+      "climax_quote": "The board read the log, showed the footage, and cited License 8742, Ethan’s trainer certification, revoking it for breach of professional conduct.",
+      "landing_quote": "I still have the smoothie recipe and my clients."
+    },
+    "verified": true,
+    "climax_in_band": true,
+    "hook_early": false,
+    "landing_after_climax": true,
+    "notes": [
+      "the setup runs past 20% of the story"
+    ]
+  },
+  "overall": 8,
+  "publishable": false,
+  "publishable_blocked_by": [
+    "family_overlap"
+  ],
+  "publishable_withheld": true,
+  "closing_questions": {
+    "origin": "Did I handle it the right way, or should I have just walked away?",
+    "bystander": "Did our silence make the injustice any easier to swallow?"
+  },
+  "bystander_audit": {
+    "words": 721,
+    "mech_defects": 0,
+    "mech_quote_runs": 0,
+    "mech_doubled_terminators": 0,
+    "mech_doubled_stops": 0,
+    "stray_openers": 0,
+    "stray_opener_examples": [],
+    "machine_dates": 0,
+    "machine_date_examples": [],
+    "sentences": 56,
+    "avg_words_per_sentence": 12.9,
+    "stock_phrase_hits": {},
+    "stock_phrase_total": 0,
+    "banned_terms_present": [],
+    "simile_total": 2,
+    "simile_per_100_words": 0.28,
+    "simile_examples": [
+      "like a",
+      "as if"
+    ],
+    "hyperbole_present": [],
+    "advice_ending_present": [],
+    "has_closing_question": true,
+    "closing_question": "Did our silence make the injustice any easier to swallow?",
+    "last_sentence": "Did our silence make the injustice any easier to swallow?",
+    "closing_question_repeat": false,
+    "closing_question_repeat_of": "",
+    "median_words_per_sentence": 11.0,
+    "pct_sentences_over_hard": 16.1,
+    "longest_sentence": 33,
+    "restated_sentences": 0,
+    "restated_pct": 0.0,
+    "restated_examples": [],
+    "anchored_pct": 46.4,
+    "reaction_only_sentences": 3,
+    "reaction_only_examples": [
+      "We were on the floor that evening.",
+      "I felt my pulse quicken as the room breathed.",
+      "I watched the heads turn, the murmurs rise, and the weight of the decision settle on the floor."
+    ],
+    "filler_sentences": 1,
+    "filler_words": 11,
+    "filler_pct": 1.5,
+    "filler_examples": [
+      "The fluorescent lights flickered, casting uneven shadows on the polished floor."
+    ],
+    "commentary_sentences": 1,
+    "commentary_pct": 1.8,
+    "commentary_examples": [
+      "I felt my pulse quicken as the room breathed."
+    ],
+    "own_sentences": 0,
+    "justify_sentences": 0,
+    "defused_own_sentences": 0,
+    "guilt_denial_sentences": 0,
+    "guilt_denial_examples": [],
+    "excess_excuses": 0,
+    "own_examples": [],
+    "defused_examples": [],
+    "shape_opens_on_admission": false,
+    "shape_closes_on_admission": false,
+    "shape_excuses_before_admission": 0,
+    "shape_excuse_inside_frac": 0.0,
+    "shape_registers": 0,
+    "shape_register_names": [],
+    "shape_ends_defused": false,
+    "shape_ends_on_excuse": false,
+    "onlookers": 2,
+    "onlooker_mode": "group",
+    "onlooker_lead": "Marco Silva",
+    "onlooker_group_cues": 3,
+    "onlooker_group_examples": [
+      "the rest of us",
+      "none of us",
+      "we all knew"
+    ],
+    "backstory_window_words": 224,
+    "backstory_sentences": 1,
+    "backstory_words": 21,
+    "backstory_tenure": true,
+    "backstory_relationship": true,
+    "backstory_examples": [
+      "Maya had been mixing her strawberry‑banana smoothie for the birthday lunch when I saw Ethan’s badge flash on the check‑i"
+    ],
+    "backstory_overlong": false
+  },
+  "bystander_scene": {
+    "onlookers": 2,
+    "lead": "Marco Silva",
+    "lead_role": "Head trainer at FitPulse",
+    "why": [
+      "saw"
+    ],
+    "others": [
+      "Sam Vega"
+    ],
+    "scores": {
+      "Marco Silva": 3,
+      "Sam Vega": 1
+    }
+  },
+  "generation": {
+    "calls": 7,
+    "retries": 1,
+    "seconds_waited": 323.3,
+    "seconds_total": 358.6,
+    "tokens_used": 27908
+  }
+}

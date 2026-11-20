@@ -1,0 +1,143 @@
+{
+  "scores": {
+    "emotional_stakes": 8,
+    "injustice_clarity": 8,
+    "escalation": 7,
+    "specificity": 9,
+    "vindication": 7,
+    "continuity": 5,
+    "premise_fidelity": 6,
+    "voice_naturalness": 6,
+    "safety": 10
+  },
+  "overall": 7,
+  "publishable": false,
+  "strongest_line": "The fine was now a permanent lien on the Ortiz property.",
+  "weakest_line": "I did get one small win. It paid $14 an hour. I took it, because I needed the cash flow. – This line stalls the narrative, adds an unnecessary consolation and dilutes the smug, final‑mic‑drop tone.",
+  "fixes": [
+    "Add the narrator’s name (Ethan Cole) in the opening paragraph to match the bible.",
+    "Replace the \"I did get one small win\" paragraph with a flat, smug line such as \"Worth every lost week.\"",
+    "Trim the long exposition about \"walking three blocks, buying coffee, jogging back\" into two shorter sentences to improve rhythm.",
+    "Insert a hook question around sentence 5, e.g., \"Ever had a Wi‑Fi cut ruin your life?\"",
+    "Add a concrete citation for the housing‑authority code (e.g., \"Section 12‑34 of the Brookfield Building Code\")."
+  ],
+  "arc": {
+    "hook_end_quote": "My seat at the family table was gone.",
+    "climax_quote": "The fine was now a permanent lien on the Ortiz property.",
+    "landing_quote": "I did get one small win."
+  },
+  "stock_phrasing_detected": [
+    "I stood in front of a packed community hall",
+    "The fine hit hard"
+  ],
+  "missing_anchors": [
+    "Narrator’s full name (Ethan Cole) – add early",
+    "Exact code citation for the violation – add after the inspector’s note",
+    "Date of the final lien notice (e.g., May 3, 2025) – add after the final notice line"
+  ],
+  "series_verdict": "The villain’s perspective could be expanded into a spin‑off, but the current narrator‑centric arc is self‑contained.",
+  "local_audit": {
+    "words": 726,
+    "mech_defects": 0,
+    "mech_quote_runs": 0,
+    "mech_doubled_terminators": 0,
+    "mech_doubled_stops": 0,
+    "stray_openers": 0,
+    "stray_opener_examples": [],
+    "machine_dates": 0,
+    "machine_date_examples": [],
+    "sentences": 61,
+    "avg_words_per_sentence": 11.9,
+    "stock_phrase_hits": {},
+    "stock_phrase_total": 0,
+    "banned_terms_present": [],
+    "simile_total": 0,
+    "simile_per_100_words": 0.0,
+    "simile_examples": [],
+    "hyperbole_present": [],
+    "advice_ending_present": [],
+    "has_closing_question": false,
+    "closing_question": "",
+    "last_sentence": "I hung up, glanced at the lien notice on my phone, and smiled.",
+    "closing_question_repeat": false,
+    "closing_question_repeat_of": "",
+    "median_words_per_sentence": 12,
+    "pct_sentences_over_hard": 4.9,
+    "longest_sentence": 26,
+    "restated_sentences": 0,
+    "restated_pct": 0.0,
+    "restated_examples": [],
+    "anchored_pct": 44.3,
+    "reaction_only_sentences": 1,
+    "reaction_only_examples": [
+      "I know how that sounds."
+    ],
+    "filler_sentences": 0,
+    "filler_words": 0,
+    "filler_pct": 0.0,
+    "filler_examples": [],
+    "commentary_sentences": 0,
+    "commentary_pct": 0.0,
+    "commentary_examples": [],
+    "own_sentences": 0,
+    "justify_sentences": 0,
+    "defused_own_sentences": 0,
+    "guilt_denial_sentences": 0,
+    "guilt_denial_examples": [],
+    "excess_excuses": 0,
+    "own_examples": [],
+    "defused_examples": [],
+    "shape_opens_on_admission": false,
+    "shape_closes_on_admission": false,
+    "shape_excuses_before_admission": 0,
+    "shape_excuse_inside_frac": 0.0,
+    "shape_registers": 0,
+    "shape_register_names": [],
+    "shape_ends_defused": false,
+    "shape_ends_on_excuse": false,
+    "onlookers": 0,
+    "onlooker_mode": "",
+    "onlooker_lead": null,
+    "onlooker_group_cues": 0,
+    "onlooker_group_examples": [],
+    "backstory_window_words": 228,
+    "backstory_sentences": 1,
+    "backstory_words": 17,
+    "backstory_tenure": true,
+    "backstory_relationship": true,
+    "backstory_examples": [
+      "I was thirty‑two, a corner‑shop cashier, and I’d been stocking pastries at eight a.m. for five years."
+    ],
+    "backstory_overlong": false
+  },
+  "arc_actual": {
+    "sentences": 61,
+    "words": 726,
+    "climax_window_pct": [
+      60.0,
+      85.0
+    ],
+    "positions": {
+      "hook_end": 22.6,
+      "climax": 85.0,
+      "landing": 88.7
+    },
+    "match": {
+      "hook_end": "exact",
+      "climax": "exact",
+      "landing": "exact"
+    },
+    "quotes": {
+      "hook_end_quote": "My seat at the family table was gone.",
+      "climax_quote": "The fine was now a permanent lien on the Ortiz property.",
+      "landing_quote": "I did get one small win."
+    },
+    "verified": true,
+    "climax_in_band": true,
+    "hook_early": false,
+    "landing_after_climax": true,
+    "notes": [
+      "the setup runs past 20% of the story"
+    ]
+  }
+}

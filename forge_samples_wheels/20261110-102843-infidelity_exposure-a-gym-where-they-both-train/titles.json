@@ -1,0 +1,52 @@
+{
+  "titles": {
+    "origin": "I found his affair, and the licensing board revoked his licence.",
+    "villain": "I cheated on Maya because Lila needed it, so they revoked my licence."
+  },
+  "audit": {
+    "origin": {
+      "title": "I found his affair, and the licensing board revoked his licence.",
+      "chars": 64,
+      "words": 11,
+      "hook_hits": [],
+      "bracket_tag": "",
+      "label_hit": "",
+      "first_person": true,
+      "outcome_hits": [
+        "revoked his"
+      ],
+      "ending_second": true,
+      "issues": [],
+      "ok": true
+    },
+    "villain": {
+      "title": "I cheated on Maya because Lila needed it, so they revoked my licence.",
+      "chars": 69,
+      "words": 13,
+      "hook_hits": [],
+      "bracket_tag": "",
+      "label_hit": "",
+      "first_person": true,
+      "admission": true,
+      "excuse": true,
+      "cost": true,
+      "act_open": true,
+      "admission_first": true,
+      "denial_hits": [],
+      "issues": [],
+      "ok": true
+    },
+    "accounts": 2,
+    "violations": 0,
+    "ok": true
+  },
+  "pass": {
+    "applied": true,
+    "violations_before": 1,
+    "issues": [
+      "the title of the person who did it: it runs 84 characters and 15 words; the cap is 72 and 15, so it survives the truncated view on a phone and one spoken breath."
+    ],
+    "violations_after": 0,
+    "fixed": 1
+  }
+}

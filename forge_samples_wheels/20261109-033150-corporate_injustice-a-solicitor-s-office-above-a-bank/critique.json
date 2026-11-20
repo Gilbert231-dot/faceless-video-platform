@@ -1,0 +1,145 @@
+{
+  "scores": {
+    "emotional_stakes": 9,
+    "injustice_clarity": 9,
+    "escalation": 8,
+    "specificity": 9,
+    "vindication": 9,
+    "continuity": 10,
+    "premise_fidelity": 9,
+    "voice_naturalness": 6,
+    "safety": 10
+  },
+  "overall": 8,
+  "publishable": false,
+  "strongest_line": "The board discovered Ethan had signed the delivery log under the driver’s name to cover his personal use of the company van for a move.",
+  "weakest_line": "I’d spent twelve years climbing the ranks at Harbor Legal Services.",
+  "weak_reason": "Starts with bland exposition instead of immediate action, repeats later and fails to hook the viewer.",
+  "fixes": [
+    "Rewrite the opening to begin with Ethan slapping the note on the desk, dropping the narrator into the conflict immediately",
+    "Remove the redundant sentence “I was thirty‑eight, the operations manager at Harbor Legal Services” and tighten age references",
+    "Insert a brief rhetorical hook early, e.g., “Ever been blindsided by a boss you trusted?”",
+    "Break sentences longer than 25 words into two shorter ones to improve rhythm",
+    "Add the name of the professional conduct board and its decision date to provide a concrete anchor"
+  ],
+  "arc": {
+    "hook_end_quote": "I gathered a single box of personal items while the heat of a hundred strangers watched my stunned face.",
+    "climax_quote": "I presented the evidence during my exit interview.",
+    "landing_quote": "Two weeks later, Marco Silva, the apprentice I’d mentored who now owned Harbor Depot, called."
+  },
+  "stock_phrasing_detected": [
+    "by the time I turned thirty‑eight",
+    "I’m running a department that actually respects my expertise"
+  ],
+  "missing_anchors": [
+    "Name of the city professional conduct board that banned Ethan",
+    "Exact date of the board’s decision on Ethan’s misconduct"
+  ],
+  "series_verdict": "The villain and bystander POVs provide enough material for a compelling follow‑up series.",
+  "local_audit": {
+    "words": 709,
+    "mech_defects": 0,
+    "mech_quote_runs": 0,
+    "mech_doubled_terminators": 0,
+    "mech_doubled_stops": 0,
+    "stray_openers": 0,
+    "stray_opener_examples": [],
+    "machine_dates": 0,
+    "machine_date_examples": [],
+    "sentences": 59,
+    "avg_words_per_sentence": 12.0,
+    "stock_phrase_hits": {},
+    "stock_phrase_total": 0,
+    "banned_terms_present": [],
+    "simile_total": 0,
+    "simile_per_100_words": 0.0,
+    "simile_examples": [],
+    "hyperbole_present": [],
+    "advice_ending_present": [],
+    "has_closing_question": true,
+    "closing_question": "Do you think I should keep the severance money knowing the firm’s record still tarnishes my name?",
+    "last_sentence": "Do you think I should keep the severance money knowing the firm’s record still tarnishes my name?",
+    "closing_question_repeat": true,
+    "closing_question_repeat_of": "Do you think I should keep the severance money knowing the firm’s record still tarnishes my name?",
+    "median_words_per_sentence": 11,
+    "pct_sentences_over_hard": 6.8,
+    "longest_sentence": 25,
+    "restated_sentences": 0,
+    "restated_pct": 0.0,
+    "restated_examples": [],
+    "anchored_pct": 45.8,
+    "reaction_only_sentences": 1,
+    "reaction_only_examples": [
+      "I stared at the crisp paper, thinking about my aging mother’s medication bills."
+    ],
+    "filler_sentences": 0,
+    "filler_words": 0,
+    "filler_pct": 0.0,
+    "filler_examples": [],
+    "commentary_sentences": 0,
+    "commentary_pct": 0.0,
+    "commentary_examples": [],
+    "own_sentences": 1,
+    "justify_sentences": 0,
+    "defused_own_sentences": 0,
+    "guilt_denial_sentences": 0,
+    "guilt_denial_examples": [],
+    "excess_excuses": 0,
+    "own_examples": [
+      "Twelve years of climbing the ranks there did not buy me one phone call before they decided it was my fault."
+    ],
+    "defused_examples": [],
+    "shape_opens_on_admission": true,
+    "shape_closes_on_admission": false,
+    "shape_excuses_before_admission": 0,
+    "shape_excuse_inside_frac": 0.0,
+    "shape_registers": 0,
+    "shape_register_names": [],
+    "shape_ends_defused": false,
+    "shape_ends_on_excuse": false,
+    "onlookers": 0,
+    "onlooker_mode": "",
+    "onlooker_lead": null,
+    "onlooker_group_cues": 0,
+    "onlooker_group_examples": [],
+    "backstory_window_words": 222,
+    "backstory_sentences": 1,
+    "backstory_words": 21,
+    "backstory_tenure": true,
+    "backstory_relationship": true,
+    "backstory_examples": [
+      "Twelve years of climbing the ranks there did not buy me one phone call before they decided it was my fault."
+    ],
+    "backstory_overlong": false
+  },
+  "arc_actual": {
+    "sentences": 59,
+    "words": 709,
+    "climax_window_pct": [
+      60.0,
+      85.0
+    ],
+    "positions": {
+      "hook_end": 53.7,
+      "climax": 67.8,
+      "landing": 78.3
+    },
+    "match": {
+      "hook_end": "exact",
+      "climax": "exact",
+      "landing": "exact"
+    },
+    "quotes": {
+      "hook_end_quote": "I gathered a single box of personal items while the heat of a hundred strangers watched my stunned face.",
+      "climax_quote": "I presented the evidence during my exit interview.",
+      "landing_quote": "Two weeks later, Marco Silva, the apprentice I’d mentored who now owned Harbor Depot, called."
+    },
+    "verified": true,
+    "climax_in_band": true,
+    "hook_early": false,
+    "landing_after_climax": true,
+    "notes": [
+      "the setup runs past 20% of the story"
+    ]
+  }
+}

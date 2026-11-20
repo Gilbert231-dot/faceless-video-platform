@@ -1,0 +1,1080 @@
+{
+  "schema": 1,
+  "archetype": "bureaucratic_wall",
+  "premise": {
+    "archetype": "bureaucratic_wall",
+    "world": "a builder's warranty department",
+    "narrator_role": "a mother of three on a fixed monthly payment",
+    "villain": "the person who signed the refusal letter",
+    "injustice": "moved the case to a new team and lost the history",
+    "stakes": "the tenancy that ends in six weeks",
+    "vindication": "the bank's transaction log, which shows the payment cleared"
+  },
+  "model": "openai/gpt-oss-120b",
+  "povs": [
+    "villain",
+    "bystander"
+  ],
+  "titles": true,
+  "rhythm": true,
+  "arc": true,
+  "seed": null,
+  "style_card": true,
+  "expected": [
+    "bible",
+    "origin",
+    "villain",
+    "bystander",
+    "titles",
+    "critic"
+  ],
+  "done": [
+    "bible",
+    "origin:draft",
+    "origin:length",
+    "origin:rhythm",
+    "origin:repair",
+    "origin:arc",
+    "origin",
+    "villain:draft",
+    "villain:length",
+    "villain:rhythm",
+    "villain:repair",
+    "villain:remorse",
+    "villain:padding",
+    "villain",
+    "titles",
+    "critic",
+    "bystander:draft",
+    "bystander:length",
+    "bystander:rhythm",
+    "bystander:repair",
+    "bystander"
+  ],
+  "manifest": {
+    "archetype": "bureaucratic_wall",
+    "archetype_label": "Faceless institution says no -> the narrator makes it their problem",
+    "premise": {
+      "archetype": "bureaucratic_wall",
+      "world": "a builder's warranty department",
+      "narrator_role": "a mother of three on a fixed monthly payment",
+      "villain": "the person who signed the refusal letter",
+      "injustice": "moved the case to a new team and lost the history",
+      "stakes": "the tenancy that ends in six weeks",
+      "vindication": "the bank's transaction log, which shows the payment cleared"
+    },
+    "premise_summary": "Faceless institution says no -> the narrator makes it their problem — a mother of three on a fixed monthly payment at a builder's warranty department, up against the person who signed the refusal letter: moved the case to a new team and lost the history (at stake: the tenancy that ends in six weeks; won by the bank's transaction log, which shows the payment cleared).",
+    "model": "openai/gpt-oss-120b",
+    "style_card": true,
+    "created_at": "2026-11-12T03:14:26+00:00",
+    "out_dir": "D:\\Desktop\\faceless_project\\faceless-video-platform\\forge_samples_wheels\\20261112-031426-bureaucratic_wall-a-builder-s-warranty-department",
+    "files": {
+      "bible.json": "bible.json",
+      "origin.md": "origin.md",
+      "villain_pov.md": "villain_pov.md",
+      "titles.json": "titles.json",
+      "critique.json": "critique.json",
+      "bystander_pov.md": "bystander_pov.md"
+    },
+    "rhythm": {
+      "origin": {
+        "applied": true,
+        "stage": "model rewrite",
+        "attempts": 2,
+        "before": {
+          "sentences": 40,
+          "median": 18.0,
+          "pct_over_hard": 27.5,
+          "longest": 40,
+          "words": 722
+        },
+        "after": {
+          "sentences": 73,
+          "median": 9,
+          "pct_over_hard": 1.4,
+          "longest": 33,
+          "words": 706
+        },
+        "landing": {
+          "restored": false,
+          "question": "",
+          "reason": "the rewrite kept its landing"
+        }
+      },
+      "villain_pov": {
+        "applied": true,
+        "stage": "split only — rewrite rejected",
+        "reason": "rewrite dropped ['$5,000,']",
+        "split_count": 10,
+        "before": {
+          "sentences": 48,
+          "median": 14.0,
+          "pct_over_hard": 10.4,
+          "longest": 27,
+          "words": 691
+        },
+        "after": {
+          "sentences": 58,
+          "median": 11.0,
+          "pct_over_hard": 6.9,
+          "longest": 26,
+          "words": 691
+        },
+        "rejected_candidate": {
+          "sentences": 67,
+          "median": 11,
+          "pct_over_hard": 0.0,
+          "longest": 18,
+          "words": 700
+        }
+      },
+      "bystander_pov": {
+        "applied": true,
+        "stage": "model rewrite",
+        "attempts": 1,
+        "before": {
+          "sentences": 46,
+          "median": 15.5,
+          "pct_over_hard": 21.7,
+          "longest": 31,
+          "words": 750
+        },
+        "after": {
+          "sentences": 61,
+          "median": 12,
+          "pct_over_hard": 0.0,
+          "longest": 19,
+          "words": 756
+        },
+        "landing": {
+          "restored": false,
+          "question": "",
+          "reason": "the rewrite kept its landing"
+        }
+      }
+    },
+    "repair": {
+      "origin": {
+        "applied": true,
+        "violations_before": 6,
+        "issues": [
+          "4 sentence(s) only report a feeling: I was packing school lunches for the kids when the phone rang.; I stared at the blinking cursor, feeling the weight of every detail.; I felt a flicker of hope.. Attach each one to an action.",
+          "2 sentence(s) restate something the viewer already has: The regulator’s auditor called again.; The board’s minutes still list me as having made a false claim.. Cut or replace them."
+        ],
+        "violations_after": 4,
+        "fixed": 2,
+        "landing": {
+          "restored": false,
+          "question": "",
+          "reason": "the rewrite kept its landing"
+        }
+      },
+      "villain_pov": {
+        "applied": true,
+        "violations_before": 7,
+        "issues": [
+          "1 comparison(s) present: like the. Say what each thing WAS instead.",
+          "2 sentence(s) only report a feeling: I knew the metrics mattered.; I realized the deletion I’d ordered was now a liability.. Attach each one to an action.",
+          "1 sentence(s) restate something the viewer already has: And my name was flagged for deliberate case deletion.. Cut or replace them.",
+          "The account ends on an excuse, not an admission. Its last admission sits too early. Close it on one last, plainly stated admission of what they did, built only from facts already here.",
+          "Every excuse is the same kind. The account needs at least two different ones - not being understood, taking the high road, anyone would have done the same, they had earned it, or showing them who holds the power.",
+          "The account's LAST sentence is an excuse, so the thing the listener is left with is the defence. It has to end on an admission - the plainest statement of what they did - with the excuse moved earlier."
+        ],
+        "violations_after": 6,
+        "fixed": 1,
+        "landing": {
+          "restored": false,
+          "question": "",
+          "reason": "this account does not have to land on a question"
+        }
+      },
+      "bystander_pov": {
+        "applied": true,
+        "violations_before": 6,
+        "issues": [
+          "2 comparison(s) present: felt like; like a. Say what each thing WAS instead.",
+          "3 sentence(s) only report a feeling: I watched the lobby door swing open as the manager’s assistant walked in with a stack of papers.; I watched the paper glide across the table, the ink catching the light.; I know the system will keep churning, that other tenants will face similar denial letters.. Attach each one to an action.",
+          "1 sentence(s) restate something the viewer already has: I didn’t intervene when the assistant read the letter.. Cut or replace them."
+        ],
+        "violations_after": 3,
+        "fixed": 3,
+        "landing": {
+          "restored": false,
+          "question": "",
+          "reason": "the rewrite kept its landing"
+        }
+      }
+    },
+    "bible_cast_check": {
+      "assigned_villain": "the person who signed the refusal letter",
+      "off_premise": [
+        {
+          "field": "villain",
+          "assigned": "the person who signed the refusal letter",
+          "wrote": "my direct manager, supervising me for three years"
+        }
+      ],
+      "corrected": true
+    },
+    "resumed_at": "2026-11-19T02:00:10+00:00",
+    "length_guard": {
+      "applied": true,
+      "before": 562,
+      "after": 722,
+      "band": [
+        690,
+        753
+      ],
+      "minutes": "2:53",
+      "landing": {
+        "restored": false,
+        "question": "",
+        "reason": "the rewrite kept its landing"
+      },
+      "attempts": 2,
+      "tried": [
+        {
+          "words": 562,
+          "reason": "the 16 words it added are room, not story: A murmur rose from the back as neighbors recognized the clause that had been ignored before."
+        },
+        {
+          "words": 722,
+          "reason": null
+        }
+      ],
+      "short_by": 0,
+      "over_by": 0,
+      "in_contract": true,
+      "failed": false
+    },
+    "arc_check": {
+      "applied": false,
+      "before_words": 713,
+      "after_words": 713,
+      "locate_calls": 1,
+      "repair_calls": 0,
+      "locate": {
+        "arc": {
+          "sentences": 72,
+          "words": 713,
+          "climax_window_pct": [
+            60.0,
+            85.0
+          ],
+          "positions": {
+            "hook_end": 11.4,
+            "climax": 68.3,
+            "landing": 70.3
+          },
+          "match": {
+            "hook_end": "exact",
+            "climax": "exact",
+            "landing": "exact"
+          },
+          "quotes": {
+            "hook_end_quote": "It moved the case to a phantom team.",
+            "climax_quote": "He paused, then said, “We’ll review this.”",
+            "landing_quote": "Her voice confirmed progress in my case as she called after the board meeting."
+          },
+          "verified": true,
+          "climax_in_band": true,
+          "hook_early": true,
+          "landing_after_climax": true,
+          "notes": []
+        },
+        "turn_pct": 68.3,
+        "humiliation_pct": 54.137447405329596,
+        "quotes": {
+          "setup_end": "It moved the case to a phantom team.",
+          "public_beat": "She accused me of fabricating the defect.",
+          "turn": "He paused, then said, “We’ll review this.”",
+          "landing": "Her voice confirmed progress in my case as she called after the board meeting."
+        }
+      },
+      "reason": "peak already in band (setup 11.4% / peak 68.3% / humiliation 54.1% / landing 70.3% - peak in band (band 60-85%))"
+    },
+    "origin_audit": {
+      "words": 758,
+      "mech_defects": 0,
+      "mech_quote_runs": 0,
+      "mech_doubled_terminators": 0,
+      "mech_doubled_stops": 0,
+      "stray_openers": 0,
+      "stray_opener_examples": [],
+      "machine_dates": 0,
+      "machine_date_examples": [],
+      "sentences": 73,
+      "avg_words_per_sentence": 10.4,
+      "stock_phrase_hits": {},
+      "stock_phrase_total": 0,
+      "banned_terms_present": [],
+      "simile_total": 0,
+      "simile_per_100_words": 0.0,
+      "simile_examples": [],
+      "hyperbole_present": [],
+      "advice_ending_present": [],
+      "has_closing_question": true,
+      "closing_question": "What would you have done when the board read your denial letter in front of the whole neighborhood?",
+      "last_sentence": "What would you have done when the board read your denial letter in front of the whole neighborhood?",
+      "closing_question_repeat": true,
+      "closing_question_repeat_of": "What would you have done when the board read your denial letter in front of the whole neighborhood?",
+      "median_words_per_sentence": 9,
+      "pct_sentences_over_hard": 2.7,
+      "longest_sentence": 38,
+      "restated_sentences": 0,
+      "restated_pct": 0.0,
+      "restated_examples": [],
+      "anchored_pct": 38.4,
+      "reaction_only_sentences": 3,
+      "reaction_only_examples": [
+        "I stared at the blinking cursor, and I typed the report.",
+        "I felt a flicker of hope, and I pressed send.",
+        "I felt its weight as evidence and as a personal shield."
+      ],
+      "filler_sentences": 0,
+      "filler_words": 0,
+      "filler_pct": 0.0,
+      "filler_examples": [],
+      "commentary_sentences": 2,
+      "commentary_pct": 2.7,
+      "commentary_examples": [
+        "I felt a flicker of hope, and I pressed send.",
+        "I felt its weight as evidence and as a personal shield."
+      ],
+      "own_sentences": 0,
+      "justify_sentences": 0,
+      "defused_own_sentences": 0,
+      "guilt_denial_sentences": 0,
+      "guilt_denial_examples": [],
+      "excess_excuses": 0,
+      "own_examples": [],
+      "defused_examples": [],
+      "shape_opens_on_admission": false,
+      "shape_closes_on_admission": false,
+      "shape_excuses_before_admission": 0,
+      "shape_excuse_inside_frac": 0.0,
+      "shape_registers": 0,
+      "shape_register_names": [],
+      "shape_ends_defused": false,
+      "shape_ends_on_excuse": false,
+      "onlookers": 0,
+      "onlooker_mode": "",
+      "onlooker_lead": null,
+      "onlooker_group_cues": 0,
+      "onlooker_group_examples": [],
+      "backstory_window_words": 223,
+      "backstory_sentences": 2,
+      "backstory_words": 19,
+      "backstory_tenure": true,
+      "backstory_relationship": true,
+      "backstory_examples": [
+        "I had been a warranty claims coordinator for five years.",
+        "Mara Chen had been my manager for three years."
+      ],
+      "backstory_overlong": false
+    },
+    "length_guard_povs": {
+      "villain_pov": {
+        "applied": false,
+        "before": 691,
+        "after": 691,
+        "band": [
+          690,
+          753
+        ],
+        "minutes": "2:45",
+        "reason": "already in range (690-753)",
+        "in_contract": true,
+        "skipped": true,
+        "attempts": 0,
+        "tried": [
+          {
+            "words": 691,
+            "reason": "already in range (690-753)"
+          }
+        ],
+        "short_by": 0,
+        "over_by": 0,
+        "failed": false
+      },
+      "bystander_pov": {
+        "applied": true,
+        "before": 760,
+        "after": 719,
+        "band": [
+          690,
+          753
+        ],
+        "minutes": "2:52",
+        "landing": {
+          "restored": false,
+          "question": "",
+          "reason": "the rewrite kept its landing"
+        },
+        "attempts": 1,
+        "tried": [
+          {
+            "words": 719,
+            "reason": null
+          }
+        ],
+        "short_by": 0,
+        "over_by": 0,
+        "in_contract": true,
+        "failed": false
+      }
+    },
+    "remorse_pass": {
+      "applied": true,
+      "shortfall_before": 3,
+      "issues": [
+        "The account ends on an excuse, not an admission. Its last admission sits too early. Close it on one last, plainly stated admission of what they did, built only from facts already here.",
+        "Every excuse is the same kind. The account needs at least two different ones - not being understood, taking the high road, anyone would have done the same, they had earned it, or showing them who holds the power.",
+        "The account's LAST sentence is an excuse, so the thing the listener is left with is the defence. It has to end on an admission - the plainest statement of what they did - with the excuse moved earlier."
+      ],
+      "shortfall_after": 2
+    },
+    "villain_padding": {
+      "at": "2026-11-13T01:41:13+00:00",
+      "before": {
+        "words": 718,
+        "sentences": 66,
+        "padding_sentences": 0,
+        "beats": {
+          "collapse_ok": false,
+          "last_ok": false,
+          "name_ok": false,
+          "ok": false
+        },
+        "problems": [
+          "the collapse starts at sentence 46, not by sentence 2",
+          "the last line is not the cost: it names no part of the permanent consequence",
+          "the name he used for her is never given in his own first person"
+        ]
+      },
+      "dropped": [],
+      "applied": false,
+      "reason": "no sentence is padding",
+      "after": {
+        "words": 718,
+        "sentences": 66,
+        "padding_sentences": 0,
+        "beats": {
+          "collapse_ok": false,
+          "last_ok": false,
+          "name_ok": false,
+          "ok": false
+        },
+        "problems": [
+          "the collapse starts at sentence 46, not by sentence 2",
+          "the last line is not the cost: it names no part of the permanent consequence",
+          "the name he used for her is never given in his own first person"
+        ]
+      }
+    },
+    "villain_audit": {
+      "words": 712,
+      "mech_defects": 0,
+      "mech_quote_runs": 0,
+      "mech_doubled_terminators": 0,
+      "mech_doubled_stops": 0,
+      "stray_openers": 0,
+      "stray_opener_examples": [],
+      "machine_dates": 0,
+      "machine_date_examples": [],
+      "sentences": 64,
+      "avg_words_per_sentence": 11.1,
+      "stock_phrase_hits": {},
+      "stock_phrase_total": 0,
+      "banned_terms_present": [],
+      "simile_total": 1,
+      "simile_per_100_words": 0.14,
+      "simile_examples": [
+        "like the"
+      ],
+      "hyperbole_present": [],
+      "advice_ending_present": [],
+      "has_closing_question": false,
+      "closing_question": "",
+      "last_sentence": "I deleted the file because I needed to hit the quarterly closure target.",
+      "closing_question_repeat": false,
+      "closing_question_repeat_of": "",
+      "median_words_per_sentence": 11.0,
+      "pct_sentences_over_hard": 4.7,
+      "longest_sentence": 26,
+      "restated_sentences": 2,
+      "restated_pct": 3.1,
+      "restated_examples": [
+        "My name was flagged for deliberate case deletion.",
+        "The lease expires on June thirty."
+      ],
+      "anchored_pct": 31.2,
+      "reaction_only_sentences": 1,
+      "reaction_only_examples": [
+        "I was the reasonable manager streamlining work, not the villain erasing evidence."
+      ],
+      "filler_sentences": 0,
+      "filler_words": 0,
+      "filler_pct": 0.0,
+      "filler_examples": [],
+      "commentary_sentences": 5,
+      "commentary_pct": 7.8,
+      "commentary_examples": [
+        "I felt no one could grasp how tangled the metrics were.",
+        "I also believed anyone in my position would have done the same.",
+        "I also thought she’d earned the pushback.",
+        "I flagged the deletion as a liability and tried to downplay it.",
+        "I still believed I had acted in the department’s best interest."
+      ],
+      "own_sentences": 6,
+      "justify_sentences": 4,
+      "defused_own_sentences": 0,
+      "guilt_denial_sentences": 0,
+      "guilt_denial_examples": [],
+      "excess_excuses": 0,
+      "own_examples": [
+        "I deleted Nina’s case file.",
+        "I signed the refusal letter on May eight.",
+        "I declared the foundation crack “cosmetic” and not covered."
+      ],
+      "defused_examples": [],
+      "shape_opens_on_admission": true,
+      "shape_closes_on_admission": false,
+      "shape_excuses_before_admission": 0,
+      "shape_excuse_inside_frac": 0.43,
+      "shape_registers": 3,
+      "shape_register_names": [
+        "high_road",
+        "in_my_shoes",
+        "incomprehension"
+      ],
+      "shape_ends_defused": false,
+      "shape_ends_on_excuse": true,
+      "onlookers": 0,
+      "onlooker_mode": "",
+      "onlooker_lead": null,
+      "onlooker_group_cues": 0,
+      "onlooker_group_examples": [],
+      "backstory_window_words": 231,
+      "backstory_sentences": 1,
+      "backstory_words": 9,
+      "backstory_tenure": true,
+      "backstory_relationship": false,
+      "backstory_examples": [
+        "Nina had been under my supervision for three years."
+      ],
+      "backstory_overlong": false
+    },
+    "villain_remorse": {
+      "shape_n": 64,
+      "shape_ends_defused": false,
+      "shape_ends_on_excuse": true,
+      "shape_opens_on_admission": true,
+      "shape_closes_on_admission": false,
+      "shape_excuses_before_admission": 0,
+      "shape_excuse_inside_frac": 0.43,
+      "shape_registers": 3,
+      "shape_register_names": [
+        "high_road",
+        "in_my_shoes",
+        "incomprehension"
+      ],
+      "shape_own_positions": [
+        0,
+        2,
+        3,
+        4,
+        17,
+        32
+      ],
+      "own_sentences": 6,
+      "justify_sentences": 4,
+      "defused_own_sentences": 0,
+      "guilt_denial_sentences": 0,
+      "excess_excuses": 0,
+      "own_pct": 9.4,
+      "own_examples": [
+        "I deleted Nina’s case file.",
+        "I signed the refusal letter on May eight.",
+        "I declared the foundation crack “cosmetic” and not covered."
+      ],
+      "defused_examples": [],
+      "guilt_denial_examples": []
+    },
+    "scrub": {
+      "bystander_pov.md": {}
+    },
+    "drift": {
+      "origin": {
+        "words": 758,
+        "questions": 1,
+        "questions_per_100": 0.13,
+        "question_target_per_100": 0.52,
+        "sentence_median": 9,
+        "sentence_target": 8,
+        "tense": "past",
+        "past_markers": 10,
+        "present_markers": 2,
+        "closing_question_required": true,
+        "closing_question": true,
+        "stock_phrases": 0,
+        "machine_dates": 0,
+        "flags": [
+          "questions are sparse (0.13 per 100 words against the card's 0.52)"
+        ],
+        "clean": false
+      },
+      "villain": {
+        "words": 712,
+        "questions": 0,
+        "questions_per_100": 0.0,
+        "question_target_per_100": 0.52,
+        "sentence_median": 11.0,
+        "sentence_target": 8,
+        "tense": "past",
+        "past_markers": 20,
+        "present_markers": 0,
+        "closing_question_required": false,
+        "closing_question": false,
+        "stock_phrases": 0,
+        "machine_dates": 0,
+        "flags": [
+          "questions are sparse (0.00 per 100 words against the card's 0.52)"
+        ],
+        "clean": false
+      },
+      "bystander": {
+        "words": 719,
+        "questions": 1,
+        "questions_per_100": 0.14,
+        "question_target_per_100": 0.52,
+        "sentence_median": 12.0,
+        "sentence_target": 8,
+        "tense": "past",
+        "past_markers": 6,
+        "present_markers": 3,
+        "closing_question_required": true,
+        "closing_question": true,
+        "stock_phrases": 0,
+        "machine_dates": 0,
+        "flags": [
+          "questions are sparse (0.14 per 100 words against the card's 0.52)",
+          "sentence median 12 is 4 words from the card's 8"
+        ],
+        "clean": false
+      }
+    },
+    "family_overlap": {
+      "applied": true,
+      "before": 7,
+      "after": 0,
+      "ok": true,
+      "pairs": {
+        "origin~villain_pov": 0,
+        "origin~bystander_pov": 0,
+        "villain_pov~bystander_pov": 0
+      },
+      "longest": {
+        "pair": "origin~villain_pov",
+        "words": 5,
+        "run": "the State Consumer Protection Agency"
+      },
+      "runs": [],
+      "repaired": {
+        "bystander_pov": {
+          "before": 7,
+          "after": 0
+        }
+      }
+    },
+    "continuity": {
+      "applied": false,
+      "ok": true,
+      "before": 0,
+      "after": 0,
+      "passes": 2,
+      "disagreed": false,
+      "ownership_before": 0,
+      "ownership_after": 0,
+      "claims_before": 1,
+      "claims_after": 1,
+      "repaired": {},
+      "calls": 2,
+      "accounts": {
+        "villain_pov": {
+          "ok": true,
+          "contradictions": [],
+          "unverified": []
+        }
+      },
+      "missed": [],
+      "history": [
+        {
+          "round": 1,
+          "before": 0,
+          "after": 0,
+          "own_before": 0,
+          "own_after": 0,
+          "claim_before": 1,
+          "claim_after": 1,
+          "applied": false
+        }
+      ],
+      "candidates": {}
+    },
+    "length_contract": {
+      "accounts": {
+        "origin": {
+          "words": 758,
+          "band": [
+            690,
+            753
+          ],
+          "short_by": 0,
+          "over_by": 5,
+          "ok": false
+        },
+        "villain_pov": {
+          "words": 712,
+          "band": [
+            690,
+            753
+          ],
+          "short_by": 0,
+          "over_by": 0,
+          "ok": true
+        },
+        "bystander_pov": {
+          "words": 719,
+          "band": [
+            690,
+            753
+          ],
+          "short_by": 0,
+          "over_by": 0,
+          "ok": true
+        }
+      },
+      "ok": false,
+      "missed": [
+        "origin"
+      ]
+    },
+    "filler": {
+      "accounts": {
+        "origin": {
+          "filler_words": 0,
+          "filler_sentences": 0,
+          "pct": 0.0,
+          "examples": [],
+          "ok": true
+        },
+        "villain_pov": {
+          "filler_words": 0,
+          "filler_sentences": 0,
+          "pct": 0.0,
+          "examples": [],
+          "ok": true
+        },
+        "bystander_pov": {
+          "filler_words": 0,
+          "filler_sentences": 0,
+          "pct": 0.0,
+          "examples": [],
+          "ok": true
+        }
+      },
+      "ok": true,
+      "missed": [],
+      "limit_pct": 6.0
+    },
+    "commentary": {
+      "accounts": {
+        "origin": {
+          "sentences": 2,
+          "pct": 2.7,
+          "examples": [
+            "I felt a flicker of hope, and I pressed send.",
+            "I felt its weight as evidence and as a personal shield."
+          ],
+          "ok": true
+        },
+        "villain_pov": {
+          "sentences": 5,
+          "pct": 7.8,
+          "examples": [
+            "I felt no one could grasp how tangled the metrics were.",
+            "I also believed anyone in my position would have done the same.",
+            "I also thought she’d earned the pushback.",
+            "I flagged the deletion as a liability and tried to downplay it.",
+            "I still believed I had acted in the department’s best interest."
+          ],
+          "ok": true
+        },
+        "bystander_pov": {
+          "sentences": 2,
+          "pct": 3.6,
+          "examples": [
+            "I stayed in the background, watching the drama unfold because I didn’t want to risk my own lease.",
+            "I know the system will keep churning as I walk past the building, that other tenants will face similar denial letters."
+          ],
+          "ok": true
+        }
+      },
+      "ok": true,
+      "missed": [],
+      "limit_pct": 15.0
+    },
+    "titles": {
+      "final": {
+        "origin": "My warranty claim was refused, and the regulator made them pay.",
+        "villain": "I deleted Nina's file because of targets, and it cost me my reputation."
+      },
+      "audit": {
+        "origin": {
+          "title": "My warranty claim was refused, and the regulator made them pay.",
+          "chars": 63,
+          "words": 11,
+          "hook_hits": [],
+          "bracket_tag": "",
+          "label_hit": "",
+          "first_person": true,
+          "outcome_hits": [
+            "made them pay"
+          ],
+          "ending_second": true,
+          "issues": [],
+          "ok": true
+        },
+        "villain": {
+          "title": "I deleted Nina's file because of targets, and it cost me my reputation.",
+          "chars": 71,
+          "words": 13,
+          "hook_hits": [],
+          "bracket_tag": "",
+          "label_hit": "",
+          "first_person": true,
+          "admission": true,
+          "excuse": true,
+          "cost": true,
+          "act_open": true,
+          "admission_first": true,
+          "denial_hits": [],
+          "issues": [],
+          "ok": true
+        },
+        "accounts": 2,
+        "violations": 0,
+        "ok": true
+      },
+      "pass": {
+        "applied": false,
+        "violations_before": 0,
+        "issues": [],
+        "reason": "audit clean - no repair needed"
+      },
+      "resumed": true
+    },
+    "arc": {
+      "sentences": 73,
+      "words": 758,
+      "climax_window_pct": [
+        60.0,
+        85.0
+      ],
+      "positions": {
+        "hook_end": 8.3,
+        "climax": 76.0,
+        "landing": 84.7
+      },
+      "match": {
+        "hook_end": "exact",
+        "climax": "exact",
+        "landing": "exact"
+      },
+      "quotes": {
+        "hook_end_quote": "Tom Delgado’s voice crackled, “Your claim is denied because it’s cosmetic.”",
+        "climax_quote": "The regulator’s decision arrived on June 1. They ordered the builder to reinstate coverage.",
+        "landing_quote": "The repair crew arrived on June 10. They patched the foundation."
+      },
+      "verified": true,
+      "climax_in_band": true,
+      "hook_early": true,
+      "landing_after_climax": true,
+      "notes": []
+    },
+    "overall": 8,
+    "publishable": false,
+    "publishable_blocked_by": [
+      "length_contract"
+    ],
+    "bible": {
+      "family_title": "Warranty Refusal and the Lost Tenancy",
+      "archetype": "Faceless institution says no -> the narrator makes it their problem",
+      "premise_summary": "A mother of three on a fixed monthly payment at a builder's warranty department fights the manager who signed a refusal letter that threatens her tenancy ending in six weeks.",
+      "narrator": {
+        "name": "Nina Alvarez",
+        "age": 34,
+        "job": "Warranty Claims Coordinator",
+        "one_line_situation": "My rent is due in six weeks, but the builder's warranty department denied my repair claim and moved my case, leaving me homeless."
+      },
+      "villain": {
+        "name": "Mara Chen",
+        "relationship": "Warranty Department Manager who signed the refusal letter",
+        "motive_that_makes_sense": "Keeps department metrics low and avoids costly repairs",
+        "what_they_want": "Close the case quickly and protect the company's bottom line"
+      },
+      "side_characters": [
+        {
+          "name": "Tom Delgado",
+          "role": "Front‑line warranty agent who took my first call",
+          "what_they_saw": "He read the scripted denial and logged my call without noting the defect"
+        },
+        {
+          "name": "Liam Torres",
+          "role": "Neighbour and friend who knows my lease",
+          "what_they_saw": "He saw me argue with the manager on the phone in front of the building lobby"
+        }
+      ],
+      "setting": "Midvale, Ohio, summer 2024",
+      "backstory": {
+        "narrator_before": "I’ve worked five years in the builder’s warranty department, supporting three kids (ages 5, 8, 11) on a fixed $1,200 monthly payment from the warranty fund.",
+        "relation": "Mara has been my direct manager for the past three years since I was promoted.",
+        "stake": "If the claim stays denied I will lose my tenancy on June 30, six weeks from now.",
+        "last_normal_day": "I was packing school lunches for the kids before the morning shift."
+      },
+      "the_injustice": "When I reported a serious foundation crack, the case was abruptly moved to a new team, the history vanished, and Mara signed a refusal letter stating the defect was ‘cosmetic’ and not covered, despite clear evidence and the builder’s own warranty terms.",
+      "escalation_ladder": [
+        "Called the front‑line agent, received a scripted “no‑can‑do” response.",
+        "E‑mailed Mara asking for clarification; she replied with the signed refusal letter.",
+        "Submitted a formal complaint to corporate compliance, which placed the case on hold.",
+        "Contacted the State Consumer Protection Agency; they opened an investigation.",
+        "Posted the story on a local consumer forum; a journalist picked it up.",
+        "The regulator audited the warranty department, forcing a reversal of the denial."
+      ],
+      "powerlessness_beat": "At a community housing board meeting, the manager’s assistant read the refusal letter aloud, accusing me of fabricating the defect; the board recorded my “false claim” in the minutes while dozens of neighbours watched, and the local news quoted the manager’s statement.",
+      "evidence": [
+        "Bank transaction log dated 5 May 2024 showing the $1,200 warranty payment cleared.",
+        "Photographs of the foundation crack taken on 2 May 2024.",
+        "Original warranty contract clause 4.2 covering structural defects.",
+        "Email thread with Mara dated 8 May 2024 containing the refusal letter.",
+        "Recorded call (timestamp 14:32) with the front‑line agent confirming the case transfer."
+      ],
+      "vindication": "The regulator ordered the builder to reinstate coverage, fund the repair, and pay me $2,500 for the distress caused; the decision was entered into the state’s construction licensing board record.",
+      "anchors": [
+        "5 May 2024 – payment cleared",
+        "$1,200 monthly warranty fund",
+        "3‑year manager‑employee relationship",
+        "\"Your claim is denied because it's cosmetic,\" – line from the refusal letter",
+        "June 30 2024 – lease end date"
+      ],
+      "villains_secret": "Mara had deliberately deleted the original case file to meet her quarterly KPI for closed cases.",
+      "series_hooks": [
+        "Tom Delgado’s POV: how the scripted system forced him to ignore clear evidence.",
+        "State Consumer Protection Agent’s POV: the internal audit that uncovered systematic case‑file deletions."
+      ]
+    },
+    "closing_questions": {
+      "origin": "What would you have done when the board read your denial letter in front of the whole neighborhood?",
+      "bystander": "So, do you think staying quiet ever really protects you, or does it just let the system keep winning?"
+    },
+    "bystander_audit": {
+      "words": 719,
+      "mech_defects": 0,
+      "mech_quote_runs": 0,
+      "mech_doubled_terminators": 0,
+      "mech_doubled_stops": 0,
+      "stray_openers": 0,
+      "stray_opener_examples": [],
+      "machine_dates": 0,
+      "machine_date_examples": [],
+      "sentences": 56,
+      "avg_words_per_sentence": 12.8,
+      "stock_phrase_hits": {},
+      "stock_phrase_total": 0,
+      "banned_terms_present": [],
+      "simile_total": 0,
+      "simile_per_100_words": 0.0,
+      "simile_examples": [],
+      "hyperbole_present": [],
+      "advice_ending_present": [],
+      "has_closing_question": true,
+      "closing_question": "So, do you think staying quiet ever really protects you, or does it just let the system keep winning?",
+      "last_sentence": "So, do you think staying quiet ever really protects you, or does it just let the system keep winning?",
+      "closing_question_repeat": false,
+      "closing_question_repeat_of": "",
+      "median_words_per_sentence": 12.0,
+      "pct_sentences_over_hard": 3.6,
+      "longest_sentence": 26,
+      "restated_sentences": 0,
+      "restated_pct": 0.0,
+      "restated_examples": [],
+      "anchored_pct": 42.9,
+      "reaction_only_sentences": 3,
+      "reaction_only_examples": [
+        "I watched the lobby door swing open as the manager’s assistant walked in with a stack of papers and placed the refusal letter on the table.",
+        "I watched the paper glide across the table as the chair lifted it, the ink catching the light.",
+        "I know the system will keep churning as I walk past the building, that other tenants will face similar denial letters."
+      ],
+      "filler_sentences": 0,
+      "filler_words": 0,
+      "filler_pct": 0.0,
+      "filler_examples": [],
+      "commentary_sentences": 2,
+      "commentary_pct": 3.6,
+      "commentary_examples": [
+        "I stayed in the background, watching the drama unfold because I didn’t want to risk my own lease.",
+        "I know the system will keep churning as I walk past the building, that other tenants will face similar denial letters."
+      ],
+      "own_sentences": 0,
+      "justify_sentences": 0,
+      "defused_own_sentences": 0,
+      "guilt_denial_sentences": 0,
+      "guilt_denial_examples": [],
+      "excess_excuses": 0,
+      "own_examples": [],
+      "defused_examples": [],
+      "shape_opens_on_admission": false,
+      "shape_closes_on_admission": false,
+      "shape_excuses_before_admission": 0,
+      "shape_excuse_inside_frac": 0.0,
+      "shape_registers": 0,
+      "shape_register_names": [],
+      "shape_ends_defused": false,
+      "shape_ends_on_excuse": false,
+      "onlookers": 2,
+      "onlooker_mode": "group",
+      "onlooker_lead": "Liam Torres",
+      "onlooker_group_cues": 2,
+      "onlooker_group_examples": [
+        "the rest of us",
+        "we all watched"
+      ],
+      "backstory_window_words": 228,
+      "backstory_sentences": 1,
+      "backstory_words": 12,
+      "backstory_tenure": true,
+      "backstory_relationship": true,
+      "backstory_examples": [
+        "We had been friends since we both moved into the Midvale apartments."
+      ],
+      "backstory_overlong": false
+    },
+    "bystander_scene": {
+      "onlookers": 2,
+      "lead": "Liam Torres",
+      "lead_role": "Neighbour and friend who knows my lease",
+      "why": [
+        "saw"
+      ],
+      "others": [
+        "Tom Delgado"
+      ],
+      "scores": {
+        "Tom Delgado": 0,
+        "Liam Torres": 3
+      }
+    },
+    "publishable_withheld": true
+  }
+}

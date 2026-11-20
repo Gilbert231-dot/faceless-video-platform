@@ -1,0 +1,68 @@
+{
+  "family_title": "Birthday Betrayal at the Gym",
+  "archetype": "Betrayal exposed at the moment it costs the betrayer most",
+  "premise_summary": "My husband brought his lover to my birthday gym party while his mother thought he was at work, jeopardizing my mother’s opinion of me.",
+  "narrator": {
+    "name": "Maya Singh",
+    "age": 32,
+    "job": "Personal trainer at FitPulse Center",
+    "one_line_situation": "I care for my husband’s mother while we both train at the same gym."
+  },
+  "villain": {
+    "name": "Ethan Cole",
+    "relationship": "Husband",
+    "motive_that_makes_sense": "He wants to keep his affair secret and maintain his reputation with his mother",
+    "what_they_want": "Freedom to continue the affair without losing his job or family support."
+  },
+  "side_characters": [
+    {
+      "name": "Marco Silva",
+      "role": "Head trainer at FitPulse",
+      "what_they_saw": "Saw Ethan arrive with Jenna Reed and later pair them for the birthday reading"
+    },
+    {
+      "name": "Sam Vega",
+      "role": "Gym receptionist",
+      "what_they_saw": "Noted Ethan’s check‑in with Jenna and recorded the time on the log"
+    }
+  ],
+  "setting": "FitPulse Center gym, Oakridge suburb, March 2024",
+  "backstory": {
+    "narrator_before": "Eight years as a personal trainer, three years caring for Lila Patel, my husband’s mother, and living with Ethan.",
+    "relation": "Ethan, my husband of four years, has been my partner since 2020.",
+    "stake": "My mother, who raised me alone, values my stability and reputation; losing her respect would shatter my confidence.",
+    "last_normal_day": "I was mixing a strawberry‑banana smoothie for my birthday lunch, planning a small group class."
+  },
+  "the_injustice": "On my birthday, Ethan told his mother Lila that he was at work and that I needed his help at the gym. Instead, he slipped into the locker room with Jenna Reed, his coworker, and then introduced her to the birthday crowd as a \"new client.\" He forced us to read a holiday poem in pairs, pairing me with Jenna, making the affair obvious to everyone watching, including my mother.",
+  "escalation_ladder": [
+    "Ethan lied to his mother about his work schedule, claiming he would be at the office all morning.",
+    "He asked Maya to cover his shift at the gym, saying he had an urgent meeting, while he met Jenna in the locker room.",
+    "He invited Jenna to Maya’s birthday celebration, presenting her as a client, and gave her a seat at the front of the class.",
+    "During the evening carol service, Ethan paired Maya with Jenna for a reading, turning a private celebration into a public reveal.",
+    "When Maya confronted him, Ethan threatened to quit the gym and blamed her for overreacting, trying to silence her complaint."
+  ],
+  "powerlessness_beat": "The gym members whispered as I stood on the floor with Jenna, the poem feeling like a spotlight on my humiliation. My mother, who had come to support me, stared at the scene, then asked me later if I was \"making up drama for attention.\" The gym manager posted a note on the bulletin board citing \"unprofessional conduct\" and placed me on a temporary suspension, while Ethan walked away with a smile, his reputation untouched.",
+  "evidence": [
+    "Text messages from Ethan to Jenna dated March 12, 2024, arranging a meet‑up at 9 am",
+    "FitPulse check‑in log showing Ethan and Jenna together at 9:15 am on March 15, 2024",
+    "Security camera footage timestamped 9:20 am on March 15, showing Ethan hugging Jenna in the locker room",
+    "Receipt for a $45 birthday cake ordered under Ethan’s name but delivered to Jenna’s locker",
+    "Signed statements from Coach Marco Silva and receptionist Sam Vega confirming what they saw"
+  ],
+  "vindication": "I filed a formal complaint with the gym’s board and the state’s Personal Trainer Licensing Board, attaching all the evidence. The board held a hearing, revoked Ethan’s trainer certification (License 8742) for breach of professional conduct, and published the ruling online. The gym reinstated me, offered a $3,200 severance for the wrongful suspension, and my mother publicly apologized for doubting me.",
+  "anchors": [
+    "March 15, 2024 – birthday date",
+    "9:15 am – check‑in time",
+    "$45 – cost of the cake",
+    "License 8742 – Ethan’s trainer license number",
+    "$2,200 – Ethan’s monthly salary at the gym",
+    "6:30 pm – start time of the carol reading",
+    "\"I thought we were partners, not strangers,\" I whispered to my mother"
+  ],
+  "villains_secret": "Ethan knows his mother’s hidden heart condition qualifies her for a legal guardianship that would give him control over her assets, so exposing his affair would also jeopardize that future inheritance.",
+  "series_hooks": [
+    "Coach Marco Silva’s POV: how I handled the misconduct investigation and the impact on gym culture",
+    "Sam Vega’s POV: the day the reception desk became the front line of truth and the paperwork that followed",
+    "Lila Patel’s POV: discovering my son’s deception and confronting the betrayal that threatened my health decisions"
+  ]
+}

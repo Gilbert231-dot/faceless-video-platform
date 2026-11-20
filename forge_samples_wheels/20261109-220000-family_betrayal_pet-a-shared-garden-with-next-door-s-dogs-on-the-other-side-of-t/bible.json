@@ -1,0 +1,65 @@
+{
+  "family_title": "Baxter's Last Walk",
+  "archetype": "Family betrays the one thing the narrator loves",
+  "premise_summary": "After eleven years of walking his dog Baxter twice daily, Maya discovers her brother Raj secretly euthanized the dog and the family forces her to pretend everything is fine at a Sunday gathering.",
+  "narrator": {
+    "name": "Maya Patel",
+    "age": 34,
+    "job": "freelance graphic designer",
+    "one_line_situation": "I was holding Baxter's collar at the garden gate when my brother slipped away with the vet paperwork."
+  },
+  "villain": {
+    "name": "Raj Patel",
+    "relationship": "younger brother",
+    "motive_that_makes_sense": "wanted to avoid the cost and space of caring for an aging dog while favoring a new puppy he had given his own bed to",
+    "what_they_want": "to keep the family unaware of Baxter's death and preserve the Sunday celebration."
+  },
+  "side_characters": [
+    {
+      "name": "Lena Patel",
+      "role": "mother",
+      "what_they_saw": "watched me stand in the living room while my father tried to explain why Baxter wasn't there"
+    },
+    {
+      "name": "Samir Khan",
+      "role": "next‑door neighbor",
+      "what_they_saw": "saw Raj load Baxter's carrier into his car on the night of the euthanasia."
+    }
+  ],
+  "setting": "Cedar Grove suburb, July 2024, family home with a shared garden fence bordering Samir Khan’s yard.",
+  "backstory": {
+    "narrator_before": "I worked from home, earned $58 k a year, and was the primary caregiver for Baxter, a 12‑year‑old Labrador, since I adopted him in 2013.",
+    "relation": "Raj, my brother, has lived with us for the past six years and works evenings as a veterinary assistant.",
+    "stake": "If Baxter disappeared, I would lose my daily routine, emotional support, and the chance to keep my parents’ Sunday brunch tradition alive.",
+    "last_normal_day": "On Saturday, July 12, I walked Baxter at 7 am, fed him his favorite chicken kibble, and laughed with Raj about his new puppy’s first night on his bed."
+  },
+  "the_injustice": "Raj arranged Baxter’s euthanasia during his night shift at the clinic, never called the house, and later told Mom that Baxter had run away. He then asked me to smile and say everything was fine for the Sunday brunch, treating the loss as a minor inconvenience to his schedule.",
+  "escalation_ladder": [
+    "Raj gave his own bed to the neighbour’s puppy, leaving Baxter without a place to rest.",
+    "He started cutting back on Baxter’s meals, claiming the dog was “eating too much”.",
+    "He booked a euthanasia appointment without consulting anyone and signed the consent form himself.",
+    "He disposed of Baxter’s body in the clinic’s bio‑hazard waste bin, erasing any trace.",
+    "He instructed me to act as if Baxter were still alive during the family’s Sunday gathering."
+  ],
+  "powerlessness_beat": "At the brunch, Dad lifted his glass and said, “We’ll miss Baxter’s seat at the table,” while I stood frozen. All the guests stared, and Mom whispered, “Did you forget to feed him?” I could feel every eye on me, my grief exposed, and no one believed my silence was genuine.",
+  "evidence": [
+    "Vet consent form dated 07‑13‑2024 signed by Raj.",
+    "Text thread where Raj told Samir, “Baxter’s gone, don’t mention it.”",
+    "Receipt for Baxter’s chicken kibble purchased on 06‑30‑2024.",
+    "Timestamped photo of Baxter at the garden gate on 07‑12‑2024.",
+    "Witness statement from Samir Khan who saw Raj load the carrier."
+  ],
+  "vindication": "I filed a complaint with the State Animal Welfare Board. An investigation confirmed Raj falsified records and failed to notify the owners. The board revoked his veterinary assistant license, a permanent mark on his professional record.",
+  "anchors": [
+    "11 years of twice‑daily walks",
+    "$58 000 annual income",
+    "July 13 2024 euthanasia date",
+    "Chicken kibble receipt #A9F7‑2024",
+    "\"Dad, why is Baxter’s bowl empty?\" – my voice at the table"
+  ],
+  "villains_secret": "Raj kept a private audio note of the euthanasia consent discussion, proving he acted alone and deliberately hid the truth.",
+  "series_hooks": [
+    "Lena Patel’s POV: how a mother copes with the revelation and confronts her son’s betrayal.",
+    "Samir Khan’s POV: the neighbour who saw the carrier and wrestles with whether to speak up."
+  ]
+}

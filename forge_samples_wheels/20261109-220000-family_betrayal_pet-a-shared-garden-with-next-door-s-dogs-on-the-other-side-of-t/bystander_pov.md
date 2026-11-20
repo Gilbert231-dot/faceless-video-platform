@@ -1,0 +1,19 @@
+Raj slipped the consent form into the clinic’s bin and never called Maya to tell her Baxter was gone. He told Mom the dog had run away. The rest of us watched him smile at the table while Maya held the empty collar.  
+
+We were all there that Sunday in the Cedar Grove kitchen. It was the same kitchen where Maya fed Baxter his chicken kibble every morning since the first day she brought him home. The smell of fresh coffee mixed with the faint scent of summer grass from the open back door. Samir Khan leaned against the fence next door, his puppy dozing in the sun. I could see the worry lines on Dad’s forehead as he lifted his glass.  
+
+Maya stood by the dining table. The empty bowl in front of her was a mute accusation. Mom whispered, “Did you forget to feed him?” and we all heard the tremor in her voice. None of us said anything. We just stared at the empty spot where Baxter’s bowl usually sat. I tightened my grip on the table as a knot tightened in my chest, not because of the loss but because the secret hung in the air, heavy and unspoken.  
+
+Raj had shared our home for six years, working night shifts at the clinic. He’d always mentioned how his new puppy liked his bed. He never mentioned the growing pile of unused kibble in the pantry. I remembered the night before, hearing the soft whine of a carrier being closed, the rustle of plastic as he slipped it into the trunk of his car. I didn’t want to add another layer of pain to her already shattered routine.  
+
+When Dad lifted his glass and announced, “We’ll miss Baxter’s place at the table,” Maya’s voice cracked. “Dad, why does Baxter’s bowl sit empty?” the question floated, and the room fell silent. I could feel the weight of every eye on Maya. The silence pressed against her. I wanted to speak up, to point at the consent form on the counter, the text Raj had sent Samir, “Baxter’s gone, don’t mention it.” But my throat was dry, my mind racing with the thought that any accusation would explode the fragile peace we’d built around Sunday brunch.  
+
+We all knew the truth, though we pretended otherwise. The rest of us kept quiet because we didn’t want to be the ones who shattered Maya’s Sunday ritual. We were the background, the spectators who watched Raj walk out of the house with the carrier, who heard the clinic’s bio‑hazard bin humming in the early morning, and who saw the puppy from next door settle into the bed Raj had given up.  
+
+Later that afternoon, Maya pulled out the consent form, the one dated July thirteenth, Raj’s signature glaring at us. The form was a confession. She showed the text thread to Samir, the receipt for the kibble purchase, the photo of Baxter at the garden gate that morning. The evidence was solid, but the room stayed still. No one moved to confront Raj. I could see the flicker of guilt in Samir’s eyes, the way he shifted his weight, as if deciding whether to speak up. He stayed quiet.  
+
+The State Animal Welfare Board opened an investigation. Raj’s license was revoked. The board’s decision was a formal acknowledgment of his betrayal. But the damage at home remained. Mom keeps asking whether I’ve fed Baxter. I respond with a smile that never reaches my eyes. Dad still lifts his glass on Sundays, his toast now to a memory that is a ghost at the head of the table. The fence at the back continues to separate Samir’s yard, where his puppy now naps on a pillow that once belonged to a Labrador.  
+
+I carry Baxter’s collar around my neck, a reminder of the day we all chose silence over truth. I watch Raj pass the garden gate each morning, his head bowed. And I wonder if he feels the weight of what he did. The rest of us keep the secret locked in our minds, hoping the quiet will heal the wound, even though the wound never truly closes.  
+
+Do you think staying quiet ever really protects the people you love, or does it just keep the lie alive?

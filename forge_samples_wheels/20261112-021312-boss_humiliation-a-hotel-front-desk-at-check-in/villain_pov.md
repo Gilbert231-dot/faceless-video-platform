@@ -1,0 +1,21 @@
+I blamed Ethan for the missing parcel. I shouted at him in front of the whole floor and threatened to cut his overtime.
+
+I felt the eyes of the dozen onlookers burning into my back. My hand trembled as I clenched the clipboard tighter, fearing exposure. The hum of the HVAC masked the soft gasp of the nearby interns. I scanned the delivery schedule, noting the missing entry beside Ethan’s name. A colleague whispered, “Did you see the driver?” and I nodded falsely. My pulse raced while I rehearsed the accusation I would soon deliver. I imagined the paperwork stamping Ethan’s record, sealing his temporary disgrace. Finally, I stepped up, feeling the weight of authority settle. The clock ticked loudly, reminding me time was slipping away.
+
+I did it because I couldn’t let the conference look sloppy. The owner’s daughter has a reputation to protect, and any mistake would have reflected on her family. I knew the driver had been told to leave the package at the back entrance. I kept that information to myself. If I’d admitted that, I’d look incompetent.
+
+I also thought I was being fair. I saw Ethan walk past the desk just after ten forty-four in the morning I expected him to handle a simple delivery without question. When the driver’s log said “refused,” it seemed like a clear sign that he hadn’t taken responsibility. I figured anyone in his shoes would have signed for it.
+
+Another reason was control. The tech conference brought a flood of guests. I needed to show the staff that I was on top of everything. Pointing out a “negligence” case gave me leverage to keep the team in line. I didn’t want anyone to think I was lenient while the owners watched.
+
+When I wrote the formal complaint, I included the driver’s note as proof. I knew the note was technically accurate—the driver had marked it “refused.” I didn’t see it as lying, just as presenting the facts I had. I also instructed the overnight manager to modify Ethan’s badge hours, because I needed the overtime numbers to balance the floor’s budget. It was a small price for the larger image I was protecting.
+
+Later, at the staff meeting, I recited the driver’s note and declared the overtime cancellation. I saw the faces turn, the murmurs, the discomfort. The room's tension settled around my shoulders in silence. I glanced at Alex, noting his eyes flicker briefly before returning to his notes. I stepped forward, cleared my throat. I let the driver’s note echo across the room. I watched Ethan shift his weight, his jaw tightening as colleagues exchanged glances silently. I reminded myself that the conference’s reputation hinged on every minute detail observed today. The pressure built as I paced to the badge terminal, tapping the screen with deliberate caution. I entered Ethan’s ID, watched the overtime minutes disappear, and logged my decision officially. I returned to the meeting, noticing a few heads bow slightly in resignation. I heard a distant alarm, realizing the next session would begin in five minutes. I forced a smile, hoping my authority would reassure the anxious staff gathered now. I left the room, heart pounding, doubts lingering behind in silence.
+
+When the badge logs and security footage surfaced, I realized the delivery had actually been left on the service desk at ten forty-four in the morning, right after I walked by. The logs showed Ethan was present in the warehouse at ten forty in the morning, matching the driver’s timestamp. The video proved my claim was based on a misreading, not a fabrication. I felt a knot in my stomach. I had crossed a line to protect my image.
+
+I tried to explain to HR that my intention was to maintain standards, not to sabotage a coworker. I argued that the driver’s error was a systemic issue. My complaint was a way to highlight that problem. I said anyone in my position would have acted the same to avoid a public failure. I expected Ethan to be ready for such tasks.
+
+The audit found my complaint baseless. Management restored Ethan’s overtime and issued an apology. My file now contains a note that any future claim I make will be scrutinized. I watched the payroll notice show Ethan’s $240 gone. The trust of several staff members slipped away.
+
+I own that I blamed Ethan.

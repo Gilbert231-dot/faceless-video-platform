@@ -1,0 +1,52 @@
+{
+  "titles": {
+    "origin": "I lost overtime over his missing parcel, and the audit cleared me.",
+    "villain": "I blamed Ethan because the launch mattered, and nobody trusts me now."
+  },
+  "audit": {
+    "origin": {
+      "title": "I lost overtime over his missing parcel, and the audit cleared me.",
+      "chars": 66,
+      "words": 12,
+      "hook_hits": [],
+      "bracket_tag": "",
+      "label_hit": "",
+      "first_person": true,
+      "outcome_hits": [
+        "cleared me"
+      ],
+      "ending_second": true,
+      "issues": [],
+      "ok": true
+    },
+    "villain": {
+      "title": "I blamed Ethan because the launch mattered, and nobody trusts me now.",
+      "chars": 69,
+      "words": 12,
+      "hook_hits": [],
+      "bracket_tag": "",
+      "label_hit": "",
+      "first_person": true,
+      "admission": true,
+      "excuse": true,
+      "cost": true,
+      "act_open": true,
+      "admission_first": true,
+      "denial_hits": [],
+      "issues": [],
+      "ok": true
+    },
+    "accounts": 2,
+    "violations": 0,
+    "ok": true
+  },
+  "pass": {
+    "applied": true,
+    "violations_before": 1,
+    "issues": [
+      "the title of the person who did it: it runs 74 characters and 12 words; the cap is 72 and 15, so it survives the truncated view on a phone and one spoken breath."
+    ],
+    "violations_after": 0,
+    "fixed": 1
+  }
+}

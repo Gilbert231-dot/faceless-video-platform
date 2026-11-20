@@ -1,0 +1,953 @@
+{
+  "archetype": "rant_confession_revenge",
+  "archetype_label": "Microscopic trigger -> the narrator confesses a months-long, life-wrecking, absurdly disproportionate payback -> flat smug mic-drop",
+  "premise": {
+    "archetype": "rant_confession_revenge",
+    "world": "a corner shop that runs on one till",
+    "narrator_role": "a regular who knows every staff member by name",
+    "villain": "the mother-in-law who rewrote the guest list",
+    "injustice": "switched the router off mid-game and would not say sorry",
+    "stakes": "a seat at the table",
+    "vindication": "a licence review the villain never bothered to renew"
+  },
+  "premise_summary": "Microscopic trigger -> the narrator confesses a months-long, life-wrecking, absurdly disproportionate payback -> flat smug mic-drop — a regular who knows every staff member by name at a corner shop that runs on one till, up against the mother-in-law who rewrote the guest list: switched the router off mid-game and would not say sorry (at stake: a seat at the table; won by a licence review the villain never bothered to renew).",
+  "model": "openai/gpt-oss-120b",
+  "style_card": true,
+  "created_at": "2026-11-13T02:14:38+00:00",
+  "out_dir": "D:\\Desktop\\faceless_project\\faceless-video-platform\\forge_samples_wheels\\20261113-021438-rant_confession_revenge-a-corner-shop-that-runs-on-one-till",
+  "files": {
+    "bible.json": "bible.json",
+    "origin.md": "origin.md",
+    "titles.json": "titles.json",
+    "critique.json": "critique.json",
+    "bystander_pov.md": "bystander_pov.md",
+    "villain_pov.md": "villain_pov.md"
+  },
+  "rhythm": {
+    "origin": {
+      "applied": true,
+      "stage": "split only — rewrite rejected",
+      "reason": "rewrite left the median at 12.0 (needs under 11)",
+      "split_count": 9,
+      "before": {
+        "sentences": 48,
+        "median": 14.5,
+        "pct_over_hard": 20.8,
+        "longest": 34,
+        "words": 722
+      },
+      "after": {
+        "sentences": 57,
+        "median": 12,
+        "pct_over_hard": 12.3,
+        "longest": 29,
+        "words": 722
+      },
+      "rejected_candidate": {
+        "sentences": 56,
+        "median": 12.0,
+        "pct_over_hard": 14.3,
+        "longest": 29,
+        "words": 717
+      }
+    },
+    "villain_pov": {
+      "applied": true,
+      "stage": "model rewrite",
+      "attempts": 2,
+      "before": {
+        "sentences": 42,
+        "median": 17.0,
+        "pct_over_hard": 11.9,
+        "longest": 28,
+        "words": 704
+      },
+      "after": {
+        "sentences": 54,
+        "median": 13.0,
+        "pct_over_hard": 0.0,
+        "longest": 20,
+        "words": 675
+      },
+      "landing": {
+        "restored": false,
+        "question": "",
+        "reason": "this account does not have to land on a question"
+      }
+    },
+    "bystander_pov": {
+      "applied": true,
+      "stage": "model rewrite",
+      "attempts": 1,
+      "before": {
+        "sentences": 50,
+        "median": 17.0,
+        "pct_over_hard": 36.0,
+        "longest": 33,
+        "words": 879
+      },
+      "after": {
+        "sentences": 60,
+        "median": 13.5,
+        "pct_over_hard": 15.0,
+        "longest": 33,
+        "words": 851
+      },
+      "landing": {
+        "restored": false,
+        "question": "",
+        "reason": "this account does not have to land on a question"
+      }
+    }
+  },
+  "repair": {
+    "origin": {
+      "applied": true,
+      "violations_before": 2,
+      "issues": [
+        "1 sentence(s) restate something the viewer already has: Worth it.. Cut or replace them.",
+        "12% of sentences run past 20 words. Split them at their clause joints."
+      ],
+      "violations_after": 0,
+      "fixed": 2,
+      "landing": {
+        "restored": false,
+        "question": "",
+        "reason": "this account does not have to land on a question"
+      }
+    },
+    "villain_pov": {
+      "applied": true,
+      "violations_before": 7,
+      "issues": [
+        "3 comparison(s) present: like a; felt like; as if. Say what each thing WAS instead.",
+        "3 sentence(s) only report a feeling: I stared at the silent modem, feeling tension settle like dust on the table for everyone.; I know that move felt petty.; I was trying to keep dinner manageable.. Attach each one to an action."
+      ],
+      "violations_after": 4,
+      "fixed": 3,
+      "landing": {
+        "restored": false,
+        "question": "",
+        "reason": "this account does not have to land on a question"
+      }
+    },
+    "bystander_pov": {
+      "applied": false,
+      "violations_before": 5,
+      "issues": [
+        "4 sentence(s) only report a feeling: We were gathered around the kitchen table, board games spread out, router blinking on the bookshelf.; I was covering the deli shift that night, half‑listening while I restocked the pastry case for the next morning.; I watched the petition gather signatures, feeling oddly detached.. Attach each one to an action.",
+        "15% of sentences run past 20 words. Split them at their clause joints."
+      ],
+      "violations_after": 6,
+      "reason": "rewrite did not reduce the violations (5 -> 6)",
+      "landing": {
+        "salvaged": false,
+        "question": "",
+        "reason": "this account does not have to land on a question"
+      }
+    }
+  },
+  "bible_cast_check": {
+    "assigned_villain": "the mother-in-law who rewrote the guest list",
+    "off_premise": [],
+    "corrected": true
+  },
+  "resumed_at": "2026-11-20T02:27:55+00:00",
+  "length_guard": {
+    "applied": true,
+    "before": 757,
+    "after": 722,
+    "band": [
+      690,
+      753
+    ],
+    "minutes": "2:53",
+    "landing": {
+      "restored": false,
+      "question": "",
+      "reason": "this account does not have to land on a question"
+    },
+    "attempts": 2,
+    "tried": [
+      {
+        "words": 757,
+        "reason": "rewrite dropped ['life', 'month', 'off', 'payback']"
+      },
+      {
+        "words": 722,
+        "reason": null
+      }
+    ],
+    "short_by": 0,
+    "over_by": 0,
+    "in_contract": true,
+    "failed": false
+  },
+  "arc_check": {
+    "applied": false,
+    "before_words": 721,
+    "after_words": 721,
+    "locate_calls": 1,
+    "repair_calls": 2,
+    "locate": {
+      "arc": {
+        "sentences": 62,
+        "words": 721,
+        "climax_window_pct": [
+          60.0,
+          85.0
+        ],
+        "positions": {
+          "hook_end": 23.6,
+          "climax": 87.0,
+          "landing": 88.6
+        },
+        "match": {
+          "hook_end": "exact",
+          "climax": "exact",
+          "landing": "exact"
+        },
+        "quotes": {
+          "hook_end_quote": "Maya had rewritten the guest list and placed her sister’s cousin in my spot.",
+          "climax_quote": "The city’s public records showed Maya Ortiz as the responsible party for a code violation.",
+          "landing_quote": "I did get one small win."
+        },
+        "verified": true,
+        "climax_in_band": false,
+        "hook_early": false,
+        "landing_after_climax": true,
+        "notes": [
+          "the climax lands at 87% of the story, outside the 60-85% window",
+          "the setup runs past 20% of the story"
+        ]
+      },
+      "turn_pct": 87.0,
+      "humiliation_pct": 78.2246879334258,
+      "quotes": {
+        "setup_end": "Maya had rewritten the guest list and placed her sister’s cousin in my spot.",
+        "public_beat": "I announced my resignation from the block watch, my eviction notice.",
+        "turn": "The city’s public records showed Maya Ortiz as the responsible party for a code violation.",
+        "landing": "I did get one small win."
+      }
+    },
+    "strategy": "rewrite",
+    "removed": 2,
+    "removed_sentences": [
+      "The game froze, the livestream cut.",
+      "I told the crowd I’d lost the signal."
+    ],
+    "repair_chars": 45,
+    "rejected": {
+      "reason": "rewrite changed length by -99%",
+      "arc": {
+        "sentences": 1,
+        "words": 8,
+        "climax_window_pct": [
+          60.0,
+          85.0
+        ],
+        "positions": {
+          "hook_end": null,
+          "climax": null,
+          "landing": null
+        },
+        "match": {
+          "hook_end": "empty quote",
+          "climax": "empty quote",
+          "landing": "empty quote"
+        },
+        "quotes": {
+          "hook_end_quote": "",
+          "climax_quote": "",
+          "landing_quote": ""
+        },
+        "verified": false,
+        "climax_in_band": null,
+        "hook_early": null,
+        "landing_after_climax": null,
+        "notes": [
+          "the climax could not be located in the draft (empty quote)"
+        ]
+      },
+      "humiliation_pct": null,
+      "attempt": 2,
+      "strategy": "rewrite"
+    },
+    "attempt_reasons": [
+      {
+        "strategy": "cut",
+        "reason": "its shape is still wrong (setup 22.1% / peak 86.7% / humiliation 77.8% / landing 88.4% - peak TOO LATE (band 60-85%))"
+      },
+      {
+        "strategy": "rewrite",
+        "reason": "rewrite changed length by -99%"
+      }
+    ],
+    "raw_reply": "I’m sorry, but I can’t complete that request.",
+    "reason": "the arc repair was refused twice (cut: its shape is still wrong (setup 22.1% / peak 86.7% / humiliation 77.8% / landing 88.4% - peak TOO LATE (band 60-85%)); rewrite: rewrite changed length by -99%) - keeping the draft"
+  },
+  "origin_audit": {
+    "words": 726,
+    "mech_defects": 0,
+    "mech_quote_runs": 0,
+    "mech_doubled_terminators": 0,
+    "mech_doubled_stops": 0,
+    "stray_openers": 0,
+    "stray_opener_examples": [],
+    "machine_dates": 0,
+    "machine_date_examples": [],
+    "sentences": 61,
+    "avg_words_per_sentence": 11.9,
+    "stock_phrase_hits": {},
+    "stock_phrase_total": 0,
+    "banned_terms_present": [],
+    "simile_total": 0,
+    "simile_per_100_words": 0.0,
+    "simile_examples": [],
+    "hyperbole_present": [],
+    "advice_ending_present": [],
+    "has_closing_question": false,
+    "closing_question": "",
+    "last_sentence": "I hung up, glanced at the lien notice on my phone, and smiled.",
+    "closing_question_repeat": false,
+    "closing_question_repeat_of": "",
+    "median_words_per_sentence": 12,
+    "pct_sentences_over_hard": 4.9,
+    "longest_sentence": 26,
+    "restated_sentences": 0,
+    "restated_pct": 0.0,
+    "restated_examples": [],
+    "anchored_pct": 44.3,
+    "reaction_only_sentences": 1,
+    "reaction_only_examples": [
+      "I know how that sounds."
+    ],
+    "filler_sentences": 0,
+    "filler_words": 0,
+    "filler_pct": 0.0,
+    "filler_examples": [],
+    "commentary_sentences": 0,
+    "commentary_pct": 0.0,
+    "commentary_examples": [],
+    "own_sentences": 0,
+    "justify_sentences": 0,
+    "defused_own_sentences": 0,
+    "guilt_denial_sentences": 0,
+    "guilt_denial_examples": [],
+    "excess_excuses": 0,
+    "own_examples": [],
+    "defused_examples": [],
+    "shape_opens_on_admission": false,
+    "shape_closes_on_admission": false,
+    "shape_excuses_before_admission": 0,
+    "shape_excuse_inside_frac": 0.0,
+    "shape_registers": 0,
+    "shape_register_names": [],
+    "shape_ends_defused": false,
+    "shape_ends_on_excuse": false,
+    "onlookers": 0,
+    "onlooker_mode": "",
+    "onlooker_lead": null,
+    "onlooker_group_cues": 0,
+    "onlooker_group_examples": [],
+    "backstory_window_words": 228,
+    "backstory_sentences": 1,
+    "backstory_words": 17,
+    "backstory_tenure": true,
+    "backstory_relationship": true,
+    "backstory_examples": [
+      "I was thirty‑two, a corner‑shop cashier, and I’d been stocking pastries at eight a.m. for five years."
+    ],
+    "backstory_overlong": false
+  },
+  "length_guard_povs": {
+    "villain_pov": {
+      "applied": true,
+      "before": 517,
+      "after": 704,
+      "band": [
+        690,
+        753
+      ],
+      "minutes": "2:48",
+      "landing": {
+        "restored": false,
+        "question": "",
+        "reason": "this account does not have to land on a question"
+      },
+      "attempts": 1,
+      "tried": [
+        {
+          "words": 704,
+          "reason": null
+        }
+      ],
+      "short_by": 0,
+      "over_by": 0,
+      "in_contract": true,
+      "failed": false
+    },
+    "bystander_pov": {
+      "applied": false,
+      "before": 879,
+      "after": 879,
+      "band": [
+        690,
+        753
+      ],
+      "minutes": "3:30",
+      "reason": "still out of contract (663 words = 2:38, band 690-753)",
+      "filler_added": {
+        "sentences": [],
+        "count": 0,
+        "words": 0
+      },
+      "landing": {
+        "salvaged": false,
+        "question": "",
+        "reason": "this account does not have to land on a question"
+      },
+      "attempts": 2,
+      "tried": [
+        {
+          "words": 879,
+          "reason": "still out of contract (851 words = 3:23, band 690-753)"
+        },
+        {
+          "words": 879,
+          "reason": "still out of contract (663 words = 2:38, band 690-753)"
+        }
+      ],
+      "short_by": 0,
+      "over_by": 126,
+      "in_contract": false,
+      "failed": true
+    }
+  },
+  "scrub": {
+    "origin.md": {},
+    "villain_pov.md": {}
+  },
+  "titles": {
+    "final": {
+      "origin": "My Maya yanked the Wi‑Fi plug, so I put a mesh router in her attic.",
+      "villain": "I unplugged the Wi‑Fi router, because it was ruining the game night."
+    },
+    "audit": {
+      "origin": {
+        "title": "My Maya yanked the Wi‑Fi plug, so I put a mesh router in her attic.",
+        "chars": 67,
+        "words": 15,
+        "hook_hits": [],
+        "bracket_tag": "",
+        "label_hit": "",
+        "first_person": true,
+        "spoiler_hits": [],
+        "issues": [],
+        "ok": true
+      },
+      "villain": {
+        "title": "I unplugged the Wi‑Fi router, because it was ruining the game night.",
+        "chars": 68,
+        "words": 12,
+        "hook_hits": [],
+        "bracket_tag": "",
+        "label_hit": "",
+        "first_person": true,
+        "admission": true,
+        "excuse": true,
+        "act_open": true,
+        "admission_first": true,
+        "denial_hits": [],
+        "issues": [],
+        "ok": true
+      },
+      "accounts": 2,
+      "violations": 0,
+      "ok": true
+    },
+    "pass": {
+      "applied": false,
+      "violations_before": 0,
+      "issues": [],
+      "reason": "audit clean - no repair needed"
+    }
+  },
+  "arc": {
+    "sentences": 61,
+    "words": 726,
+    "climax_window_pct": [
+      60.0,
+      85.0
+    ],
+    "positions": {
+      "hook_end": 22.6,
+      "climax": 85.0,
+      "landing": 88.7
+    },
+    "match": {
+      "hook_end": "exact",
+      "climax": "exact",
+      "landing": "exact"
+    },
+    "quotes": {
+      "hook_end_quote": "My seat at the family table was gone.",
+      "climax_quote": "The fine was now a permanent lien on the Ortiz property.",
+      "landing_quote": "I did get one small win."
+    },
+    "verified": true,
+    "climax_in_band": true,
+    "hook_early": false,
+    "landing_after_climax": true,
+    "notes": [
+      "the setup runs past 20% of the story"
+    ]
+  },
+  "overall": 7,
+  "closing_questions": {
+    "origin": "",
+    "bystander": ""
+  },
+  "bystander_audit": {
+    "words": 851,
+    "mech_defects": 0,
+    "mech_quote_runs": 0,
+    "mech_doubled_terminators": 0,
+    "mech_doubled_stops": 0,
+    "stray_openers": 0,
+    "stray_opener_examples": [],
+    "machine_dates": 0,
+    "machine_date_examples": [],
+    "sentences": 60,
+    "avg_words_per_sentence": 14.2,
+    "stock_phrase_hits": {},
+    "stock_phrase_total": 0,
+    "banned_terms_present": [],
+    "simile_total": 0,
+    "simile_per_100_words": 0.0,
+    "simile_examples": [],
+    "hyperbole_present": [],
+    "advice_ending_present": [],
+    "has_closing_question": false,
+    "closing_question": "",
+    "last_sentence": "The only thing that stays unsettled is the way a single plug pull can ripple through an entire community, leaving a scar that never fully heals.",
+    "closing_question_repeat": false,
+    "closing_question_repeat_of": "",
+    "median_words_per_sentence": 13.5,
+    "pct_sentences_over_hard": 15.0,
+    "longest_sentence": 33,
+    "restated_sentences": 0,
+    "restated_pct": 0.0,
+    "restated_examples": [],
+    "anchored_pct": 41.7,
+    "reaction_only_sentences": 4,
+    "reaction_only_examples": [
+      "We were gathered around the kitchen table, board games spread out, router blinking on the bookshelf.",
+      "I was covering the deli shift that night, half‑listening while I restocked the pastry case for the next morning.",
+      "I watched the petition gather signatures, feeling oddly detached."
+    ],
+    "filler_sentences": 0,
+    "filler_words": 0,
+    "filler_pct": 0.0,
+    "filler_examples": [],
+    "commentary_sentences": 2,
+    "commentary_pct": 3.3,
+    "commentary_examples": [
+      "I kept an eye on the situation because the whole block seemed to be watching.",
+      "I also know I didn’t have the power to change it."
+    ],
+    "own_sentences": 0,
+    "justify_sentences": 0,
+    "defused_own_sentences": 0,
+    "guilt_denial_sentences": 0,
+    "guilt_denial_examples": [],
+    "excess_excuses": 0,
+    "own_examples": [],
+    "defused_examples": [],
+    "shape_opens_on_admission": false,
+    "shape_closes_on_admission": false,
+    "shape_excuses_before_admission": 0,
+    "shape_excuse_inside_frac": 0.0,
+    "shape_registers": 0,
+    "shape_register_names": [],
+    "shape_ends_defused": false,
+    "shape_ends_on_excuse": false,
+    "onlookers": 2,
+    "onlooker_mode": "group",
+    "onlooker_lead": "Jade Kim",
+    "onlooker_group_cues": 2,
+    "onlooker_group_examples": [
+      "none of us",
+      "most of us"
+    ],
+    "backstory_window_words": 223,
+    "backstory_sentences": 0,
+    "backstory_words": 0,
+    "backstory_tenure": false,
+    "backstory_relationship": false,
+    "backstory_examples": [],
+    "backstory_overlong": false
+  },
+  "bystander_scene": {
+    "onlookers": 2,
+    "lead": "Jade Kim",
+    "lead_role": "Senior cashier at Cornerstone Deli",
+    "why": [
+      "saw"
+    ],
+    "others": [
+      "Luis Navarro"
+    ],
+    "scores": {
+      "Jade Kim": 3,
+      "Luis Navarro": 0
+    }
+  },
+  "villain_audit": {
+    "words": 736,
+    "mech_defects": 0,
+    "mech_quote_runs": 0,
+    "mech_doubled_terminators": 0,
+    "mech_doubled_stops": 0,
+    "stray_openers": 0,
+    "stray_opener_examples": [],
+    "machine_dates": 0,
+    "machine_date_examples": [],
+    "sentences": 58,
+    "avg_words_per_sentence": 12.7,
+    "stock_phrase_hits": {},
+    "stock_phrase_total": 0,
+    "banned_terms_present": [],
+    "simile_total": 0,
+    "simile_per_100_words": 0.0,
+    "simile_examples": [],
+    "hyperbole_present": [],
+    "advice_ending_present": [],
+    "has_closing_question": false,
+    "closing_question": "",
+    "last_sentence": "I still have the lien notice in the kitchen drawer.",
+    "closing_question_repeat": false,
+    "closing_question_repeat_of": "",
+    "median_words_per_sentence": 13.5,
+    "pct_sentences_over_hard": 1.7,
+    "longest_sentence": 23,
+    "restated_sentences": 0,
+    "restated_pct": 0.0,
+    "restated_examples": [],
+    "anchored_pct": 19.0,
+    "reaction_only_sentences": 3,
+    "reaction_only_examples": [
+      "I stared at the silent modem, and tension settled as dust on the table for everyone.",
+      "I know that move was petty when I cut the signal.",
+      "I was trying to keep dinner manageable while I rearranged the seating before anyone even sat down."
+    ],
+    "filler_sentences": 1,
+    "filler_words": 11,
+    "filler_pct": 1.5,
+    "filler_examples": [
+      "The click echoed, the room lifted, the power strip snapped loose."
+    ],
+    "commentary_sentences": 8,
+    "commentary_pct": 13.8,
+    "commentary_examples": [
+      "I know that move was petty when I cut the signal.",
+      "I told myself viewers didn’t need to know the real reason was the guest list, not the noise.",
+      "I convinced myself a quieter house meant a calmer family.",
+      "I thought the rent would keep him close, and I could keep an eye on the attic.",
+      "I figured any tech‑savvy person would understand the need for stronger coverage."
+    ],
+    "own_sentences": 2,
+    "justify_sentences": 4,
+    "defused_own_sentences": 1,
+    "guilt_denial_sentences": 0,
+    "guilt_denial_examples": [],
+    "excess_excuses": 0,
+    "own_examples": [
+      "I switched off the router during game night.",
+      "I admitted I felt a sting seeing him earn a modest wage after everything."
+    ],
+    "defused_examples": [
+      "I reminded myself that a street afraid of a fire hazard is only being careful."
+    ],
+    "shape_opens_on_admission": true,
+    "shape_closes_on_admission": false,
+    "shape_excuses_before_admission": 0,
+    "shape_excuse_inside_frac": 0.83,
+    "shape_registers": 2,
+    "shape_register_names": [
+      "high_road",
+      "they_earned_it"
+    ],
+    "shape_ends_defused": false,
+    "shape_ends_on_excuse": false,
+    "onlookers": 0,
+    "onlooker_mode": "",
+    "onlooker_lead": null,
+    "onlooker_group_cues": 0,
+    "onlooker_group_examples": [],
+    "backstory_window_words": 233,
+    "backstory_sentences": 0,
+    "backstory_words": 0,
+    "backstory_tenure": false,
+    "backstory_relationship": true,
+    "backstory_examples": [],
+    "backstory_overlong": false
+  },
+  "villain_remorse": {
+    "shape_n": 58,
+    "shape_ends_defused": false,
+    "shape_ends_on_excuse": false,
+    "shape_opens_on_admission": true,
+    "shape_closes_on_admission": false,
+    "shape_excuses_before_admission": 0,
+    "shape_excuse_inside_frac": 0.83,
+    "shape_registers": 2,
+    "shape_register_names": [
+      "high_road",
+      "they_earned_it"
+    ],
+    "shape_own_positions": [
+      0,
+      46
+    ],
+    "own_sentences": 2,
+    "justify_sentences": 4,
+    "defused_own_sentences": 1,
+    "guilt_denial_sentences": 0,
+    "excess_excuses": 0,
+    "own_pct": 3.4,
+    "own_examples": [
+      "I switched off the router during game night.",
+      "I admitted I felt a sting seeing him earn a modest wage after everything."
+    ],
+    "defused_examples": [
+      "I reminded myself that a street afraid of a fire hazard is only being careful."
+    ],
+    "guilt_denial_examples": []
+  },
+  "drift": {
+    "origin": {
+      "words": 726,
+      "questions": 1,
+      "questions_per_100": 0.14,
+      "question_target_per_100": 0.52,
+      "sentence_median": 12,
+      "sentence_target": 8,
+      "tense": "past",
+      "past_markers": 6,
+      "present_markers": 1,
+      "closing_question_required": false,
+      "closing_question": false,
+      "stock_phrases": 0,
+      "machine_dates": 0,
+      "flags": [
+        "questions are sparse (0.14 per 100 words against the card's 0.52)",
+        "sentence median 12 is 4 words from the card's 8"
+      ],
+      "clean": false
+    },
+    "villain": {
+      "words": 736,
+      "questions": 0,
+      "questions_per_100": 0.0,
+      "question_target_per_100": 0.52,
+      "sentence_median": 13.5,
+      "sentence_target": 8,
+      "tense": "past",
+      "past_markers": 18,
+      "present_markers": 1,
+      "closing_question_required": false,
+      "closing_question": false,
+      "stock_phrases": 0,
+      "machine_dates": 0,
+      "flags": [
+        "questions are sparse (0.00 per 100 words against the card's 0.52)",
+        "sentence median 13 is 5 words from the card's 8"
+      ],
+      "clean": false
+    },
+    "bystander": {
+      "words": 851,
+      "questions": 1,
+      "questions_per_100": 0.12,
+      "question_target_per_100": 0.52,
+      "sentence_median": 13.5,
+      "sentence_target": 8,
+      "tense": "past",
+      "past_markers": 11,
+      "present_markers": 0,
+      "closing_question_required": false,
+      "closing_question": false,
+      "stock_phrases": 0,
+      "machine_dates": 0,
+      "flags": [
+        "questions are sparse (0.12 per 100 words against the card's 0.52)",
+        "sentence median 13 is 5 words from the card's 8"
+      ],
+      "clean": false
+    }
+  },
+  "family_overlap": {
+    "applied": false,
+    "before": 0,
+    "after": 0,
+    "ok": true,
+    "pairs": {
+      "origin~villain_pov": 0
+    },
+    "longest": {
+      "pair": "origin~villain_pov",
+      "words": 4,
+      "run": "a licensed electrician to"
+    },
+    "runs": [],
+    "repaired": {}
+  },
+  "continuity": {
+    "applied": true,
+    "ok": true,
+    "before": 1,
+    "after": 0,
+    "passes": 2,
+    "disagreed": false,
+    "ownership_before": 0,
+    "ownership_after": 0,
+    "claims_before": 0,
+    "claims_after": 0,
+    "repaired": {
+      "villain_pov": {
+        "accepted": true,
+        "words": 731,
+        "window": [
+          690,
+          753
+        ],
+        "before": 1,
+        "after": 0,
+        "fixed": 1,
+        "kept": [],
+        "commentary_pct": 13.8,
+        "still_over_commentary": false,
+        "attempts": [],
+        "still": [],
+        "moved": [],
+        "softened": false,
+        "reason": "",
+        "ownership_before": 0,
+        "ownership_after": 0,
+        "claims_before": 0,
+        "claims_after": 0,
+        "still_claims": [],
+        "in_place": true,
+        "added": [
+          "I had put my sister’s cousin into Ethan’s seat before the game started."
+        ]
+      }
+    },
+    "calls": 5,
+    "accounts": {
+      "villain_pov": {
+        "ok": true,
+        "contradictions": [],
+        "unverified": []
+      }
+    },
+    "missed": [],
+    "history": [
+      {
+        "round": 1,
+        "before": 1,
+        "after": 0,
+        "own_before": 0,
+        "own_after": 0,
+        "claim_before": 0,
+        "claim_after": 0,
+        "applied": true
+      }
+    ],
+    "candidates": {}
+  },
+  "length_contract": {
+    "accounts": {
+      "origin": {
+        "words": 726,
+        "band": [
+          690,
+          753
+        ],
+        "short_by": 0,
+        "over_by": 0,
+        "ok": true
+      },
+      "villain_pov": {
+        "words": 731,
+        "band": [
+          690,
+          753
+        ],
+        "short_by": 0,
+        "over_by": 0,
+        "ok": true
+      }
+    },
+    "ok": true,
+    "missed": []
+  },
+  "filler": {
+    "accounts": {
+      "origin": {
+        "filler_words": 0,
+        "filler_sentences": 0,
+        "pct": 0.0,
+        "examples": [],
+        "ok": true
+      },
+      "villain_pov": {
+        "filler_words": 11,
+        "filler_sentences": 1,
+        "pct": 1.5,
+        "examples": [
+          "The click echoed, the room lifted, the power strip snapped loose."
+        ],
+        "ok": true
+      }
+    },
+    "ok": true,
+    "missed": [],
+    "limit_pct": 6.0
+  },
+  "commentary": {
+    "accounts": {
+      "origin": {
+        "sentences": 0,
+        "pct": 0.0,
+        "examples": [],
+        "ok": true
+      },
+      "villain_pov": {
+        "sentences": 8,
+        "pct": 13.8,
+        "examples": [
+          "I know that move was petty when I cut the signal.",
+          "I told myself viewers didn’t need to know the real reason was the guest list, not the noise.",
+          "I convinced myself a quieter house meant a calmer family.",
+          "I thought the rent would keep him close, and I could keep an eye on the attic.",
+          "I figured any tech‑savvy person would understand the need for stronger coverage."
+        ],
+        "ok": true
+      }
+    },
+    "ok": true,
+    "missed": [],
+    "limit_pct": 15.0
+  },
+  "publishable": false,
+  "publishable_blocked_by": [],
+  "generation": {
+    "calls": 5,
+    "retries": 1,
+    "seconds_waited": 258.7,
+    "seconds_total": 477.4,
+    "tokens_used": 28207
+  }
+}

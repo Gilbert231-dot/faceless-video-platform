@@ -1,0 +1,998 @@
+{
+  "archetype": "boss_humiliation",
+  "archetype_label": "Humiliated over something trivial -> the narrator is proved right",
+  "premise": {
+    "archetype": "boss_humiliation",
+    "world": "a hotel front desk at check-in",
+    "narrator_role": "the one who trained the new supervisor",
+    "villain": "the owner's daughter who runs the floor",
+    "injustice": "called out for a missed delivery the driver marked as refused",
+    "stakes": "the overtime that pays the rent",
+    "vindication": "the badge record showing who was on the floor"
+  },
+  "premise_summary": "Humiliated over something trivial -> the narrator is proved right — the one who trained the new supervisor at a hotel front desk at check-in, up against the owner's daughter who runs the floor: called out for a missed delivery the driver marked as refused (at stake: the overtime that pays the rent; won by the badge record showing who was on the floor).",
+  "model": "openai/gpt-oss-120b",
+  "style_card": true,
+  "created_at": "2026-11-12T02:13:12+00:00",
+  "out_dir": "D:\\Desktop\\faceless_project\\faceless-video-platform\\forge_samples_wheels\\20261112-021312-boss_humiliation-a-hotel-front-desk-at-check-in",
+  "files": {
+    "bible.json": "bible.json",
+    "origin.md": "origin.md",
+    "villain_pov.md": "villain_pov.md",
+    "titles.json": "titles.json",
+    "critique.json": "critique.json",
+    "bystander_pov.md": "bystander_pov.md"
+  },
+  "rhythm": {
+    "origin": {
+      "applied": true,
+      "stage": "split only — rewrite rejected",
+      "reason": "rewrite left the median at 14 (needs under 11)",
+      "split_count": 11,
+      "before": {
+        "sentences": 40,
+        "median": 18.0,
+        "pct_over_hard": 27.5,
+        "longest": 38,
+        "words": 714
+      },
+      "after": {
+        "sentences": 51,
+        "median": 13,
+        "pct_over_hard": 11.8,
+        "longest": 38,
+        "words": 714
+      },
+      "rejected_candidate": {
+        "sentences": 51,
+        "median": 14,
+        "pct_over_hard": 11.8,
+        "longest": 25,
+        "words": 704
+      }
+    },
+    "villain_pov": {
+      "applied": true,
+      "stage": "split only — rewrite rejected",
+      "reason": "rewrite did not shorten any run-on",
+      "split_count": 8,
+      "before": {
+        "sentences": 50,
+        "median": 14.0,
+        "pct_over_hard": 12.0,
+        "longest": 28,
+        "words": 695
+      },
+      "after": {
+        "sentences": 58,
+        "median": 13.0,
+        "pct_over_hard": 3.4,
+        "longest": 28,
+        "words": 695
+      },
+      "rejected_candidate": {
+        "sentences": 59,
+        "median": 12,
+        "pct_over_hard": 3.4,
+        "longest": 28,
+        "words": 696
+      }
+    },
+    "bystander_pov": {
+      "applied": true,
+      "stage": "split only — rewrite rejected",
+      "reason": "rewrite left the median at 13.0 (needs under 11)",
+      "split_count": 12,
+      "before": {
+        "sentences": 35,
+        "median": 20,
+        "pct_over_hard": 48.6,
+        "longest": 42,
+        "words": 704
+      },
+      "after": {
+        "sentences": 47,
+        "median": 13,
+        "pct_over_hard": 19.1,
+        "longest": 42,
+        "words": 704
+      },
+      "rejected_candidate": {
+        "sentences": 46,
+        "median": 13.0,
+        "pct_over_hard": 26.1,
+        "longest": 33,
+        "words": 688
+      }
+    }
+  },
+  "repair": {
+    "origin": {
+      "applied": true,
+      "violations_before": 6,
+      "issues": [
+        "2 comparison(s) present: like a; felt like. Say what each thing WAS instead.",
+        "1 sentence(s) only report a feeling: I felt the room temperature drop as her voice echoed.. Attach each one to an action.",
+        "2 sentence(s) restate something the viewer already has: But Jade cut me off.; I still have the badge swipe log on my phone, the delivery receipt in my email.. Cut or replace them.",
+        "12% of sentences run past 20 words. Split them at their clause joints."
+      ],
+      "violations_after": 2,
+      "fixed": 4,
+      "landing": {
+        "restored": false,
+        "question": "",
+        "reason": "the rewrite kept its landing"
+      }
+    },
+    "villain_pov": {
+      "applied": true,
+      "violations_before": 14,
+      "issues": [
+        "3 comparison(s) present: like a; felt like; like a. Say what each thing WAS instead.",
+        "4 sentence(s) only report a feeling: I knew the driver had been told to leave the package at the back entrance.; I felt the room's tension settle like heavy fog around my shoulders in silence.; I felt the pressure building, like a drumbeat echoing through the empty hallway later.. Attach each one to an action.",
+        "15.5% of this account is the narrator thinking out loud - a first-person opinion with no number, quote or name in it (I knew the driver had been told to leave the package at the back entrance.; I also thought I was being fair.; I expected him to handle a simple delivery without question.; I figured anyone in his shoes would have signed for it.; I didn’t want anyone to think I was lenient while t). Each one either states a fact the viewer can check or gets cut; do not replace it with another opinion.",
+        "4 sentence(s) restate something the viewer already has: I also reminded them that I had been training Ethan.; I still run the floor.; I still have to keep the owner’s reputation intact.. Cut or replace them.",
+        "2 sentence(s) admit something and cancel it in the same breath: I stepped forward, cleared my throat, and let driver’s note echo across room still.; But I also recognized that I had crossed a line to protect my image.. Split each into two sentences - the admission first, then the excuse - and let the admission stand.",
+        "The account ends on an excuse, not an admission. Its last admission sits too early. Close it on one last, plainly stated admission of what they did, built only from facts already here."
+      ],
+      "violations_after": 5,
+      "fixed": 9,
+      "landing": {
+        "restored": false,
+        "question": "",
+        "reason": "this account does not have to land on a question"
+      }
+    },
+    "bystander_pov": {
+      "applied": true,
+      "violations_before": 4,
+      "issues": [
+        "2 comparison(s) present: like a; as if. Say what each thing WAS instead.",
+        "1 sentence(s) only report a feeling: We were all there – me, the senior desk associate.. Attach each one to an action.",
+        "19% of sentences run past 20 words. Split them at their clause joints."
+      ],
+      "violations_after": 3,
+      "fixed": 1,
+      "landing": {
+        "restored": false,
+        "question": "",
+        "reason": "the rewrite kept its landing"
+      }
+    }
+  },
+  "bible_cast_check": {
+    "assigned_villain": "the owner's daughter who runs the floor",
+    "off_premise": [],
+    "corrected": true
+  },
+  "length_guard": {
+    "applied": true,
+    "before": 593,
+    "after": 714,
+    "band": [
+      690,
+      753
+    ],
+    "minutes": "2:51",
+    "landing": {
+      "restored": false,
+      "question": "",
+      "reason": "the rewrite kept its landing"
+    },
+    "attempts": 1,
+    "tried": [
+      {
+        "words": 714,
+        "reason": null
+      }
+    ],
+    "short_by": 0,
+    "over_by": 0,
+    "in_contract": true,
+    "failed": false
+  },
+  "arc_check": {
+    "applied": false,
+    "before_words": 695,
+    "after_words": 695,
+    "locate_calls": 1,
+    "repair_calls": 0,
+    "locate": {
+      "arc": {
+        "sentences": 63,
+        "words": 695,
+        "climax_window_pct": [
+          60.0,
+          85.0
+        ],
+        "positions": {
+          "hook_end": 10.9,
+          "climax": 69.5,
+          "landing": 75.5
+        },
+        "match": {
+          "hook_end": "exact",
+          "climax": "exact",
+          "landing": "exact"
+        },
+        "quotes": {
+          "hook_end_quote": "She shouted that I’d missed a delivery.",
+          "climax_quote": "An internal audit flagged Jade’s complaint as baseless.",
+          "landing_quote": "Management restored my overtime, issued a written apology, and updated my employee file to clear the accusation."
+        },
+        "verified": true,
+        "climax_in_band": true,
+        "hook_early": true,
+        "landing_after_climax": true,
+        "notes": []
+      },
+      "turn_pct": 69.5,
+      "humiliation_pct": 40.57553956834533,
+      "quotes": {
+        "setup_end": "She shouted that I’d missed a delivery.",
+        "public_beat": "My cheeks burned as the entire floor watched.",
+        "turn": "An internal audit flagged Jade’s complaint as baseless.",
+        "landing": "Management restored my overtime, issued a written apology, and updated my employee file to clear the accusation."
+      }
+    },
+    "reason": "peak already in band (setup 10.9% / peak 69.5% / humiliation 40.6% / landing 75.5% - peak in band (band 60-85%))"
+  },
+  "origin_audit": {
+    "words": 727,
+    "mech_defects": 0,
+    "mech_quote_runs": 0,
+    "mech_doubled_terminators": 0,
+    "mech_doubled_stops": 0,
+    "stray_openers": 0,
+    "stray_opener_examples": [],
+    "machine_dates": 0,
+    "machine_date_examples": [],
+    "sentences": 63,
+    "avg_words_per_sentence": 11.5,
+    "stock_phrase_hits": {},
+    "stock_phrase_total": 0,
+    "banned_terms_present": [],
+    "simile_total": 0,
+    "simile_per_100_words": 0.0,
+    "simile_examples": [],
+    "hyperbole_present": [],
+    "advice_ending_present": [],
+    "has_closing_question": true,
+    "closing_question": "Did I handle the fallout the right way, or should I have walked away from the hotel entirely?",
+    "last_sentence": "Did I handle the fallout the right way, or should I have walked away from the hotel entirely?",
+    "closing_question_repeat": true,
+    "closing_question_repeat_of": "Did I handle the fallout the right way, or should I have walked away from the hotel entirely?",
+    "median_words_per_sentence": 10,
+    "pct_sentences_over_hard": 4.8,
+    "longest_sentence": 28,
+    "restated_sentences": 2,
+    "restated_pct": 3.2,
+    "restated_examples": [
+      "Jade cut me off.",
+      "I keep the badge swipe log on my phone and the delivery receipt in my email."
+    ],
+    "anchored_pct": 23.8,
+    "reaction_only_sentences": 0,
+    "reaction_only_examples": [],
+    "filler_sentences": 0,
+    "filler_words": 0,
+    "filler_pct": 0.0,
+    "filler_examples": [],
+    "commentary_sentences": 2,
+    "commentary_pct": 3.2,
+    "commentary_examples": [
+      "I tried to explain that the driver had left the box on the desk.",
+      "I hoped the footage would prove my innocence beyond doubt."
+    ],
+    "own_sentences": 0,
+    "justify_sentences": 0,
+    "defused_own_sentences": 0,
+    "guilt_denial_sentences": 0,
+    "guilt_denial_examples": [],
+    "excess_excuses": 0,
+    "own_examples": [],
+    "defused_examples": [],
+    "shape_opens_on_admission": false,
+    "shape_closes_on_admission": false,
+    "shape_excuses_before_admission": 0,
+    "shape_excuse_inside_frac": 0.0,
+    "shape_registers": 0,
+    "shape_register_names": [],
+    "shape_ends_defused": false,
+    "shape_ends_on_excuse": false,
+    "onlookers": 0,
+    "onlooker_mode": "",
+    "onlooker_lead": null,
+    "onlooker_group_cues": 0,
+    "onlooker_group_examples": [],
+    "backstory_window_words": 220,
+    "backstory_sentences": 1,
+    "backstory_words": 11,
+    "backstory_tenure": true,
+    "backstory_relationship": true,
+    "backstory_examples": [
+      "She’d been my floor manager for six months, the owner’s daughter."
+    ],
+    "backstory_overlong": false
+  },
+  "length_guard_povs": {
+    "villain_pov": {
+      "applied": true,
+      "before": 618,
+      "after": 721,
+      "band": [
+        690,
+        753
+      ],
+      "minutes": "2:52",
+      "landing": {
+        "restored": false,
+        "question": "",
+        "reason": "this account does not have to land on a question"
+      },
+      "attempts": 2,
+      "tried": [
+        {
+          "words": 618,
+          "reason": "the 18 words it added are room, not story: The fluorescent lights hummed, casting a sterile glow over the paperwork.; The truth lingered, waiting for redemption so"
+        },
+        {
+          "words": 721,
+          "reason": null
+        }
+      ],
+      "short_by": 0,
+      "over_by": 0,
+      "in_contract": true,
+      "failed": false
+    },
+    "bystander_pov": {
+      "applied": false,
+      "before": 704,
+      "after": 704,
+      "band": [
+        690,
+        753
+      ],
+      "minutes": "2:48",
+      "reason": "already in range (690-753)",
+      "in_contract": true,
+      "skipped": true,
+      "attempts": 0,
+      "tried": [
+        {
+          "words": 704,
+          "reason": "already in range (690-753)"
+        }
+      ],
+      "short_by": 0,
+      "over_by": 0,
+      "failed": false
+    }
+  },
+  "remorse_pass": {
+    "applied": false,
+    "shortfall_before": 1,
+    "issues": [
+      "The account ends on an excuse, not an admission. Its last admission sits too early. Close it on one last, plainly stated admission of what they did, built only from facts already here."
+    ],
+    "shortfall_after": 1,
+    "reason": "rewrite did not add a confession (1 -> 1)"
+  },
+  "villain_padding": {
+    "at": "2026-11-12T02:24:55+00:00",
+    "before": {
+      "words": 618,
+      "sentences": 52,
+      "padding_sentences": 1,
+      "beats": {
+        "collapse_ok": true,
+        "last_ok": false,
+        "name_ok": false,
+        "ok": false
+      },
+      "problems": [
+        "the last line is not the cost: it names no part of the permanent consequence",
+        "the name he used for her is never given in his own first person"
+      ]
+    },
+    "dropped": [
+      "The room's tension settled around my shoulders in silence."
+    ],
+    "applied": false,
+    "reason": "the cleanup dropped ['10:40\\u202fam', '10:44\\u202fam']",
+    "after": null
+  },
+  "villain_audit": {
+    "words": 721,
+    "mech_defects": 0,
+    "mech_quote_runs": 0,
+    "mech_doubled_terminators": 0,
+    "mech_doubled_stops": 0,
+    "stray_openers": 0,
+    "stray_opener_examples": [],
+    "machine_dates": 0,
+    "machine_date_examples": [],
+    "sentences": 61,
+    "avg_words_per_sentence": 11.8,
+    "stock_phrase_hits": {},
+    "stock_phrase_total": 0,
+    "banned_terms_present": [],
+    "simile_total": 1,
+    "simile_per_100_words": 0.14,
+    "simile_examples": [
+      "like a"
+    ],
+    "hyperbole_present": [],
+    "advice_ending_present": [],
+    "has_closing_question": false,
+    "closing_question": "",
+    "last_sentence": "I own that I blamed Ethan.",
+    "closing_question_repeat": false,
+    "closing_question_repeat_of": "",
+    "median_words_per_sentence": 12,
+    "pct_sentences_over_hard": 4.9,
+    "longest_sentence": 28,
+    "restated_sentences": 1,
+    "restated_pct": 1.6,
+    "restated_examples": [
+      "I own that I blamed Ethan."
+    ],
+    "anchored_pct": 29.5,
+    "reaction_only_sentences": 3,
+    "reaction_only_examples": [
+      "I felt the eyes of the dozen onlookers burning into my back.",
+      "I knew the driver had been told to leave the package at the back entrance.",
+      "I felt a knot in my stomach."
+    ],
+    "filler_sentences": 0,
+    "filler_words": 0,
+    "filler_pct": 0.0,
+    "filler_examples": [],
+    "commentary_sentences": 7,
+    "commentary_pct": 11.5,
+    "commentary_examples": [
+      "I felt the eyes of the dozen onlookers burning into my back.",
+      "I knew the driver had been told to leave the package at the back entrance.",
+      "I also thought I was being fair.",
+      "I figured anyone in his shoes would have signed for it.",
+      "I didn’t want anyone to think I was lenient while the owners watched."
+    ],
+    "own_sentences": 7,
+    "justify_sentences": 2,
+    "defused_own_sentences": 0,
+    "guilt_denial_sentences": 0,
+    "guilt_denial_examples": [],
+    "excess_excuses": 0,
+    "own_examples": [
+      "I blamed Ethan for the missing parcel.",
+      "I shouted at him in front of the whole floor and threatened to cut his overtime.",
+      "I scanned the delivery schedule, noting the missing entry beside Ethan’s name."
+    ],
+    "defused_examples": [],
+    "shape_opens_on_admission": true,
+    "shape_closes_on_admission": false,
+    "shape_excuses_before_admission": 0,
+    "shape_excuse_inside_frac": 0.75,
+    "shape_registers": 2,
+    "shape_register_names": [
+      "high_road",
+      "in_my_shoes"
+    ],
+    "shape_ends_defused": false,
+    "shape_ends_on_excuse": false,
+    "onlookers": 0,
+    "onlooker_mode": "",
+    "onlooker_lead": null,
+    "onlooker_group_cues": 0,
+    "onlooker_group_examples": [],
+    "backstory_window_words": 227,
+    "backstory_sentences": 1,
+    "backstory_words": 15,
+    "backstory_tenure": true,
+    "backstory_relationship": true,
+    "backstory_examples": [
+      "I knew the driver had been told to leave the package at the back entrance."
+    ],
+    "backstory_overlong": false
+  },
+  "villain_remorse": {
+    "shape_n": 61,
+    "shape_ends_defused": false,
+    "shape_ends_on_excuse": false,
+    "shape_opens_on_admission": true,
+    "shape_closes_on_admission": false,
+    "shape_excuses_before_admission": 0,
+    "shape_excuse_inside_frac": 0.75,
+    "shape_registers": 2,
+    "shape_register_names": [
+      "high_road",
+      "in_my_shoes"
+    ],
+    "shape_own_positions": [
+      0,
+      1,
+      5,
+      12,
+      29,
+      36,
+      49
+    ],
+    "own_sentences": 7,
+    "justify_sentences": 2,
+    "defused_own_sentences": 0,
+    "guilt_denial_sentences": 0,
+    "excess_excuses": 0,
+    "own_pct": 11.5,
+    "own_examples": [
+      "I blamed Ethan for the missing parcel.",
+      "I shouted at him in front of the whole floor and threatened to cut his overtime.",
+      "I scanned the delivery schedule, noting the missing entry beside Ethan’s name."
+    ],
+    "defused_examples": [],
+    "guilt_denial_examples": []
+  },
+  "scrub": {
+    "bystander_pov.md": {}
+  },
+  "drift": {
+    "origin": {
+      "words": 727,
+      "questions": 1,
+      "questions_per_100": 0.14,
+      "question_target_per_100": 0.52,
+      "sentence_median": 10,
+      "sentence_target": 8,
+      "tense": "past",
+      "past_markers": 6,
+      "present_markers": 2,
+      "closing_question_required": true,
+      "closing_question": true,
+      "stock_phrases": 0,
+      "machine_dates": 0,
+      "flags": [
+        "questions are sparse (0.14 per 100 words against the card's 0.52)"
+      ],
+      "clean": false
+    },
+    "villain": {
+      "words": 721,
+      "questions": 1,
+      "questions_per_100": 0.14,
+      "question_target_per_100": 0.52,
+      "sentence_median": 12,
+      "sentence_target": 8,
+      "tense": "past",
+      "past_markers": 15,
+      "present_markers": 1,
+      "closing_question_required": false,
+      "closing_question": false,
+      "stock_phrases": 0,
+      "machine_dates": 0,
+      "flags": [
+        "questions are sparse (0.14 per 100 words against the card's 0.52)",
+        "sentence median 12 is 4 words from the card's 8"
+      ],
+      "clean": false
+    },
+    "bystander": {
+      "words": 696,
+      "questions": 2,
+      "questions_per_100": 0.29,
+      "question_target_per_100": 0.52,
+      "sentence_median": 12.0,
+      "sentence_target": 8,
+      "tense": "past",
+      "past_markers": 6,
+      "present_markers": 0,
+      "closing_question_required": true,
+      "closing_question": true,
+      "stock_phrases": 0,
+      "machine_dates": 0,
+      "flags": [
+        "sentence median 12 is 4 words from the card's 8"
+      ],
+      "clean": false
+    }
+  },
+  "family_overlap": {
+    "applied": true,
+    "before": 3,
+    "after": 0,
+    "ok": true,
+    "pairs": {
+      "origin~villain_pov": 0,
+      "origin~bystander_pov": 0,
+      "villain_pov~bystander_pov": 0
+    },
+    "longest": {
+      "pair": "origin~villain_pov",
+      "words": 5,
+      "run": "in front of the whole"
+    },
+    "runs": [],
+    "repaired": {
+      "villain_pov": {
+        "before": 2,
+        "after": 1
+      },
+      "bystander_pov": {
+        "before": 1,
+        "after": 0
+      }
+    }
+  },
+  "continuity": {
+    "applied": true,
+    "ok": true,
+    "before": 1,
+    "after": 0,
+    "passes": 2,
+    "disagreed": false,
+    "ownership_before": 0,
+    "ownership_after": 0,
+    "claims_before": 1,
+    "claims_after": 1,
+    "repaired": {
+      "villain_pov": {
+        "accepted": true,
+        "words": 720,
+        "window": [
+          690,
+          753
+        ],
+        "before": 1,
+        "after": 0,
+        "fixed": 1,
+        "kept": [],
+        "commentary_pct": 12.9,
+        "still_over_commentary": false,
+        "attempts": [],
+        "still": [],
+        "moved": [],
+        "softened": false,
+        "reason": "",
+        "ownership_before": 0,
+        "ownership_after": 0,
+        "claims_before": 1,
+        "claims_after": 1,
+        "still_claims": [
+          "She shouted that I’d missed a delivery."
+        ],
+        "in_place": true,
+        "added": [
+          "I saw Jade walk past the desk at 10:44 am."
+        ]
+      }
+    },
+    "calls": 11,
+    "accounts": {
+      "villain_pov": {
+        "ok": true,
+        "contradictions": [],
+        "unverified": []
+      }
+    },
+    "missed": [],
+    "history": [
+      {
+        "round": 1,
+        "before": 1,
+        "after": 1,
+        "own_before": 0,
+        "own_after": 0,
+        "claim_before": 1,
+        "claim_after": 1,
+        "applied": true
+      },
+      {
+        "round": 2,
+        "before": 1,
+        "after": 1,
+        "own_before": 0,
+        "own_after": 0,
+        "claim_before": 1,
+        "claim_after": 1,
+        "applied": true
+      },
+      {
+        "round": 3,
+        "before": 1,
+        "after": 0,
+        "own_before": 0,
+        "own_after": 0,
+        "claim_before": 1,
+        "claim_after": 1,
+        "applied": true
+      }
+    ],
+    "candidates": {}
+  },
+  "length_contract": {
+    "accounts": {
+      "origin": {
+        "words": 727,
+        "band": [
+          690,
+          753
+        ],
+        "short_by": 0,
+        "over_by": 0,
+        "ok": true
+      },
+      "villain_pov": {
+        "words": 721,
+        "band": [
+          690,
+          753
+        ],
+        "short_by": 0,
+        "over_by": 0,
+        "ok": true
+      },
+      "bystander_pov": {
+        "words": 696,
+        "band": [
+          690,
+          753
+        ],
+        "short_by": 0,
+        "over_by": 0,
+        "ok": true
+      }
+    },
+    "ok": true,
+    "missed": []
+  },
+  "filler": {
+    "accounts": {
+      "origin": {
+        "filler_words": 0,
+        "filler_sentences": 0,
+        "pct": 0.0,
+        "examples": [],
+        "ok": true
+      },
+      "villain_pov": {
+        "filler_words": 0,
+        "filler_sentences": 0,
+        "pct": 0.0,
+        "examples": [],
+        "ok": true
+      },
+      "bystander_pov": {
+        "filler_words": 0,
+        "filler_sentences": 0,
+        "pct": 0.0,
+        "examples": [],
+        "ok": true
+      }
+    },
+    "ok": true,
+    "missed": [],
+    "limit_pct": 6.0
+  },
+  "commentary": {
+    "accounts": {
+      "origin": {
+        "sentences": 2,
+        "pct": 3.2,
+        "examples": [
+          "I tried to explain that the driver had left the box on the desk.",
+          "I hoped the footage would prove my innocence beyond doubt."
+        ],
+        "ok": true
+      },
+      "villain_pov": {
+        "sentences": 7,
+        "pct": 11.5,
+        "examples": [
+          "I felt the eyes of the dozen onlookers burning into my back.",
+          "I knew the driver had been told to leave the package at the back entrance.",
+          "I also thought I was being fair.",
+          "I figured anyone in his shoes would have signed for it.",
+          "I didn’t want anyone to think I was lenient while the owners watched."
+        ],
+        "ok": true
+      },
+      "bystander_pov": {
+        "sentences": 2,
+        "pct": 3.8,
+        "examples": [
+          "I clenched my jaw as I felt the tension in the air.",
+          "I didn’t want to jeopardize it by becoming a witness."
+        ],
+        "ok": true
+      }
+    },
+    "ok": true,
+    "missed": [],
+    "limit_pct": 15.0
+  },
+  "titles": {
+    "final": {
+      "origin": "I was blamed for a missing delivery and lost my overtime",
+      "villain": "I blamed Ethan for missing parcel to protect the conference reputation"
+    },
+    "audit": {
+      "origin": {
+        "title": "I was blamed for a missing delivery and lost my overtime",
+        "chars": 56,
+        "words": 11,
+        "hook_hits": [],
+        "bracket_tag": "",
+        "label_hit": "",
+        "first_person": true,
+        "spoiler_hits": [],
+        "issues": [],
+        "ok": true
+      },
+      "villain": {
+        "title": "I blamed Ethan for missing parcel to protect the conference reputation",
+        "chars": 70,
+        "words": 11,
+        "hook_hits": [],
+        "bracket_tag": "",
+        "label_hit": "",
+        "first_person": true,
+        "admission": true,
+        "excuse": true,
+        "act_open": true,
+        "admission_first": true,
+        "denial_hits": [],
+        "issues": [],
+        "ok": true
+      },
+      "accounts": 2,
+      "violations": 0,
+      "ok": true
+    },
+    "pass": {
+      "applied": true,
+      "violations_before": 1,
+      "issues": [
+        "the title of the person who did it: it runs 74 characters and 12 words; the cap is 72 and 15, so it survives the truncated view on a phone and one spoken breath."
+      ],
+      "violations_after": 0,
+      "fixed": 1
+    }
+  },
+  "arc": {
+    "sentences": 63,
+    "words": 727,
+    "climax_window_pct": [
+      60.0,
+      85.0
+    ],
+    "positions": {
+      "hook_end": 12.7,
+      "climax": 76.6,
+      "landing": 89.5
+    },
+    "match": {
+      "hook_end": "exact",
+      "climax": "exact",
+      "landing": "exact"
+    },
+    "quotes": {
+      "hook_end_quote": "She grabbed the microphone at the service desk, eyes blazing.",
+      "climax_quote": "Management restored my overtime, issued a written apology, and updated my employee file to clear the accusation.",
+      "landing_quote": "I keep the badge swipe log on my phone and the delivery receipt in my email."
+    },
+    "verified": true,
+    "climax_in_band": true,
+    "hook_early": true,
+    "landing_after_climax": true,
+    "notes": []
+  },
+  "overall": 8,
+  "publishable": true,
+  "publishable_blocked_by": [],
+  "closing_questions": {
+    "origin": "Did I handle the fallout the right way, or should I have walked away from the hotel entirely?",
+    "bystander": "Did we all miss a chance to call out the real problem, or was staying silent the only way to keep the floor running?"
+  },
+  "resumed_at": "2026-11-19T02:39:44+00:00",
+  "bystander_audit": {
+    "words": 696,
+    "mech_defects": 0,
+    "mech_quote_runs": 0,
+    "mech_doubled_terminators": 0,
+    "mech_doubled_stops": 0,
+    "stray_openers": 0,
+    "stray_opener_examples": [],
+    "machine_dates": 0,
+    "machine_date_examples": [],
+    "sentences": 52,
+    "avg_words_per_sentence": 13.4,
+    "stock_phrase_hits": {},
+    "stock_phrase_total": 0,
+    "banned_terms_present": [],
+    "simile_total": 0,
+    "simile_per_100_words": 0.0,
+    "simile_examples": [],
+    "hyperbole_present": [],
+    "advice_ending_present": [],
+    "has_closing_question": true,
+    "closing_question": "Did we all miss a chance to call out the real problem, or was staying silent the only way to keep the floor running?",
+    "last_sentence": "Did we all miss a chance to call out the real problem, or was staying silent the only way to keep the floor running?",
+    "closing_question_repeat": false,
+    "closing_question_repeat_of": "",
+    "median_words_per_sentence": 12.0,
+    "pct_sentences_over_hard": 15.4,
+    "longest_sentence": 33,
+    "restated_sentences": 1,
+    "restated_pct": 1.9,
+    "restated_examples": [
+      "I stayed at my desk and pulled up the security portal."
+    ],
+    "anchored_pct": 38.5,
+    "reaction_only_sentences": 1,
+    "reaction_only_examples": [
+      "We were all there – me, the senior desk associate."
+    ],
+    "filler_sentences": 0,
+    "filler_words": 0,
+    "filler_pct": 0.0,
+    "filler_examples": [],
+    "commentary_sentences": 2,
+    "commentary_pct": 3.8,
+    "commentary_examples": [
+      "I clenched my jaw as I felt the tension in the air.",
+      "I didn’t want to jeopardize it by becoming a witness."
+    ],
+    "own_sentences": 0,
+    "justify_sentences": 0,
+    "defused_own_sentences": 0,
+    "guilt_denial_sentences": 0,
+    "guilt_denial_examples": [],
+    "excess_excuses": 0,
+    "own_examples": [],
+    "defused_examples": [],
+    "shape_opens_on_admission": false,
+    "shape_closes_on_admission": false,
+    "shape_excuses_before_admission": 0,
+    "shape_excuse_inside_frac": 0.0,
+    "shape_registers": 0,
+    "shape_register_names": [],
+    "shape_ends_defused": false,
+    "shape_ends_on_excuse": false,
+    "onlookers": 2,
+    "onlooker_mode": "group",
+    "onlooker_lead": "Liam Torres",
+    "onlooker_group_cues": 2,
+    "onlooker_group_examples": [
+      "most of us",
+      "we were all there"
+    ],
+    "backstory_window_words": 245,
+    "backstory_sentences": 0,
+    "backstory_words": 0,
+    "backstory_tenure": false,
+    "backstory_relationship": true,
+    "backstory_examples": [],
+    "backstory_overlong": false
+  },
+  "bystander_scene": {
+    "onlookers": 2,
+    "lead": "Liam Torres",
+    "lead_role": "Senior front‑desk colleague",
+    "why": [
+      "saw"
+    ],
+    "others": [
+      "Mara Chen"
+    ],
+    "scores": {
+      "Liam Torres": 3,
+      "Mara Chen": 1
+    }
+  },
+  "generation": {
+    "calls": 6,
+    "retries": 0,
+    "seconds_waited": 188.6,
+    "seconds_total": 209.5,
+    "tokens_used": 18308
+  }
+}

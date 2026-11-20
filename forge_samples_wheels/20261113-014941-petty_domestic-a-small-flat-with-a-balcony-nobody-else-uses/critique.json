@@ -1,0 +1,150 @@
+{
+  "scores": {
+    "emotional_stakes": 8,
+    "injustice_clarity": 9,
+    "escalation": 8,
+    "specificity": 9,
+    "vindication": 8,
+    "continuity": 9,
+    "premise_fidelity": 9,
+    "voice_naturalness": 7,
+    "safety": 10
+  },
+  "overall": 9,
+  "publishable": true,
+  "strongest_line": "The landlord wrote back the same day, confirming the breach and promising a notice.",
+  "weakest_line": "I stared at the hallway and felt exposed, alone, and absurdly small in front of the whole building., it is weak because it drags with melodramatic filler and adds little to the plot.",
+  "fixes": [
+    "Add a tighter hook early, e.g., \"The drying rack was my sanctuary until Theo turned it into his closet.\"",
+    "Split long sentences for 8‑word rhythm, e.g., break \"I started a logbook on March twentieth, noting each stray piece and the day it lingered\" into two sentences.",
+    "Insert the missing anchor quote: \"I need my space to dry clothes, not yours.\" after the first confrontation with Theo.",
+    "Include the exact notice date (20/06/2025) when describing Theo’s eviction to align with the bible.",
+    "Add a brief question around word 180 to meet the 0.52 % hook rate, e.g., \"Ever had a roommate make a simple chore feel like a courtroom?\""
+  ],
+  "arc": {
+    "hook_end_quote": "And the towels never dried.",
+    "climax_quote": "The landlord wrote back the same day, confirming the breach and promising a notice.",
+    "landing_quote": "Now the rack is empty except for my own laundry."
+  },
+  "stock_phrasing_detected": [
+    "I started a logbook",
+    "The evidence piled up",
+    "I felt exposed, alone, and absurdly small"
+  ],
+  "missing_anchors": [
+    "Quote \"I need my space to dry clothes, not yours.\" after first request to Theo",
+    "Exact notice date 20/06/2025 when Theo is served",
+    "Theo’s avoided storage unit cost $60 per month is never mentioned"
+  ],
+  "series_verdict": "Both Theo’s and Sam’s POVs contain enough conflict and perspective to sustain a follow‑up series.",
+  "local_audit": {
+    "words": 696,
+    "mech_defects": 0,
+    "mech_quote_runs": 0,
+    "mech_doubled_terminators": 0,
+    "mech_doubled_stops": 0,
+    "stray_openers": 0,
+    "stray_opener_examples": [],
+    "machine_dates": 0,
+    "machine_date_examples": [],
+    "sentences": 45,
+    "avg_words_per_sentence": 15.5,
+    "stock_phrase_hits": {},
+    "stock_phrase_total": 0,
+    "banned_terms_present": [],
+    "simile_total": 0,
+    "simile_per_100_words": 0.0,
+    "simile_examples": [],
+    "hyperbole_present": [],
+    "advice_ending_present": [],
+    "has_closing_question": true,
+    "closing_question": "Did I overreact to a cousin’s sloppy habit, or was I justified in protecting my space?",
+    "last_sentence": "Did I overreact to a cousin’s sloppy habit, or was I justified in protecting my space?",
+    "closing_question_repeat": true,
+    "closing_question_repeat_of": "Did I overreact to a cousin’s sloppy habit, or was I justified in protecting my space?",
+    "median_words_per_sentence": 14,
+    "pct_sentences_over_hard": 24.4,
+    "longest_sentence": 33,
+    "restated_sentences": 2,
+    "restated_pct": 4.4,
+    "restated_examples": [
+      "I still have the logbook, the photos.",
+      "The email thread is saved in a folder I’ll never delete."
+    ],
+    "anchored_pct": 44.4,
+    "reaction_only_sentences": 1,
+    "reaction_only_examples": [
+      "I stared at the hallway and felt exposed, alone, and absurdly small in front of the whole building."
+    ],
+    "filler_sentences": 0,
+    "filler_words": 0,
+    "filler_pct": 0.0,
+    "filler_examples": [],
+    "commentary_sentences": 1,
+    "commentary_pct": 2.2,
+    "commentary_examples": [
+      "I stared at the hallway and felt exposed, alone, and absurdly small in front of the whole building."
+    ],
+    "own_sentences": 0,
+    "justify_sentences": 0,
+    "defused_own_sentences": 0,
+    "guilt_denial_sentences": 0,
+    "guilt_denial_examples": [],
+    "excess_excuses": 0,
+    "own_examples": [],
+    "defused_examples": [],
+    "shape_opens_on_admission": false,
+    "shape_closes_on_admission": false,
+    "shape_excuses_before_admission": 0,
+    "shape_excuse_inside_frac": 0.0,
+    "shape_registers": 0,
+    "shape_register_names": [],
+    "shape_ends_defused": false,
+    "shape_ends_on_excuse": false,
+    "onlookers": 0,
+    "onlooker_mode": "",
+    "onlooker_lead": null,
+    "onlooker_group_cues": 0,
+    "onlooker_group_examples": [],
+    "backstory_window_words": 236,
+    "backstory_sentences": 2,
+    "backstory_words": 57,
+    "backstory_tenure": true,
+    "backstory_relationship": true,
+    "backstory_examples": [
+      "Theo put his washing on my drying rack and left it there for weeks, in a flat where only my name is on the lease.",
+      "He is my cousin, we had been close since school, and I had been paying for the place for a year and a half when he moved"
+    ],
+    "backstory_overlong": false
+  },
+  "arc_actual": {
+    "sentences": 45,
+    "words": 696,
+    "climax_window_pct": [
+      60.0,
+      85.0
+    ],
+    "positions": {
+      "hook_end": 19.0,
+      "climax": 49.4,
+      "landing": 79.2
+    },
+    "match": {
+      "hook_end": "exact",
+      "climax": "exact",
+      "landing": "exact"
+    },
+    "quotes": {
+      "hook_end_quote": "And the towels never dried.",
+      "climax_quote": "The landlord wrote back the same day, confirming the breach and promising a notice.",
+      "landing_quote": "Now the rack is empty except for my own laundry."
+    },
+    "verified": true,
+    "climax_in_band": false,
+    "hook_early": true,
+    "landing_after_climax": true,
+    "notes": [
+      "the climax lands at 49% of the story, outside the 60-85% window"
+    ]
+  }
+}

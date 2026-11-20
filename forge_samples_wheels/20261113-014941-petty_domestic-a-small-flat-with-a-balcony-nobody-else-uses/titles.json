@@ -1,0 +1,49 @@
+{
+  "titles": {
+    "origin": "My cousin filled my rack with his washing, and he got evicted over it.",
+    "villain": "I hogged her drying rack because rent was high, and I got evicted."
+  },
+  "audit": {
+    "origin": {
+      "title": "My cousin filled my rack with his washing, and he got evicted over it.",
+      "chars": 70,
+      "words": 14,
+      "hook_hits": [],
+      "bracket_tag": "",
+      "label_hit": "",
+      "first_person": true,
+      "outcome_hits": [
+        "he got evicted"
+      ],
+      "ending_second": true,
+      "issues": [],
+      "ok": true
+    },
+    "villain": {
+      "title": "I hogged her drying rack because rent was high, and I got evicted.",
+      "chars": 66,
+      "words": 13,
+      "hook_hits": [],
+      "bracket_tag": "",
+      "label_hit": "",
+      "first_person": true,
+      "admission": true,
+      "excuse": true,
+      "cost": true,
+      "act_open": true,
+      "admission_first": true,
+      "denial_hits": [],
+      "issues": [],
+      "ok": true
+    },
+    "accounts": 2,
+    "violations": 0,
+    "ok": true
+  },
+  "pass": {
+    "applied": false,
+    "violations_before": 0,
+    "issues": [],
+    "reason": "audit clean - no repair needed"
+  }
+}

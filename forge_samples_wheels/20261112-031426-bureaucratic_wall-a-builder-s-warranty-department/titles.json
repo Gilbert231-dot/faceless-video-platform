@@ -1,0 +1,63 @@
+{
+  "titles": {
+    "origin": "My warranty claim was refused, and the regulator made them pay.",
+    "villain": "I deleted Nina's file because of targets, and it cost me my reputation.",
+    "bystander": "I watched the board label the crack cosmetic and stay quiet"
+  },
+  "audit": {
+    "origin": {
+      "title": "My warranty claim was refused, and the regulator made them pay.",
+      "chars": 63,
+      "words": 11,
+      "hook_hits": [],
+      "bracket_tag": "",
+      "label_hit": "",
+      "first_person": true,
+      "outcome_hits": [
+        "made them pay"
+      ],
+      "ending_second": true,
+      "issues": [],
+      "ok": true
+    },
+    "villain": {
+      "title": "I deleted Nina's file because of targets, and it cost me my reputation.",
+      "chars": 71,
+      "words": 13,
+      "hook_hits": [],
+      "bracket_tag": "",
+      "label_hit": "",
+      "first_person": true,
+      "admission": true,
+      "excuse": true,
+      "cost": true,
+      "act_open": true,
+      "admission_first": true,
+      "denial_hits": [],
+      "issues": [],
+      "ok": true
+    },
+    "bystander": {
+      "title": "I watched the board label the crack cosmetic and stay quiet",
+      "chars": 59,
+      "words": 11,
+      "hook_hits": [],
+      "bracket_tag": "",
+      "label_hit": "",
+      "first_person": true,
+      "drama_hits": [],
+      "observer": true,
+      "issues": [],
+      "ok": true
+    },
+    "accounts": 3,
+    "violations": 0,
+    "ok": true
+  },
+  "pass": {
+    "applied": false,
+    "violations_before": 0,
+    "issues": [],
+    "reason": "audit clean - no repair needed"
+  }
+}

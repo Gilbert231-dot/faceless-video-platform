@@ -1,0 +1,149 @@
+{
+  "scores": {
+    "emotional_stakes": 9,
+    "injustice_clarity": 9,
+    "escalation": 8,
+    "specificity": 9,
+    "vindication": 9,
+    "continuity": 9,
+    "premise_fidelity": 9,
+    "voice_naturalness": 7,
+    "safety": 10
+  },
+  "overall": 9,
+  "publishable": true,
+  "strongest_line": "The board revoked his veterinary assistant license, a permanent mark on his professional record.",
+  "weakest_line": "The question hung in the air like a broken record. - This line is a clichéd metaphor that adds no concrete detail and feels stock.",
+  "fixes": [
+    "Add a line early that mentions Maya’s $58,000 annual income to satisfy the anchor requirement.",
+    "Break up the opening 18‑word sentence into two shorter sentences to improve rhythm.",
+    "Replace the cliché \"the question hung in the air like a broken record\" with a more specific description of the silence at the table."
+  ],
+  "arc": {
+    "hook_end_quote": "I was holding Baxter’s collar at the garden gate when my brother slipped away with the vet paperwork.",
+    "climax_quote": "The board revoked his veterinary assistant license, a permanent mark on his professional record.",
+    "landing_quote": "Now the house feels quieter."
+  },
+  "stock_phrasing_detected": [
+    "I promised myself to uncover every detail, no matter how painful the truth might become",
+    "the question hung in the air like a broken record",
+    "I answer with a smile that doesn’t reach my eyes"
+  ],
+  "missing_anchors": [
+    "$58 000 annual income – not referenced in the draft"
+  ],
+  "series_verdict": "Yes, the mother and neighbor perspectives provide strong hooks for follow‑up episodes.",
+  "local_audit": {
+    "words": 686,
+    "mech_defects": 0,
+    "mech_quote_runs": 0,
+    "mech_doubled_terminators": 0,
+    "mech_doubled_stops": 0,
+    "stray_openers": 0,
+    "stray_opener_examples": [],
+    "machine_dates": 0,
+    "machine_date_examples": [],
+    "sentences": 54,
+    "avg_words_per_sentence": 12.7,
+    "stock_phrase_hits": {},
+    "stock_phrase_total": 0,
+    "banned_terms_present": [],
+    "simile_total": 1,
+    "simile_per_100_words": 0.15,
+    "simile_examples": [
+      "like a"
+    ],
+    "hyperbole_present": [],
+    "advice_ending_present": [],
+    "has_closing_question": true,
+    "closing_question": "Do you think I should have let the secret stay buried to keep the family’s Sunday peace?",
+    "last_sentence": "Do you think I should have let the secret stay buried to keep the family’s Sunday peace?",
+    "closing_question_repeat": true,
+    "closing_question_repeat_of": "Do you think I should have let the secret stay buried to keep the family’s Sunday peace?",
+    "median_words_per_sentence": 13.0,
+    "pct_sentences_over_hard": 11.1,
+    "longest_sentence": 27,
+    "restated_sentences": 2,
+    "restated_pct": 3.7,
+    "restated_examples": [
+      "“Dad, why is Baxter’s bowl empty?”",
+      "The brunch table is empty where his bowl used to sit."
+    ],
+    "anchored_pct": 44.4,
+    "reaction_only_sentences": 1,
+    "reaction_only_examples": [
+      "I watched the kibble pile shrink each night as I emptied the bag."
+    ],
+    "filler_sentences": 1,
+    "filler_words": 10,
+    "filler_pct": 1.5,
+    "filler_examples": [
+      "The question hung in the air like a broken record."
+    ],
+    "commentary_sentences": 0,
+    "commentary_pct": 0.0,
+    "commentary_examples": [],
+    "own_sentences": 1,
+    "justify_sentences": 0,
+    "defused_own_sentences": 0,
+    "guilt_denial_sentences": 0,
+    "guilt_denial_examples": [],
+    "excess_excuses": 0,
+    "own_examples": [
+      "Do you think I should have let the secret stay buried to keep the family’s Sunday peace?"
+    ],
+    "defused_examples": [],
+    "shape_opens_on_admission": false,
+    "shape_closes_on_admission": true,
+    "shape_excuses_before_admission": 0,
+    "shape_excuse_inside_frac": 0.0,
+    "shape_registers": 0,
+    "shape_register_names": [],
+    "shape_ends_defused": false,
+    "shape_ends_on_excuse": false,
+    "onlookers": 0,
+    "onlooker_mode": "",
+    "onlooker_lead": null,
+    "onlooker_group_cues": 0,
+    "onlooker_group_examples": [],
+    "backstory_window_words": 234,
+    "backstory_sentences": 3,
+    "backstory_words": 51,
+    "backstory_tenure": true,
+    "backstory_relationship": true,
+    "backstory_examples": [
+      "I’d been the one who fed him his chicken kibble every morning since I adopted him in 2013.",
+      "I’d walked him twice a day for eleven years.",
+      "Raj had been living with us for six, pulling night shifts at the clinic and bragging about his new puppy sleeping on his"
+    ],
+    "backstory_overlong": false
+  },
+  "arc_actual": {
+    "sentences": 54,
+    "words": 686,
+    "climax_window_pct": [
+      60.0,
+      85.0
+    ],
+    "positions": {
+      "hook_end": null,
+      "climax": 84.1,
+      "landing": 84.8
+    },
+    "match": {
+      "hook_end": "not found (best overlap 0.17)",
+      "climax": "exact",
+      "landing": "exact"
+    },
+    "quotes": {
+      "hook_end_quote": "I was holding Baxter’s collar at the garden gate when my brother slipped away with the vet paperwork.",
+      "climax_quote": "The board revoked his veterinary assistant license, a permanent mark on his professional record.",
+      "landing_quote": "Now the house feels quieter."
+    },
+    "verified": true,
+    "climax_in_band": true,
+    "hook_early": null,
+    "landing_after_climax": true,
+    "notes": []
+  }
+}

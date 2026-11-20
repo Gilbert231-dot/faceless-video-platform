@@ -1,0 +1,1137 @@
+{
+  "schema": 1,
+  "archetype": "neighbour_theft",
+  "premise": {
+    "archetype": "neighbour_theft",
+    "world": "a park of static caravans with one meter",
+    "narrator_role": "a landlord with six flats and one water bill",
+    "villain": "the neighbour who works for the water company",
+    "injustice": "diverted a drain so the narrator's garden floods",
+    "stakes": "the tenancy that renews in April",
+    "vindication": "the utility's engineer, who reads the meter and says it out loud"
+  },
+  "model": "openai/gpt-oss-120b",
+  "povs": [
+    "bystander"
+  ],
+  "titles": false,
+  "rhythm": true,
+  "arc": true,
+  "seed": null,
+  "style_card": true,
+  "expected": [
+    "bible",
+    "origin",
+    "bystander",
+    "critic"
+  ],
+  "done": [
+    "bible",
+    "origin:draft",
+    "origin:length",
+    "origin:rhythm",
+    "origin:repair",
+    "origin:arc",
+    "origin",
+    "villain:draft",
+    "villain:length",
+    "villain:rhythm",
+    "villain:repair",
+    "villain:padding",
+    "villain",
+    "titles",
+    "critic",
+    "bystander:draft",
+    "bystander:length",
+    "bystander:rhythm",
+    "bystander:repair",
+    "bystander"
+  ],
+  "manifest": {
+    "archetype": "neighbour_theft",
+    "archetype_label": "Neighbour steals what the narrator pays for -> exposed by evidence",
+    "premise": {
+      "archetype": "neighbour_theft",
+      "world": "a park of static caravans with one meter",
+      "narrator_role": "a landlord with six flats and one water bill",
+      "villain": "the neighbour who works for the water company",
+      "injustice": "diverted a drain so the narrator's garden floods",
+      "stakes": "the tenancy that renews in April",
+      "vindication": "the utility's engineer, who reads the meter and says it out loud"
+    },
+    "premise_summary": "Neighbour steals what the narrator pays for -> exposed by evidence — a landlord with six flats and one water bill at a park of static caravans with one meter, up against the neighbour who works for the water company: diverted a drain so the narrator's garden floods (at stake: the tenancy that renews in April; won by the utility's engineer, who reads the meter and says it out loud).",
+    "model": "openai/gpt-oss-120b",
+    "style_card": true,
+    "created_at": "2026-11-09T22:17:40+00:00",
+    "out_dir": "D:\\Desktop\\faceless_project\\faceless-video-platform\\forge_samples_wheels\\20261109-221740-neighbour_theft-a-park-of-static-caravans-with-one-meter",
+    "files": {
+      "bible.json": "bible.json",
+      "origin.md": "origin.md",
+      "villain_pov.md": "villain_pov.md",
+      "titles.json": "titles.json",
+      "critique.json": "critique.json",
+      "bystander_pov.md": "bystander_pov.md"
+    },
+    "rhythm": {
+      "origin": {
+        "applied": true,
+        "stage": "model rewrite",
+        "attempts": 1,
+        "before": {
+          "sentences": 42,
+          "median": 16.0,
+          "pct_over_hard": 23.8,
+          "longest": 47,
+          "words": 724
+        },
+        "after": {
+          "sentences": 67,
+          "median": 10,
+          "pct_over_hard": 0.0,
+          "longest": 18,
+          "words": 710
+        },
+        "landing": {
+          "restored": false,
+          "question": "",
+          "reason": "the rewrite kept its landing"
+        }
+      },
+      "villain_pov": {
+        "applied": true,
+        "stage": "split only — rewrite rejected",
+        "reason": "rewrite left the median at 12 (needs under 11)",
+        "split_count": 13,
+        "before": {
+          "sentences": 48,
+          "median": 15.0,
+          "pct_over_hard": 14.6,
+          "longest": 33,
+          "words": 721
+        },
+        "after": {
+          "sentences": 61,
+          "median": 12,
+          "pct_over_hard": 3.3,
+          "longest": 23,
+          "words": 721
+        },
+        "rejected_candidate": {
+          "sentences": 61,
+          "median": 12,
+          "pct_over_hard": 3.3,
+          "longest": 22,
+          "words": 707
+        }
+      },
+      "bystander_pov": {
+        "applied": true,
+        "stage": "model rewrite",
+        "attempts": 1,
+        "before": {
+          "sentences": 35,
+          "median": 22,
+          "pct_over_hard": 54.3,
+          "longest": 38,
+          "words": 721
+        },
+        "after": {
+          "sentences": 51,
+          "median": 12,
+          "pct_over_hard": 25.5,
+          "longest": 32,
+          "words": 711
+        },
+        "landing": {
+          "restored": false,
+          "question": "",
+          "reason": "the rewrite kept its landing"
+        }
+      }
+    },
+    "repair": {
+      "origin": {
+        "applied": true,
+        "violations_before": 4,
+        "issues": [
+          "4 sentence(s) restate something the viewer already has: It showed water entering his garden on June 13.; But the flow is double.”; My garden is still soggy.. Cut or replace them."
+        ],
+        "violations_after": 1,
+        "fixed": 3,
+        "landing": {
+          "restored": false,
+          "question": "",
+          "reason": "the rewrite kept its landing"
+        }
+      },
+      "villain_pov": {
+        "applied": true,
+        "violations_before": 10,
+        "issues": [
+          "3 comparison(s) present: felt like; like a; as if. Say what each thing WAS instead.",
+          "hyperbole present: the whole community. Name the actual thing that happened.",
+          "3 sentence(s) only report a feeling: I watched the operator’s frown deepen as the call continued beyond the usual minutes today.; I felt justified.; I was aware that the back‑flow valve I installed was illegal.. Attach each one to an action.",
+          "3 sentence(s) restate something the viewer already has: I was aware that the back‑flow valve I installed was illegal.; And that the utility’s internal audit software would flag any unregistered diversion.; But I counted on the chaos to hide it.. Cut or replace them."
+        ],
+        "violations_after": 4,
+        "fixed": 6,
+        "landing": {
+          "restored": false,
+          "question": "",
+          "reason": "this account does not have to land on a question"
+        }
+      },
+      "bystander_pov": {
+        "applied": true,
+        "violations_before": 4,
+        "issues": [
+          "1 sentence(s) only report a feeling: I watched the pipe snap into place, the rubber clamping onto the old drain, the water instantly disappearing into his side yard.. Attach each one to an action.",
+          "2 sentence(s) restate something the viewer already has: “Your meter reads twelve cubic metres.; The garden will never be the same.. Cut or replace them.",
+          "26% of sentences run past 20 words. Split them at their clause joints."
+        ],
+        "violations_after": 3,
+        "fixed": 1,
+        "landing": {
+          "restored": false,
+          "question": "",
+          "reason": "the rewrite kept its landing"
+        }
+      }
+    },
+    "bible_cast_check": {
+      "assigned_villain": "the neighbour who works for the water company",
+      "off_premise": [],
+      "corrected": true
+    },
+    "length_guard": {
+      "applied": true,
+      "before": 501,
+      "after": 724,
+      "band": [
+        690,
+        753
+      ],
+      "minutes": "2:53",
+      "landing": {
+        "restored": false,
+        "question": "",
+        "reason": "the rewrite kept its landing"
+      },
+      "attempts": 2,
+      "tried": [
+        {
+          "words": 501,
+          "reason": "still out of contract (678 words = 2:42, band 690-753)"
+        },
+        {
+          "words": 724,
+          "reason": null
+        }
+      ],
+      "short_by": 0,
+      "over_by": 0,
+      "in_contract": true,
+      "failed": false
+    },
+    "arc_check": {
+      "applied": true,
+      "before_words": 704,
+      "after_words": 689,
+      "locate_calls": 1,
+      "repair_calls": 1,
+      "locate": {
+        "arc": {
+          "sentences": 67,
+          "words": 704,
+          "climax_window_pct": [
+            60.0,
+            85.0
+          ],
+          "positions": {
+            "hook_end": 39.1,
+            "climax": 84.1,
+            "landing": 87.1
+          },
+          "match": {
+            "hook_end": "exact",
+            "climax": "exact",
+            "landing": "exact"
+          },
+          "quotes": {
+            "hook_end_quote": "I kept a daily log, noting humidity, soil saturation, and any changes observed throughout.",
+            "climax_quote": "He measured the tap at Victor’s side and found an illegal back‑feed that doubled the actual flow.",
+            "landing_quote": "He filed a violation report that triggered a disciplinary hearing."
+          },
+          "verified": true,
+          "climax_in_band": true,
+          "hook_early": false,
+          "landing_after_climax": true,
+          "notes": [
+            "the setup runs past 20% of the story"
+          ]
+        },
+        "turn_pct": 84.1,
+        "humiliation_pct": 63.49431818181818,
+        "quotes": {
+          "setup_end": "I kept a daily log, noting humidity, soil saturation, and any changes observed throughout.",
+          "public_beat": "He read Victor’s claim aloud, the other landlords snickered.",
+          "turn": "He measured the tap at Victor’s side and found an illegal back‑feed that doubled the actual flow.",
+          "landing": "He filed a violation report that triggered a disciplinary hearing."
+        }
+      },
+      "strategy": "cut",
+      "removed": 2,
+      "removed_sentences": [
+        "We’d chatted about garden hacks over the fence before.",
+        "It seemed freshly installed and misaligned."
+      ],
+      "repair_chars": 2,
+      "after": {
+        "arc": {
+          "sentences": 65,
+          "words": 689,
+          "climax_window_pct": [
+            60.0,
+            85.0
+          ],
+          "positions": {
+            "hook_end": 37.7,
+            "climax": 83.7,
+            "landing": 86.8
+          },
+          "match": {
+            "hook_end": "exact",
+            "climax": "exact",
+            "landing": "exact"
+          },
+          "quotes": {
+            "hook_end_quote": "I kept a daily log, noting humidity, soil saturation, and any changes observed throughout.",
+            "climax_quote": "He measured the tap at Victor’s side and found an illegal back‑feed that doubled the actual flow.",
+            "landing_quote": "He filed a violation report that triggered a disciplinary hearing."
+          },
+          "verified": true,
+          "climax_in_band": true,
+          "hook_early": false,
+          "landing_after_climax": true,
+          "notes": [
+            "the setup runs past 20% of the story"
+          ]
+        },
+        "humiliation_pct": 62.699564586357035
+      },
+      "split_count": 0,
+      "reason": "peak moved into band",
+      "attempts": 1
+    },
+    "origin_audit": {
+      "words": 737,
+      "mech_defects": 0,
+      "mech_quote_runs": 0,
+      "mech_doubled_terminators": 0,
+      "mech_doubled_stops": 0,
+      "stray_openers": 0,
+      "stray_opener_examples": [],
+      "machine_dates": 0,
+      "machine_date_examples": [],
+      "sentences": 64,
+      "avg_words_per_sentence": 11.5,
+      "stock_phrase_hits": {},
+      "stock_phrase_total": 0,
+      "banned_terms_present": [],
+      "simile_total": 0,
+      "simile_per_100_words": 0.0,
+      "simile_examples": [],
+      "hyperbole_present": [],
+      "advice_ending_present": [],
+      "has_closing_question": true,
+      "closing_question": "Do you think I should have let Victor keep his free water to avoid the hassle?",
+      "last_sentence": "Do you think I should have let Victor keep his free water to avoid the hassle?",
+      "closing_question_repeat": true,
+      "closing_question_repeat_of": "Do you think I should have let Victor keep his free water to avoid the hassle?",
+      "median_words_per_sentence": 11.0,
+      "pct_sentences_over_hard": 3.1,
+      "longest_sentence": 33,
+      "restated_sentences": 1,
+      "restated_pct": 1.6,
+      "restated_examples": [
+        "But I can’t get my garden back to normal."
+      ],
+      "anchored_pct": 51.6,
+      "reaction_only_sentences": 0,
+      "reaction_only_examples": [],
+      "filler_sentences": 0,
+      "filler_words": 0,
+      "filler_pct": 0.0,
+      "filler_examples": [],
+      "commentary_sentences": 0,
+      "commentary_pct": 0.0,
+      "commentary_examples": [],
+      "own_sentences": 1,
+      "justify_sentences": 0,
+      "defused_own_sentences": 0,
+      "guilt_denial_sentences": 0,
+      "guilt_denial_examples": [],
+      "excess_excuses": 0,
+      "own_examples": [
+        "Do you think I should have let Victor keep his free water to avoid the hassle?"
+      ],
+      "defused_examples": [],
+      "shape_opens_on_admission": false,
+      "shape_closes_on_admission": true,
+      "shape_excuses_before_admission": 0,
+      "shape_excuse_inside_frac": 0.0,
+      "shape_registers": 0,
+      "shape_register_names": [],
+      "shape_ends_defused": false,
+      "shape_ends_on_excuse": false,
+      "onlookers": 0,
+      "onlooker_mode": "",
+      "onlooker_lead": null,
+      "onlooker_group_cues": 0,
+      "onlooker_group_examples": [],
+      "backstory_window_words": 228,
+      "backstory_sentences": 3,
+      "backstory_words": 56,
+      "backstory_tenure": true,
+      "backstory_relationship": true,
+      "backstory_examples": [
+        "My neighbour diverted his drain into my plot and flooded the garden I had kept for five years, because he works for the ",
+        "I’d run six caravan flats for five years.",
+        "Victor Chen, my next‑door neighbour of three years, worked as a field tech for AquaFlow."
+      ],
+      "backstory_overlong": false
+    },
+    "length_guard_povs": {
+      "villain_pov": {
+        "applied": true,
+        "before": 654,
+        "after": 721,
+        "band": [
+          690,
+          753
+        ],
+        "minutes": "2:52",
+        "landing": {
+          "restored": false,
+          "question": "",
+          "reason": "this account does not have to land on a question"
+        },
+        "attempts": 1,
+        "tried": [
+          {
+            "words": 721,
+            "reason": null
+          }
+        ],
+        "short_by": 0,
+        "over_by": 0,
+        "in_contract": true,
+        "failed": false
+      },
+      "bystander_pov": {
+        "applied": true,
+        "before": 611,
+        "after": 721,
+        "band": [
+          690,
+          753
+        ],
+        "minutes": "2:52",
+        "landing": {
+          "restored": false,
+          "question": "",
+          "reason": "the rewrite kept its landing"
+        },
+        "attempts": 2,
+        "tried": [
+          {
+            "words": 611,
+            "reason": "the 18 words it added are room, not story: That night the air smelled of wet earth, and the distant hum of sprinklers echoed faintly in silence."
+          },
+          {
+            "words": 721,
+            "reason": null
+          }
+        ],
+        "short_by": 0,
+        "over_by": 0,
+        "in_contract": true,
+        "failed": false
+      }
+    },
+    "villain_padding": {
+      "at": "2026-11-09T22:28:52+00:00",
+      "before": {
+        "words": 674,
+        "sentences": 55,
+        "padding_sentences": 0,
+        "beats": {
+          "collapse_ok": false,
+          "last_ok": true,
+          "name_ok": false,
+          "ok": false
+        },
+        "problems": [
+          "the collapse starts at sentence 13, not by sentence 2",
+          "the name he used for her is never given in his own first person"
+        ]
+      },
+      "dropped": [],
+      "applied": false,
+      "reason": "no sentence is padding",
+      "after": {
+        "words": 674,
+        "sentences": 55,
+        "padding_sentences": 0,
+        "beats": {
+          "collapse_ok": false,
+          "last_ok": true,
+          "name_ok": false,
+          "ok": false
+        },
+        "problems": [
+          "the collapse starts at sentence 13, not by sentence 2",
+          "the name he used for her is never given in his own first person"
+        ]
+      }
+    },
+    "villain_audit": {
+      "words": 711,
+      "mech_defects": 0,
+      "mech_quote_runs": 0,
+      "mech_doubled_terminators": 0,
+      "mech_doubled_stops": 0,
+      "stray_openers": 0,
+      "stray_opener_examples": [],
+      "machine_dates": 0,
+      "machine_date_examples": [],
+      "sentences": 60,
+      "avg_words_per_sentence": 11.8,
+      "stock_phrase_hits": {},
+      "stock_phrase_total": 0,
+      "banned_terms_present": [],
+      "simile_total": 1,
+      "simile_per_100_words": 0.14,
+      "simile_examples": [
+        "like a"
+      ],
+      "hyperbole_present": [],
+      "advice_ending_present": [],
+      "has_closing_question": false,
+      "closing_question": "",
+      "last_sentence": "I stole her water.",
+      "closing_question_repeat": false,
+      "closing_question_repeat_of": "",
+      "median_words_per_sentence": 12.0,
+      "pct_sentences_over_hard": 1.7,
+      "longest_sentence": 22,
+      "restated_sentences": 1,
+      "restated_pct": 1.7,
+      "restated_examples": [
+        "I let the system sort it out."
+      ],
+      "anchored_pct": 21.7,
+      "reaction_only_sentences": 3,
+      "reaction_only_examples": [
+        "I knew it was illegal.",
+        "I watched the operator’s frown deepen as the call stretched beyond the usual minutes, while I kept the line open.",
+        "I felt justified as I let the system sort it out."
+      ],
+      "filler_sentences": 0,
+      "filler_words": 0,
+      "filler_pct": 0.0,
+      "filler_examples": [],
+      "commentary_sentences": 5,
+      "commentary_pct": 8.3,
+      "commentary_examples": [
+        "I thought the temporary flood would look like a natural overflow.",
+        "I felt justified as I let the system sort it out.",
+        "I never expected the audit software to catch the diversion so fast.",
+        "I thought the chaos of the storm season would buy me time.",
+        "I also believed that exposing the back‑feed would be impossible without an internal whistle‑blower."
+      ],
+      "own_sentences": 7,
+      "justify_sentences": 0,
+      "defused_own_sentences": 0,
+      "guilt_denial_sentences": 0,
+      "guilt_denial_examples": [],
+      "excess_excuses": 0,
+      "own_examples": [
+        "I diverted half the park’s water supply into my garden.",
+        "I rerouted the drain behind Nina’s rosemary beds on June thirteen, twenty twenty five.",
+        "I needed proof that I could manage the supply without hurting my cash flow."
+      ],
+      "defused_examples": [],
+      "shape_opens_on_admission": true,
+      "shape_closes_on_admission": true,
+      "shape_excuses_before_admission": 0,
+      "shape_excuse_inside_frac": 1.0,
+      "shape_registers": 2,
+      "shape_register_names": [
+        "high_road",
+        "in_my_shoes"
+      ],
+      "shape_ends_defused": false,
+      "shape_ends_on_excuse": false,
+      "onlookers": 0,
+      "onlooker_mode": "",
+      "onlooker_lead": null,
+      "onlooker_group_cues": 0,
+      "onlooker_group_examples": [],
+      "backstory_window_words": 234,
+      "backstory_sentences": 4,
+      "backstory_words": 63,
+      "backstory_tenure": true,
+      "backstory_relationship": true,
+      "backstory_examples": [
+        "I saw Nina’s $320 water bill stay the same for months.",
+        "I’d been Nina’s neighbour for three years, and I wanted my own water rate down.",
+        "If anyone else had been in my shoes, they would have used the same loophole."
+      ],
+      "backstory_overlong": false
+    },
+    "villain_remorse": {
+      "shape_n": 60,
+      "shape_ends_defused": false,
+      "shape_ends_on_excuse": false,
+      "shape_opens_on_admission": true,
+      "shape_closes_on_admission": true,
+      "shape_excuses_before_admission": 0,
+      "shape_excuse_inside_frac": 1.0,
+      "shape_registers": 2,
+      "shape_register_names": [
+        "high_road",
+        "in_my_shoes"
+      ],
+      "shape_own_positions": [
+        0,
+        2,
+        7,
+        10,
+        21,
+        35,
+        59
+      ],
+      "own_sentences": 7,
+      "justify_sentences": 0,
+      "defused_own_sentences": 0,
+      "guilt_denial_sentences": 0,
+      "excess_excuses": 0,
+      "own_pct": 11.7,
+      "own_examples": [
+        "I diverted half the park’s water supply into my garden.",
+        "I rerouted the drain behind Nina’s rosemary beds on June thirteen, twenty twenty five.",
+        "I needed proof that I could manage the supply without hurting my cash flow."
+      ],
+      "defused_examples": [],
+      "guilt_denial_examples": []
+    },
+    "scrub": {
+      "bystander_pov.md": {}
+    },
+    "drift": {
+      "origin": {
+        "words": 737,
+        "questions": 1,
+        "questions_per_100": 0.14,
+        "question_target_per_100": 0.52,
+        "sentence_median": 11.0,
+        "sentence_target": 8,
+        "tense": "past",
+        "past_markers": 9,
+        "present_markers": 0,
+        "closing_question_required": true,
+        "closing_question": true,
+        "stock_phrases": 0,
+        "machine_dates": 0,
+        "flags": [
+          "questions are sparse (0.14 per 100 words against the card's 0.52)"
+        ],
+        "clean": false
+      },
+      "villain": {
+        "words": 711,
+        "questions": 0,
+        "questions_per_100": 0.0,
+        "question_target_per_100": 0.52,
+        "sentence_median": 12.0,
+        "sentence_target": 8,
+        "tense": "past",
+        "past_markers": 15,
+        "present_markers": 0,
+        "closing_question_required": false,
+        "closing_question": false,
+        "stock_phrases": 0,
+        "machine_dates": 0,
+        "flags": [
+          "questions are sparse (0.00 per 100 words against the card's 0.52)",
+          "sentence median 12 is 4 words from the card's 8"
+        ],
+        "clean": false
+      },
+      "bystander": {
+        "words": 695,
+        "questions": 1,
+        "questions_per_100": 0.14,
+        "question_target_per_100": 0.52,
+        "sentence_median": 10,
+        "sentence_target": 8,
+        "tense": "past",
+        "past_markers": 8,
+        "present_markers": 0,
+        "closing_question_required": true,
+        "closing_question": true,
+        "stock_phrases": 0,
+        "machine_dates": 0,
+        "flags": [
+          "questions are sparse (0.14 per 100 words against the card's 0.52)"
+        ],
+        "clean": false
+      }
+    },
+    "family_overlap": {
+      "applied": true,
+      "before": 11,
+      "after": 2,
+      "ok": false,
+      "pairs": {
+        "origin~villain_pov": 0,
+        "origin~bystander_pov": 1,
+        "villain_pov~bystander_pov": 1
+      },
+      "longest": {
+        "pair": "origin~bystander_pov",
+        "words": 6,
+        "run": "He filed a violation report that"
+      },
+      "runs": [
+        "he filed a violation report that",
+        "the park's standing suffered a blow"
+      ],
+      "repaired": {
+        "villain_pov": {
+          "before": 3,
+          "after": 8
+        },
+        "bystander_pov": {
+          "before": 8,
+          "after": 2
+        }
+      }
+    },
+    "continuity": {
+      "applied": true,
+      "ok": true,
+      "before": 1,
+      "after": 0,
+      "passes": 2,
+      "disagreed": false,
+      "ownership_before": 0,
+      "ownership_after": 0,
+      "claims_before": 2,
+      "claims_after": 2,
+      "repaired": {
+        "villain_pov": {
+          "accepted": true,
+          "words": 716,
+          "window": [
+            690,
+            753
+          ],
+          "before": 1,
+          "after": 0,
+          "fixed": 1,
+          "kept": [],
+          "commentary_pct": 8.3,
+          "still_over_commentary": false,
+          "attempts": [],
+          "still": [],
+          "moved": [],
+          "softened": false,
+          "reason": "",
+          "ownership_before": 0,
+          "ownership_after": 0,
+          "claims_before": 2,
+          "claims_after": 2,
+          "still_claims": [
+            "I was pruning rosemary on June 12, 2025.",
+            "I woke up June 13 to a swamp where my garden used to be."
+          ],
+          "in_place": true,
+          "added": [
+            "I saw Nina’s $320 water bill stay the same for months."
+          ]
+        }
+      },
+      "calls": 4,
+      "accounts": {
+        "villain_pov": {
+          "ok": true,
+          "contradictions": [],
+          "unverified": []
+        }
+      },
+      "missed": [],
+      "history": [
+        {
+          "round": 1,
+          "before": 1,
+          "after": 0,
+          "own_before": 0,
+          "own_after": 0,
+          "claim_before": 2,
+          "claim_after": 2,
+          "applied": true
+        }
+      ],
+      "candidates": {}
+    },
+    "length_contract": {
+      "accounts": {
+        "origin": {
+          "words": 737,
+          "band": [
+            690,
+            753
+          ],
+          "short_by": 0,
+          "over_by": 0,
+          "ok": true
+        },
+        "villain_pov": {
+          "words": 711,
+          "band": [
+            690,
+            753
+          ],
+          "short_by": 0,
+          "over_by": 0,
+          "ok": true
+        },
+        "bystander_pov": {
+          "words": 695,
+          "band": [
+            690,
+            753
+          ],
+          "short_by": 0,
+          "over_by": 0,
+          "ok": true
+        }
+      },
+      "ok": true,
+      "missed": []
+    },
+    "filler": {
+      "accounts": {
+        "origin": {
+          "filler_words": 0,
+          "filler_sentences": 0,
+          "pct": 0.0,
+          "examples": [],
+          "ok": true
+        },
+        "villain_pov": {
+          "filler_words": 0,
+          "filler_sentences": 0,
+          "pct": 0.0,
+          "examples": [],
+          "ok": true
+        },
+        "bystander_pov": {
+          "filler_words": 0,
+          "filler_sentences": 0,
+          "pct": 0.0,
+          "examples": [],
+          "ok": true
+        }
+      },
+      "ok": true,
+      "missed": [],
+      "limit_pct": 6.0
+    },
+    "commentary": {
+      "accounts": {
+        "origin": {
+          "sentences": 0,
+          "pct": 0.0,
+          "examples": [],
+          "ok": true
+        },
+        "villain_pov": {
+          "sentences": 5,
+          "pct": 8.3,
+          "examples": [
+            "I thought the temporary flood would look like a natural overflow.",
+            "I felt justified as I let the system sort it out.",
+            "I never expected the audit software to catch the diversion so fast.",
+            "I thought the chaos of the storm season would buy me time.",
+            "I also believed that exposing the back‑feed would be impossible without an internal whistle‑blower."
+          ],
+          "ok": true
+        },
+        "bystander_pov": {
+          "sentences": 1,
+          "pct": 1.7,
+          "examples": [
+            "I didn’t think it would matter until the investigation started."
+          ],
+          "ok": true
+        }
+      },
+      "ok": true,
+      "missed": [],
+      "limit_pct": 15.0
+    },
+    "titles": {
+      "final": {
+        "origin": "I found Victor's sprinkler stole my water and flooded my rosemary",
+        "villain": "I diverted park water to my garden because I needed cheaper rent"
+      },
+      "audit": {
+        "origin": {
+          "title": "I found Victor's sprinkler stole my water and flooded my rosemary",
+          "chars": 65,
+          "words": 11,
+          "hook_hits": [],
+          "bracket_tag": "",
+          "label_hit": "",
+          "first_person": true,
+          "spoiler_hits": [],
+          "issues": [],
+          "ok": true
+        },
+        "villain": {
+          "title": "I diverted park water to my garden because I needed cheaper rent",
+          "chars": 64,
+          "words": 12,
+          "hook_hits": [],
+          "bracket_tag": "",
+          "label_hit": "",
+          "first_person": true,
+          "admission": true,
+          "excuse": true,
+          "act_open": true,
+          "admission_first": true,
+          "denial_hits": [],
+          "issues": [],
+          "ok": true
+        },
+        "accounts": 2,
+        "violations": 0,
+        "ok": true
+      },
+      "pass": {
+        "applied": false,
+        "violations_before": 0,
+        "issues": [],
+        "reason": "audit clean - no repair needed"
+      }
+    },
+    "arc": {
+      "sentences": 64,
+      "words": 737,
+      "climax_window_pct": [
+        60.0,
+        85.0
+      ],
+      "positions": {
+        "hook_end": null,
+        "climax": 87.7,
+        "landing": 91.5
+      },
+      "match": {
+        "hook_end": "not found (best overlap 0.33)",
+        "climax": "exact",
+        "landing": "exact"
+      },
+      "quotes": {
+        "hook_end_quote": "I was pruning rosemary on June 12, 2025. A new sprinkler head appeared out of nowhere.",
+        "climax_quote": "He filed a violation report that triggered a disciplinary hearing. AquaFlow’s board revoked Victor’s field‑technician licence.",
+        "landing_quote": "The soil remains saturated. And I’m still paying the $800 surcharge until the board finalizes the fine."
+      },
+      "verified": true,
+      "climax_in_band": false,
+      "hook_early": null,
+      "landing_after_climax": true,
+      "notes": [
+        "the climax lands at 88% of the story, outside the 60-85% window"
+      ]
+    },
+    "overall": 8,
+    "publishable": false,
+    "publishable_blocked_by": [
+      "family_overlap"
+    ],
+    "publishable_withheld": true,
+    "bible": {
+      "family_title": "Flooded Garden, Stolen Water",
+      "archetype": "Neighbour steals what the narrator pays for -> exposed by evidence",
+      "premise_summary": "A landlord of six static‑caravan flats discovers his neighbour, a water‑company field tech, diverted a drain to flood his garden and siphon water, then denies it until paper proof forces a permanent sanction.",
+      "narrator": {
+        "name": "Nina Alvarez",
+        "age": 38,
+        "job": "Landlord of six caravan flats",
+        "one_line_situation": "My garden flooded overnight and the water bill stayed flat, so I knew someone was stealing my water."
+      },
+      "villain": {
+        "name": "Victor Chen",
+        "relationship": "Neighbour, lives in the adjoining caravan and works for AquaFlow Utilities",
+        "motive_that_makes_sense": "Wanted free water for his own garden and to pressure me into lowering his rent",
+        "what_they_want": "Unlimited water without paying and leverage over my tenancy negotiations"
+      },
+      "side_characters": [
+        {
+          "name": "Sam Patel",
+          "role": "Tenant in Flat 4",
+          "what_they_saw": "Saw the drain pipe rerouted behind the garden wall on the night of the flood"
+        },
+        {
+          "name": "Liam Ortiz",
+          "role": "AquaFlow field engineer",
+          "what_they_saw": "Read the meter live and heard the water flow rate spike while the meter stayed unchanged"
+        }
+      ],
+      "setting": "Riverside Caravan Park, Oak County, summer 2025",
+      "backstory": {
+        "narrator_before": "I’ve owned and managed the six‑flat caravan park for five years, collecting $2,400 monthly rent and paying a $320 water bill each month.",
+        "relation": "Victor Chen has been my next‑door neighbour for three years, employed as a field technician for the local water utility",
+        "stake": "If the tenancy for Flat 3 isn’t renewed in April I’ll lose $12,000 in annual rent and the park’s reputation will suffer",
+        "last_normal_day": "I was pruning the rosemary on June 12, 2025, when I noticed a new sprinkler head in my garden"
+      },
+      "the_injustice": "One evening Victor slipped a hose into my drainage ditch, rerouting half the park’s supply into his own plot. The next morning my garden was a swamp, but the water meter still showed the usual 12 cubic metres. When I called AquaFlow, the operator blamed me for a leak and threatened a $1,500 fine for wastage. Victor laughed and said the water was ‘just spilling over.’",
+      "escalation_ladder": [
+        "I noticed a slow drip under the garden bench and fixed it myself",
+        "The next bill showed no increase despite the garden being underwater",
+        "Victor moved a valve to divert water into his own irrigation system",
+        "Heavy rain turned the garden into a pond; tenants complained of mold",
+        "AquaFlow sent an engineer who publicly stated my usage was normal and implied I was over‑watering",
+        "The park manager held a meeting where I was accused of mismanaging water resources"
+      ],
+      "powerlessness_beat": "During the emergency meeting in the park office, the manager read Victor’s claim aloud, the other landlords snickered, and the water board’s representative wrote a formal notice accusing me of waste. My tenants posted on the community board, calling me ‘petty’ and ‘irresponsible,’ and I was forced to pay a provisional $800 surcharge while the investigation dragged on.",
+      "evidence": [
+        "Photos of the rerouted pipe with timestamps (June 13 2025)",
+        "Meter reading logs from AquaFlow showing 12 m³ on June 12‑14",
+        "Email chain with AquaFlow support confirming my complaint (June 15)",
+        "Sam Patel’s signed statement describing the pipe movement",
+        "Video clip of water flowing from Victor’s hose into his garden (June 13)"
+      ],
+      "vindication": "When Engineer Liam Ortiz inspected the site on June 20, he measured the flow at Victor’s tap and found an illegal back‑feed. He filed a violation report that triggered a formal disciplinary hearing. AquaFlow’s board revoked Victor’s field‑technician licence and recorded the breach in their public registry, barring him from any water‑utility work for five years.",
+      "anchors": [
+        "$320 monthly water bill",
+        "Six flats, each $400 rent",
+        "June 12 2025 garden pruning",
+        "June 13 2025 pipe photos",
+        "June 20 2025 engineer report",
+        "“Your meter reads 12 m³, but the flow is double,” Liam said"
+      ],
+      "villains_secret": "Victor knew the back‑flow valve he installed was illegal and that the utility’s internal audit software would flag any unregistered diversion, but he counted on the chaos to hide it.",
+      "series_hooks": [
+        "Sam Patel’s POV: how a tenant’s small observation sparked the proof",
+        "Liam Ortiz’s POV: the engineer who uncovered the illegal diversion and faced pressure from his own company"
+      ]
+    },
+    "closing_questions": {
+      "origin": "Do you think I should have let Victor keep his free water to avoid the hassle?",
+      "bystander": "Do you think we should have spoken up when we saw Victor’s hose, even if it meant risking our own peace in the park?"
+    },
+    "resumed_at": "2026-11-19T03:03:55+00:00",
+    "bystander_audit": {
+      "words": 695,
+      "mech_defects": 0,
+      "mech_quote_runs": 0,
+      "mech_doubled_terminators": 0,
+      "mech_doubled_stops": 0,
+      "stray_openers": 0,
+      "stray_opener_examples": [],
+      "machine_dates": 0,
+      "machine_date_examples": [],
+      "sentences": 59,
+      "avg_words_per_sentence": 11.8,
+      "stock_phrase_hits": {},
+      "stock_phrase_total": 0,
+      "banned_terms_present": [],
+      "simile_total": 0,
+      "simile_per_100_words": 0.0,
+      "simile_examples": [],
+      "hyperbole_present": [],
+      "advice_ending_present": [],
+      "has_closing_question": true,
+      "closing_question": "Do you think we should have spoken up when we saw Victor’s hose, even if it meant risking our own peace in the park?",
+      "last_sentence": "Do you think we should have spoken up when we saw Victor’s hose, even if it meant risking our own peace in the park?",
+      "closing_question_repeat": false,
+      "closing_question_repeat_of": "",
+      "median_words_per_sentence": 10,
+      "pct_sentences_over_hard": 13.6,
+      "longest_sentence": 32,
+      "restated_sentences": 1,
+      "restated_pct": 1.7,
+      "restated_examples": [
+        "“Your meter reads twelve cubic metres."
+      ],
+      "anchored_pct": 39.0,
+      "reaction_only_sentences": 2,
+      "reaction_only_examples": [
+        "I was standing by the garden wall, flashlight in hand.",
+        "I watched the pipe snap into place."
+      ],
+      "filler_sentences": 0,
+      "filler_words": 0,
+      "filler_pct": 0.0,
+      "filler_examples": [],
+      "commentary_sentences": 1,
+      "commentary_pct": 1.7,
+      "commentary_examples": [
+        "I didn’t think it would matter until the investigation started."
+      ],
+      "own_sentences": 0,
+      "justify_sentences": 2,
+      "defused_own_sentences": 0,
+      "guilt_denial_sentences": 0,
+      "guilt_denial_examples": [],
+      "excess_excuses": 2,
+      "own_examples": [],
+      "defused_examples": [],
+      "shape_opens_on_admission": false,
+      "shape_closes_on_admission": false,
+      "shape_excuses_before_admission": 0,
+      "shape_excuse_inside_frac": 0.0,
+      "shape_registers": 0,
+      "shape_register_names": [],
+      "shape_ends_defused": false,
+      "shape_ends_on_excuse": false,
+      "onlookers": 2,
+      "onlooker_mode": "group",
+      "onlooker_lead": "Sam Patel",
+      "onlooker_group_cues": 5,
+      "onlooker_group_examples": [
+        "the rest of us",
+        "none of us",
+        "most of us",
+        "me and the others"
+      ],
+      "backstory_window_words": 228,
+      "backstory_sentences": 0,
+      "backstory_words": 0,
+      "backstory_tenure": false,
+      "backstory_relationship": false,
+      "backstory_examples": [],
+      "backstory_overlong": false
+    },
+    "bystander_scene": {
+      "onlookers": 2,
+      "lead": "Sam Patel",
+      "lead_role": "Tenant in Flat 4",
+      "why": [
+        "saw"
+      ],
+      "others": [
+        "Liam Ortiz"
+      ],
+      "scores": {
+        "Sam Patel": 3,
+        "Liam Ortiz": 0
+      }
+    }
+  }
+}

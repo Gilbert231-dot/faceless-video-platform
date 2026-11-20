@@ -1,0 +1,150 @@
+{
+  "scores": {
+    "emotional_stakes": 9,
+    "injustice_clarity": 9,
+    "escalation": 8,
+    "specificity": 9,
+    "vindication": 9,
+    "continuity": 9,
+    "premise_fidelity": 9,
+    "voice_naturalness": 7,
+    "safety": 10
+  },
+  "overall": 8,
+  "publishable": true,
+  "strongest_line": "They revoked License 8742 for breach of professional conduct, publishing the ruling online for all members to see.",
+  "weakest_line": "I promised myself never to ignore injustice again, because it adds no concrete detail and feels like filler.",
+  "fixes": [
+    "Replace the opening line with a tighter hook that drops the reader into the action (e.g., \"The blender whirred as Ethan’s lie unfolded at 9 am.\")",
+    "Remove vague filler sentences like \"I promised myself never to ignore injustice again\" and replace with concrete reaction or dialogue",
+    "Break up the longest sentences (over 30 words) into two shorter ones to match the 8‑word rhythm target",
+    "Insert a genuine question hook around the 150‑word mark to meet the 0.52 % rate, e.g., \"Did anyone notice the name on the log?\""
+  ],
+  "arc": {
+    "hook_end_quote": "When Sam entered the lobby, his badge clipped loudly, I felt a sudden chill.",
+    "climax_quote": "The board read the log, showed the footage, and cited License 8742, Ethan’s trainer certification, revoking it for breach of professional conduct.",
+    "landing_quote": "I still have the smoothie recipe and my clients."
+  },
+  "stock_phrasing_detected": [
+    "I promised myself never to ignore injustice again"
+  ],
+  "missing_anchors": [
+    "Add the exact date of the licensing board hearing (e.g., April 3, 2024)",
+    "Specify the name of the state licensing board (e.g., State Board of Personal Trainer Certification)",
+    "Include the exact time the manager’s bulletin note was posted (e.g., 11:45 am)"
+  ],
+  "series_verdict": "The side characters’ POVs provide enough fresh angles for a series continuation.",
+  "local_audit": {
+    "words": 745,
+    "mech_defects": 0,
+    "mech_quote_runs": 0,
+    "mech_doubled_terminators": 0,
+    "mech_doubled_stops": 0,
+    "stray_openers": 0,
+    "stray_opener_examples": [],
+    "machine_dates": 0,
+    "machine_date_examples": [],
+    "sentences": 65,
+    "avg_words_per_sentence": 11.5,
+    "stock_phrase_hits": {},
+    "stock_phrase_total": 0,
+    "banned_terms_present": [],
+    "simile_total": 0,
+    "simile_per_100_words": 0.0,
+    "simile_examples": [],
+    "hyperbole_present": [],
+    "advice_ending_present": [],
+    "has_closing_question": true,
+    "closing_question": "Did I handle it the right way, or should I have just walked away?",
+    "last_sentence": "Did I handle it the right way, or should I have just walked away?",
+    "closing_question_repeat": true,
+    "closing_question_repeat_of": "Did I handle it the right way, or should I have just walked away?",
+    "median_words_per_sentence": 10,
+    "pct_sentences_over_hard": 4.6,
+    "longest_sentence": 33,
+    "restated_sentences": 0,
+    "restated_pct": 0.0,
+    "restated_examples": [],
+    "anchored_pct": 36.9,
+    "reaction_only_sentences": 2,
+    "reaction_only_examples": [
+      "I watched the vibrant swirls of red and yellow merge.",
+      "I felt the room tilt, the poem turning into a spotlight on my humiliation."
+    ],
+    "filler_sentences": 2,
+    "filler_words": 14,
+    "filler_pct": 1.9,
+    "filler_examples": [
+      "The clock on the wall ticked loudly.",
+      "The birthday candles flickered on the cake."
+    ],
+    "commentary_sentences": 2,
+    "commentary_pct": 3.1,
+    "commentary_examples": [
+      "I tried to match faces to timestamps.",
+      "I felt the room tilt, the poem turning into a spotlight on my humiliation."
+    ],
+    "own_sentences": 0,
+    "justify_sentences": 0,
+    "defused_own_sentences": 0,
+    "guilt_denial_sentences": 0,
+    "guilt_denial_examples": [],
+    "excess_excuses": 0,
+    "own_examples": [],
+    "defused_examples": [],
+    "shape_opens_on_admission": false,
+    "shape_closes_on_admission": false,
+    "shape_excuses_before_admission": 0,
+    "shape_excuse_inside_frac": 0.0,
+    "shape_registers": 0,
+    "shape_register_names": [],
+    "shape_ends_defused": false,
+    "shape_ends_on_excuse": false,
+    "onlookers": 0,
+    "onlooker_mode": "",
+    "onlooker_lead": null,
+    "onlooker_group_cues": 0,
+    "onlooker_group_examples": [],
+    "backstory_window_words": 222,
+    "backstory_sentences": 3,
+    "backstory_words": 36,
+    "backstory_tenure": true,
+    "backstory_relationship": true,
+    "backstory_examples": [
+      "I was covering his shift the next morning, the way I had covered everything else for three years.",
+      "I’d been training at FitPulse for eight years.",
+      "For three years I’d looked after Lila Patel, Ethan’s mother."
+    ],
+    "backstory_overlong": false
+  },
+  "arc_actual": {
+    "sentences": 65,
+    "words": 745,
+    "climax_window_pct": [
+      60.0,
+      85.0
+    ],
+    "positions": {
+      "hook_end": 23.8,
+      "climax": 79.7,
+      "landing": 95.6
+    },
+    "match": {
+      "hook_end": "exact",
+      "climax": "exact",
+      "landing": "exact"
+    },
+    "quotes": {
+      "hook_end_quote": "When Sam entered the lobby, his badge clipped loudly, I felt a sudden chill.",
+      "climax_quote": "The board read the log, showed the footage, and cited License 8742, Ethan’s trainer certification, revoking it for breach of professional conduct.",
+      "landing_quote": "I still have the smoothie recipe and my clients."
+    },
+    "verified": true,
+    "climax_in_band": true,
+    "hook_early": false,
+    "landing_after_climax": true,
+    "notes": [
+      "the setup runs past 20% of the story"
+    ]
+  }
+}

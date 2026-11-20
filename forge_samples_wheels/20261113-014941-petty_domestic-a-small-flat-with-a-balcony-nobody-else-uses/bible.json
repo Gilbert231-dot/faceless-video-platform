@@ -1,0 +1,69 @@
+{
+  "family_title": "Drying Rack Dispute",
+  "archetype": "Small household grievance",
+  "premise_summary": "In a two‑bedroom flat, Maya cooks for everyone while her cousin Theo stores his wet laundry on her drying rack, leading to a precise campaign that ends with Theo’s eviction.",
+  "narrator": {
+    "name": "Maya Singh",
+    "age": 28,
+    "job": "freelance graphic designer",
+    "one_line_situation": "I keep the flat fed and the laundry dry, but my cousin keeps turning my rack into his closet."
+  },
+  "villain": {
+    "name": "Theo Patel",
+    "relationship": "cousin",
+    "motive_that_makes_sense": "needs free storage to avoid paying a $60/month unit",
+    "what_they_want": "to keep the spare room clutter‑free for his belongings without paying extra."
+  },
+  "side_characters": [
+    {
+      "name": "Sam Liu",
+      "role": "roommate and barista",
+      "what_they_saw": "watched Theo dump wet shirts on the rack and shrugged, later posted a dismissive note on the fridge"
+    },
+    {
+      "name": "Auntie Priya Patel",
+      "role": "family elder who lives nearby",
+      "what_they_saw": "heard Maya’s complaints, defended Theo as “just being messy” in the group chat."
+    }
+  ],
+  "setting": "Loftville, downtown apartment building, March–June 2025",
+  "backstory": {
+    "narrator_before": "Maya works freelance, splits rent with Theo and Sam, and handles all meals for the flat",
+    "relation": "Theo, her cousin, moved in 1.5 years ago after a job loss",
+    "stake": "quiet evenings on the balcony and the ability to dry clothes without interference",
+    "last_normal_day": "On 12/03/2025 Maya hung a fresh load of towels on the rack, brewed tea, and watched the sunset from the balcony."
+  },
+  "the_injustice": "A week after that evening Theo started sliding his damp shirts and socks onto Maya’s drying rack, leaving them for days despite her asking him to use the spare room’s corner shelf. He never moved them, and each time the rack stayed full, Maya’s own laundry stayed damp and smelled.",
+  "escalation_ladder": [
+    "Logbook entry started on 20/03/2025, noting each item Theo left and how long it stayed",
+    "Sticky‑note labels with dates attached to every stray piece of clothing",
+    "Daily photos taken with phone, auto‑saved to a cloud folder titled ‘Rack Records’",
+    "Polite email to Theo on 15/04/2025 attaching the log and photos, CC’d Sam",
+    "Formal written complaint to landlord on 02/05/2025 citing lease clause about exclusive use of personal property",
+    "Submitted the lease showing Maya as sole tenant and requested a 30‑day notice to Theo."
+  ],
+  "powerlessness_beat": "Sam posted on the flat’s group chat, “Theo’s just being messy, Maya’s overreacting,” and stuck a handwritten note on the fridge that read “Maya’s laundry drama – ignore.” The other building residents saw the note, and when Maya tried to raise the issue at the monthly meeting, the landlord shrugged, saying “roommates argue all the time.” Maya felt exposed and alone.",
+  "evidence": [
+    "Logbook with dates from 20/03 to 30/05/2025",
+    "Timestamped photos of Theo’s shirts on the rack",
+    "Email thread dated 15/04/2025 with Maya’s polite request and Sam’s brief reply",
+    "Signed lease dated 01/01/2024 listing Maya as the tenant",
+    "Landlord’s written acknowledgment on 10/06/2025 confirming breach and issuing notice"
+  ],
+  "vindication": "The landlord reviewed the lease, confirmed Maya held the tenancy, and served Theo a formal 30‑day notice on 20/06/2025. Theo had to move out, and Maya finally regained exclusive use of her drying rack.",
+  "anchors": [
+    "12/03/2025 – first incident",
+    "Drying rack cost $45",
+    "Each stray item stayed an average of 7 days",
+    "Email sent 15/04/2025",
+    "Lease signed 01/01/2024",
+    "Quote: “I need my space to dry clothes, not yours.”",
+    "Notice served 20/06/2025",
+    "Theo’s avoided storage unit would have cost $60 per month"
+  ],
+  "villains_secret": "Theo knows his own lease won’t be renewed because he missed two rent payments, so he tried to make Maya look unreasonable to force a roommate swap and stay on the flat under a new name.",
+  "series_hooks": [
+    "Theo’s POV: he claims Maya’s meticulous record‑keeping was a power move, describing his own need for space and the family pressure he felt to keep the flat “in order.”",
+    "Sam’s POV: months later, Sam moves into a new share where a roommate hoards the bathroom shelf; Sam recalls Maya’s rack saga and uses a similar log, eventually confronting the new roommate and receiving an apology."
+  ]
+}

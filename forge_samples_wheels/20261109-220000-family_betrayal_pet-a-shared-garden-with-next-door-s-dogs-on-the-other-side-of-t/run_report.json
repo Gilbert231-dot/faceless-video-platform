@@ -1,0 +1,1015 @@
+{
+  "archetype": "family_betrayal_pet",
+  "archetype_label": "Family betrays the one thing the narrator loves",
+  "premise": {
+    "archetype": "family_betrayal_pet",
+    "world": "a shared garden with next door's dogs on the other side of the fence",
+    "narrator_role": "the one who walked him twice a day for eleven years",
+    "villain": "the sibling who gave his bed to a neighbour's puppy",
+    "injustice": "had him put down during a shift and did not ring",
+    "stakes": "a Sunday without a comment about it",
+    "vindication": "the father has to tell the guests why the narrator is not there"
+  },
+  "premise_summary": "Family betrays the one thing the narrator loves — the one who walked him twice a day for eleven years at a shared garden with next door's dogs on the other side of the fence, up against the sibling who gave his bed to a neighbour's puppy: had him put down during a shift and did not ring (at stake: a Sunday without a comment about it; won by the father has to tell the guests why the narrator is not there).",
+  "model": "openai/gpt-oss-120b",
+  "style_card": true,
+  "created_at": "2026-11-09T22:00:00+00:00",
+  "out_dir": "D:\\Desktop\\faceless_project\\faceless-video-platform\\forge_samples_wheels\\20261109-220000-family_betrayal_pet-a-shared-garden-with-next-door-s-dogs-on-the-other-side-of-t",
+  "files": {
+    "bible.json": "bible.json",
+    "origin.md": "origin.md",
+    "villain_pov.md": "villain_pov.md",
+    "titles.json": "titles.json",
+    "critique.json": "critique.json",
+    "bystander_pov.md": "bystander_pov.md"
+  },
+  "rhythm": {
+    "origin": {
+      "applied": true,
+      "stage": "model rewrite",
+      "attempts": 1,
+      "before": {
+        "sentences": 47,
+        "median": 15,
+        "pct_over_hard": 21.3,
+        "longest": 34,
+        "words": 721
+      },
+      "after": {
+        "sentences": 55,
+        "median": 13,
+        "pct_over_hard": 10.9,
+        "longest": 34,
+        "words": 712
+      },
+      "landing": {
+        "restored": false,
+        "question": "",
+        "reason": "the rewrite kept its landing"
+      }
+    },
+    "villain_pov": {
+      "applied": true,
+      "stage": "split only — rewrite rejected",
+      "reason": "rewrite did not shorten any run-on",
+      "split_count": 9,
+      "before": {
+        "sentences": 45,
+        "median": 17,
+        "pct_over_hard": 17.8,
+        "longest": 32,
+        "words": 731
+      },
+      "after": {
+        "sentences": 54,
+        "median": 12.5,
+        "pct_over_hard": 7.4,
+        "longest": 32,
+        "words": 731
+      },
+      "rejected_candidate": {
+        "sentences": 53,
+        "median": 12,
+        "pct_over_hard": 9.4,
+        "longest": 32,
+        "words": 715
+      }
+    },
+    "bystander_pov": {
+      "applied": true,
+      "stage": "model rewrite",
+      "attempts": 1,
+      "before": {
+        "sentences": 40,
+        "median": 18.5,
+        "pct_over_hard": 40.0,
+        "longest": 44,
+        "words": 727
+      },
+      "after": {
+        "sentences": 48,
+        "median": 14.0,
+        "pct_over_hard": 25.0,
+        "longest": 44,
+        "words": 721
+      },
+      "landing": {
+        "restored": false,
+        "question": "",
+        "reason": "the rewrite kept its landing"
+      }
+    }
+  },
+  "repair": {
+    "origin": {
+      "applied": true,
+      "violations_before": 8,
+      "issues": [
+        "3 comparison(s) present: as if; like a; like a. Say what each thing WAS instead.",
+        "1 sentence(s) only report a feeling: I watched the kibble pile shrink each night, the bag’s last few scoops disappearing faster than I could count.. Attach each one to an action.",
+        "2 sentence(s) restate something the viewer already has: “Dad, why is Baxter’s bowl empty?”; I asked, voice shaking.. Cut or replace them.",
+        "11% of sentences run past 20 words. Split them at their clause joints."
+      ],
+      "violations_after": 5,
+      "fixed": 3,
+      "landing": {
+        "restored": false,
+        "question": "",
+        "reason": "the rewrite kept its landing"
+      }
+    },
+    "villain_pov": {
+      "applied": true,
+      "violations_before": 6,
+      "issues": [
+        "1 comparison(s) present: as if. Say what each thing WAS instead.",
+        "2 sentence(s) only report a feeling: I was already laying the groundwork for the story I would tell.; I was playing the high‑road role, the rational sibling who made the tough call.. Attach each one to an action.",
+        "2 sentence(s) restate something the viewer already has: And the family couldn’t afford the care.; I killed Baxter.. Cut or replace them.",
+        "1 sentence(s) admit something and cancel it in the same breath: I argued that the bio‑hazard waste bin was the only place for such material.. Split each into two sentences - the admission first, then the excuse - and let the admission stand."
+      ],
+      "violations_after": 5,
+      "fixed": 1,
+      "landing": {
+        "restored": false,
+        "question": "",
+        "reason": "this account does not have to land on a question"
+      }
+    },
+    "bystander_pov": {
+      "applied": true,
+      "violations_before": 10,
+      "issues": [
+        "5 comparison(s) present: like a; like a; like a; as if. Say what each thing WAS instead.",
+        "1 sentence(s) only report a feeling: I felt a knot tighten in my chest, not because of the loss but because the secret hung in the air, heavy and unspoken.. Attach each one to an action.",
+        "3 sentence(s) restate something the viewer already has: I never told Maya.; “Dad, why is Baxter’s bowl empty?”; He stayed quiet, just as we all had.. Cut or replace them.",
+        "25% of sentences run past 20 words. Split them at their clause joints."
+      ],
+      "violations_after": 4,
+      "fixed": 6,
+      "landing": {
+        "restored": false,
+        "question": "",
+        "reason": "the rewrite kept its landing"
+      }
+    }
+  },
+  "bible_cast_check": {
+    "assigned_villain": "the sibling who gave his bed to a neighbour's puppy",
+    "off_premise": [
+      {
+        "field": "villain",
+        "assigned": "the sibling who gave his bed to a neighbour's puppy",
+        "wrote": "younger brother"
+      }
+    ],
+    "corrected": false
+  },
+  "length_guard": {
+    "applied": true,
+    "before": 572,
+    "after": 721,
+    "band": [
+      690,
+      753
+    ],
+    "minutes": "2:52",
+    "landing": {
+      "restored": false,
+      "question": "",
+      "reason": "the rewrite kept its landing"
+    },
+    "attempts": 1,
+    "tried": [
+      {
+        "words": 721,
+        "reason": null
+      }
+    ],
+    "short_by": 0,
+    "over_by": 0,
+    "in_contract": true,
+    "failed": false
+  },
+  "arc_check": {
+    "applied": true,
+    "before_words": 692,
+    "after_words": 671,
+    "locate_calls": 1,
+    "repair_calls": 1,
+    "locate": {
+      "arc": {
+        "sentences": 54,
+        "words": 692,
+        "climax_window_pct": [
+          60.0,
+          85.0
+        ],
+        "positions": {
+          "hook_end": 34.5,
+          "climax": 65.9,
+          "landing": 80.6
+        },
+        "match": {
+          "hook_end": "exact",
+          "climax": "exact",
+          "landing": "exact"
+        },
+        "quotes": {
+          "hook_end_quote": "I promised myself to uncover every detail, no matter how painful the truth might become.",
+          "climax_quote": "I pulled out the evidence.",
+          "landing_quote": "The board opened an investigation, traced the consent form, the text, the receipt, and the photo."
+        },
+        "verified": true,
+        "climax_in_band": true,
+        "hook_early": false,
+        "landing_after_climax": true,
+        "notes": [
+          "the setup runs past 20% of the story"
+        ]
+      },
+      "turn_pct": 65.9,
+      "humiliation_pct": 59.53757225433526,
+      "quotes": {
+        "setup_end": "I promised myself to uncover every detail, no matter how painful the truth might become.",
+        "public_beat": "Dad lifted his glass and said, “We’ll miss Baxter’s seat at the table,” while I stood frozen.",
+        "turn": "I pulled out the evidence.",
+        "landing": "The board opened an investigation, traced the consent form, the text, the receipt, and the photo."
+      }
+    },
+    "strategy": "cut",
+    "removed": 2,
+    "removed_sentences": [
+      "The garden gate creaked softly, echoing the emptiness that settled inside my chest.",
+      "Raj's smile faded quickly when I mentioned Baxter."
+    ],
+    "repair_chars": 2,
+    "after": {
+      "arc": {
+        "sentences": 52,
+        "words": 671,
+        "climax_window_pct": [
+          60.0,
+          85.0
+        ],
+        "positions": {
+          "hook_end": 32.5,
+          "climax": 64.8,
+          "landing": 80.0
+        },
+        "match": {
+          "hook_end": "exact",
+          "climax": "exact",
+          "landing": "exact"
+        },
+        "quotes": {
+          "hook_end_quote": "I promised myself to uncover every detail, no matter how painful the truth might become.",
+          "climax_quote": "I pulled out the evidence.",
+          "landing_quote": "The board opened an investigation, traced the consent form, the text, the receipt, and the photo."
+        },
+        "verified": true,
+        "climax_in_band": true,
+        "hook_early": false,
+        "landing_after_climax": true,
+        "notes": [
+          "the setup runs past 20% of the story"
+        ]
+      },
+      "humiliation_pct": 58.27123695976155
+    },
+    "split_count": 1,
+    "reason": "peak moved into band",
+    "attempts": 1
+  },
+  "origin_audit": {
+    "words": 686,
+    "mech_defects": 0,
+    "mech_quote_runs": 0,
+    "mech_doubled_terminators": 0,
+    "mech_doubled_stops": 0,
+    "stray_openers": 0,
+    "stray_opener_examples": [],
+    "machine_dates": 0,
+    "machine_date_examples": [],
+    "sentences": 54,
+    "avg_words_per_sentence": 12.7,
+    "stock_phrase_hits": {},
+    "stock_phrase_total": 0,
+    "banned_terms_present": [],
+    "simile_total": 1,
+    "simile_per_100_words": 0.15,
+    "simile_examples": [
+      "like a"
+    ],
+    "hyperbole_present": [],
+    "advice_ending_present": [],
+    "has_closing_question": true,
+    "closing_question": "Do you think I should have let the secret stay buried to keep the family’s Sunday peace?",
+    "last_sentence": "Do you think I should have let the secret stay buried to keep the family’s Sunday peace?",
+    "closing_question_repeat": true,
+    "closing_question_repeat_of": "Do you think I should have let the secret stay buried to keep the family’s Sunday peace?",
+    "median_words_per_sentence": 13.0,
+    "pct_sentences_over_hard": 11.1,
+    "longest_sentence": 27,
+    "restated_sentences": 2,
+    "restated_pct": 3.7,
+    "restated_examples": [
+      "“Dad, why is Baxter’s bowl empty?”",
+      "The brunch table is empty where his bowl used to sit."
+    ],
+    "anchored_pct": 44.4,
+    "reaction_only_sentences": 1,
+    "reaction_only_examples": [
+      "I watched the kibble pile shrink each night as I emptied the bag."
+    ],
+    "filler_sentences": 1,
+    "filler_words": 10,
+    "filler_pct": 1.5,
+    "filler_examples": [
+      "The question hung in the air like a broken record."
+    ],
+    "commentary_sentences": 0,
+    "commentary_pct": 0.0,
+    "commentary_examples": [],
+    "own_sentences": 1,
+    "justify_sentences": 0,
+    "defused_own_sentences": 0,
+    "guilt_denial_sentences": 0,
+    "guilt_denial_examples": [],
+    "excess_excuses": 0,
+    "own_examples": [
+      "Do you think I should have let the secret stay buried to keep the family’s Sunday peace?"
+    ],
+    "defused_examples": [],
+    "shape_opens_on_admission": false,
+    "shape_closes_on_admission": true,
+    "shape_excuses_before_admission": 0,
+    "shape_excuse_inside_frac": 0.0,
+    "shape_registers": 0,
+    "shape_register_names": [],
+    "shape_ends_defused": false,
+    "shape_ends_on_excuse": false,
+    "onlookers": 0,
+    "onlooker_mode": "",
+    "onlooker_lead": null,
+    "onlooker_group_cues": 0,
+    "onlooker_group_examples": [],
+    "backstory_window_words": 234,
+    "backstory_sentences": 3,
+    "backstory_words": 51,
+    "backstory_tenure": true,
+    "backstory_relationship": true,
+    "backstory_examples": [
+      "I’d been the one who fed him his chicken kibble every morning since I adopted him in 2013.",
+      "I’d walked him twice a day for eleven years.",
+      "Raj had been living with us for six, pulling night shifts at the clinic and bragging about his new puppy sleeping on his"
+    ],
+    "backstory_overlong": false
+  },
+  "length_guard_povs": {
+    "villain_pov": {
+      "applied": false,
+      "before": 731,
+      "after": 731,
+      "band": [
+        690,
+        753
+      ],
+      "minutes": "2:55",
+      "reason": "already in range (690-753)",
+      "in_contract": true,
+      "skipped": true,
+      "attempts": 0,
+      "tried": [
+        {
+          "words": 731,
+          "reason": "already in range (690-753)"
+        }
+      ],
+      "short_by": 0,
+      "over_by": 0,
+      "failed": false
+    },
+    "bystander_pov": {
+      "applied": true,
+      "before": 770,
+      "after": 727,
+      "band": [
+        690,
+        753
+      ],
+      "minutes": "2:54",
+      "landing": {
+        "restored": false,
+        "question": "",
+        "reason": "the rewrite kept its landing"
+      },
+      "attempts": 2,
+      "tried": [
+        {
+          "words": 770,
+          "reason": "rewrite dropped ['labrador']"
+        },
+        {
+          "words": 727,
+          "reason": null
+        }
+      ],
+      "short_by": 0,
+      "over_by": 0,
+      "in_contract": true,
+      "failed": false
+    }
+  },
+  "remorse_pass": {
+    "applied": false,
+    "shortfall_before": 1,
+    "issues": [
+      "The account ends on an excuse, not an admission. Its last admission sits too early. Close it on one last, plainly stated admission of what they did, built only from facts already here."
+    ],
+    "shortfall_after": 1,
+    "reason": "rewrite did not add a confession (1 -> 1)"
+  },
+  "villain_padding": {
+    "at": "2026-11-09T22:11:07+00:00",
+    "before": {
+      "words": 717,
+      "sentences": 70,
+      "padding_sentences": 0,
+      "beats": {
+        "collapse_ok": false,
+        "last_ok": false,
+        "name_ok": true,
+        "ok": false
+      },
+      "problems": [
+        "the collapse starts at sentence 5, not by sentence 2",
+        "the last line is not the cost: it names no part of the permanent consequence"
+      ]
+    },
+    "dropped": [],
+    "applied": false,
+    "reason": "no sentence is padding",
+    "after": {
+      "words": 717,
+      "sentences": 70,
+      "padding_sentences": 0,
+      "beats": {
+        "collapse_ok": false,
+        "last_ok": false,
+        "name_ok": true,
+        "ok": false
+      },
+      "problems": [
+        "the collapse starts at sentence 5, not by sentence 2",
+        "the last line is not the cost: it names no part of the permanent consequence"
+      ]
+    }
+  },
+  "villain_audit": {
+    "words": 700,
+    "mech_defects": 0,
+    "mech_quote_runs": 0,
+    "mech_doubled_terminators": 0,
+    "mech_doubled_stops": 0,
+    "stray_openers": 0,
+    "stray_opener_examples": [],
+    "machine_dates": 0,
+    "machine_date_examples": [],
+    "sentences": 69,
+    "avg_words_per_sentence": 10.1,
+    "stock_phrase_hits": {},
+    "stock_phrase_total": 0,
+    "banned_terms_present": [],
+    "simile_total": 0,
+    "simile_per_100_words": 0.0,
+    "simile_examples": [],
+    "hyperbole_present": [],
+    "advice_ending_present": [],
+    "has_closing_question": false,
+    "closing_question": "",
+    "last_sentence": "I keep the audio note on my phone, a reminder that I decided Baxter’s fate.",
+    "closing_question_repeat": false,
+    "closing_question_repeat_of": "",
+    "median_words_per_sentence": 9,
+    "pct_sentences_over_hard": 1.4,
+    "longest_sentence": 29,
+    "restated_sentences": 1,
+    "restated_pct": 1.4,
+    "restated_examples": [
+      "I reminded her how she had let him eat more than he needed."
+    ],
+    "anchored_pct": 36.2,
+    "reaction_only_sentences": 2,
+    "reaction_only_examples": [
+      "I was already laying the groundwork for the story I would tell when I reduced his portions.",
+      "I was playing the high‑road role, the rational sibling who made the tough call as I faced her anger."
+    ],
+    "filler_sentences": 0,
+    "filler_words": 0,
+    "filler_pct": 0.0,
+    "filler_examples": [],
+    "commentary_sentences": 7,
+    "commentary_pct": 10.1,
+    "commentary_examples": [
+      "I thought anyone in my position would have done the same.",
+      "I didn’t want guests to feel uncomfortable.",
+      "I thought a quick fix would keep the day smooth.",
+      "I thought it was a safeguard for me.",
+      "I reminded her how she had let the dog sleep on the couch."
+    ],
+    "own_sentences": 6,
+    "justify_sentences": 1,
+    "defused_own_sentences": 0,
+    "guilt_denial_sentences": 0,
+    "guilt_denial_examples": [],
+    "excess_excuses": 0,
+    "own_examples": [
+      "I put the consent form in the clinic drawer.",
+      "I asked Maya to smile at brunch.",
+      "I did it because caring for an eleven‑year‑old Labrador drained my budget."
+    ],
+    "defused_examples": [],
+    "shape_opens_on_admission": true,
+    "shape_closes_on_admission": false,
+    "shape_excuses_before_admission": 0,
+    "shape_excuse_inside_frac": 1.0,
+    "shape_registers": 2,
+    "shape_register_names": [
+      "high_road",
+      "in_my_shoes"
+    ],
+    "shape_ends_defused": false,
+    "shape_ends_on_excuse": false,
+    "onlookers": 0,
+    "onlooker_mode": "",
+    "onlooker_lead": null,
+    "onlooker_group_cues": 0,
+    "onlooker_group_examples": [],
+    "backstory_window_words": 229,
+    "backstory_sentences": 0,
+    "backstory_words": 0,
+    "backstory_tenure": false,
+    "backstory_relationship": true,
+    "backstory_examples": [],
+    "backstory_overlong": false
+  },
+  "villain_remorse": {
+    "shape_n": 69,
+    "shape_ends_defused": false,
+    "shape_ends_on_excuse": false,
+    "shape_opens_on_admission": true,
+    "shape_closes_on_admission": false,
+    "shape_excuses_before_admission": 0,
+    "shape_excuse_inside_frac": 1.0,
+    "shape_registers": 2,
+    "shape_register_names": [
+      "high_road",
+      "in_my_shoes"
+    ],
+    "shape_own_positions": [
+      1,
+      4,
+      6,
+      17,
+      42,
+      58
+    ],
+    "own_sentences": 6,
+    "justify_sentences": 1,
+    "defused_own_sentences": 0,
+    "guilt_denial_sentences": 0,
+    "excess_excuses": 0,
+    "own_pct": 8.7,
+    "own_examples": [
+      "I put the consent form in the clinic drawer.",
+      "I asked Maya to smile at brunch.",
+      "I did it because caring for an eleven‑year‑old Labrador drained my budget."
+    ],
+    "defused_examples": [],
+    "guilt_denial_examples": []
+  },
+  "scrub": {
+    "bystander_pov.md": {}
+  },
+  "drift": {
+    "origin": {
+      "words": 686,
+      "questions": 3,
+      "questions_per_100": 0.44,
+      "question_target_per_100": 0.52,
+      "sentence_median": 13.0,
+      "sentence_target": 8,
+      "tense": "past",
+      "past_markers": 9,
+      "present_markers": 0,
+      "closing_question_required": true,
+      "closing_question": true,
+      "stock_phrases": 0,
+      "machine_dates": 0,
+      "flags": [
+        "sentence median 13 is 5 words from the card's 8"
+      ],
+      "clean": false
+    },
+    "villain": {
+      "words": 702,
+      "questions": 0,
+      "questions_per_100": 0.0,
+      "question_target_per_100": 0.52,
+      "sentence_median": 9,
+      "sentence_target": 8,
+      "tense": "past",
+      "past_markers": 39,
+      "present_markers": 1,
+      "closing_question_required": false,
+      "closing_question": false,
+      "stock_phrases": 0,
+      "machine_dates": 0,
+      "flags": [
+        "questions are sparse (0.00 per 100 words against the card's 0.52)"
+      ],
+      "clean": false
+    },
+    "bystander": {
+      "words": 716,
+      "questions": 3,
+      "questions_per_100": 0.42,
+      "question_target_per_100": 0.52,
+      "sentence_median": 12.0,
+      "sentence_target": 8,
+      "tense": "past",
+      "past_markers": 5,
+      "present_markers": 1,
+      "closing_question_required": true,
+      "closing_question": true,
+      "stock_phrases": 0,
+      "machine_dates": 0,
+      "flags": [
+        "sentence median 12 is 4 words from the card's 8"
+      ],
+      "clean": false
+    }
+  },
+  "family_overlap": {
+    "applied": true,
+    "before": 40,
+    "after": 15,
+    "ok": false,
+    "pairs": {
+      "origin~villain_pov": 0,
+      "origin~bystander_pov": 15,
+      "villain_pov~bystander_pov": 0
+    },
+    "longest": {
+      "pair": "origin~bystander_pov",
+      "words": 11,
+      "run": "Samir's yard where his puppy now naps on a pillow that"
+    },
+    "runs": [
+      "did you forget to feed him",
+      "garden gate each morning his head",
+      "his chicken kibble every morning since",
+      "his puppy now naps on a",
+      "i remembered the night before hearing",
+      "mom whispered did you forget to",
+      "now naps on a pillow that",
+      "of baxter at the garden gate"
+    ],
+    "repaired": {
+      "bystander_pov": {
+        "before": 40,
+        "after": 15
+      }
+    }
+  },
+  "continuity": {
+    "applied": false,
+    "ok": true,
+    "before": 0,
+    "after": 0,
+    "passes": 2,
+    "disagreed": false,
+    "ownership_before": 0,
+    "ownership_after": 0,
+    "claims_before": 0,
+    "claims_after": 0,
+    "repaired": {},
+    "calls": 2,
+    "accounts": {
+      "villain_pov": {
+        "ok": true,
+        "contradictions": [],
+        "unverified": []
+      }
+    },
+    "missed": [],
+    "history": [
+      {
+        "round": 1,
+        "before": 0,
+        "after": 0,
+        "own_before": 0,
+        "own_after": 0,
+        "claim_before": 0,
+        "claim_after": 0,
+        "applied": false
+      }
+    ],
+    "candidates": {}
+  },
+  "length_contract": {
+    "accounts": {
+      "origin": {
+        "words": 686,
+        "band": [
+          690,
+          753
+        ],
+        "short_by": 4,
+        "over_by": 0,
+        "ok": false
+      },
+      "villain_pov": {
+        "words": 702,
+        "band": [
+          690,
+          753
+        ],
+        "short_by": 0,
+        "over_by": 0,
+        "ok": true
+      },
+      "bystander_pov": {
+        "words": 716,
+        "band": [
+          690,
+          753
+        ],
+        "short_by": 0,
+        "over_by": 0,
+        "ok": true
+      }
+    },
+    "ok": false,
+    "missed": [
+      "origin"
+    ]
+  },
+  "filler": {
+    "accounts": {
+      "origin": {
+        "filler_words": 10,
+        "filler_sentences": 1,
+        "pct": 1.5,
+        "examples": [
+          "The question hung in the air like a broken record."
+        ],
+        "ok": true
+      },
+      "villain_pov": {
+        "filler_words": 0,
+        "filler_sentences": 0,
+        "pct": 0.0,
+        "examples": [],
+        "ok": true
+      },
+      "bystander_pov": {
+        "filler_words": 0,
+        "filler_sentences": 0,
+        "pct": 0.0,
+        "examples": [],
+        "ok": true
+      }
+    },
+    "ok": true,
+    "missed": [],
+    "limit_pct": 6.0
+  },
+  "commentary": {
+    "accounts": {
+      "origin": {
+        "sentences": 0,
+        "pct": 0.0,
+        "examples": [],
+        "ok": true
+      },
+      "villain_pov": {
+        "sentences": 7,
+        "pct": 10.1,
+        "examples": [
+          "I thought anyone in my position would have done the same.",
+          "I didn’t want guests to feel uncomfortable.",
+          "I thought a quick fix would keep the day smooth.",
+          "I thought it was a safeguard for me.",
+          "I reminded her how she had let the dog sleep on the couch."
+        ],
+        "ok": true
+      },
+      "bystander_pov": {
+        "sentences": 2,
+        "pct": 4.0,
+        "examples": [
+          "I didn’t want to add another layer of pain to her already shattered routine.",
+          "We all knew the truth, though we pretended otherwise."
+        ],
+        "ok": true
+      }
+    },
+    "ok": true,
+    "missed": [],
+    "limit_pct": 15.0
+  },
+  "titles": {
+    "final": {
+      "origin": "I discovered my brother forged a euthanasia form for Baxter",
+      "villain": "I killed Baxter because I couldn't afford his care"
+    },
+    "audit": {
+      "origin": {
+        "title": "I discovered my brother forged a euthanasia form for Baxter",
+        "chars": 59,
+        "words": 10,
+        "hook_hits": [],
+        "bracket_tag": "",
+        "label_hit": "",
+        "first_person": true,
+        "spoiler_hits": [],
+        "issues": [],
+        "ok": true
+      },
+      "villain": {
+        "title": "I killed Baxter because I couldn't afford his care",
+        "chars": 50,
+        "words": 9,
+        "hook_hits": [],
+        "bracket_tag": "",
+        "label_hit": "",
+        "first_person": true,
+        "admission": true,
+        "excuse": true,
+        "act_open": true,
+        "admission_first": true,
+        "denial_hits": [],
+        "issues": [],
+        "ok": true
+      },
+      "accounts": 2,
+      "violations": 0,
+      "ok": true
+    },
+    "pass": {
+      "applied": false,
+      "violations_before": 0,
+      "issues": [],
+      "reason": "audit clean - no repair needed"
+    }
+  },
+  "arc": {
+    "sentences": 54,
+    "words": 686,
+    "climax_window_pct": [
+      60.0,
+      85.0
+    ],
+    "positions": {
+      "hook_end": null,
+      "climax": 84.1,
+      "landing": 84.8
+    },
+    "match": {
+      "hook_end": "not found (best overlap 0.17)",
+      "climax": "exact",
+      "landing": "exact"
+    },
+    "quotes": {
+      "hook_end_quote": "I was holding Baxter’s collar at the garden gate when my brother slipped away with the vet paperwork.",
+      "climax_quote": "The board revoked his veterinary assistant license, a permanent mark on his professional record.",
+      "landing_quote": "Now the house feels quieter."
+    },
+    "verified": true,
+    "climax_in_band": true,
+    "hook_early": null,
+    "landing_after_climax": true,
+    "notes": []
+  },
+  "overall": 9,
+  "publishable": false,
+  "publishable_blocked_by": [
+    "family_overlap",
+    "length_contract"
+  ],
+  "publishable_withheld": true,
+  "closing_questions": {
+    "origin": "Do you think I should have let the secret stay buried to keep the family’s Sunday peace?",
+    "bystander": "Do you think staying quiet ever really protects the people you love, or does it just keep the lie alive?"
+  },
+  "resumed_at": "2026-11-19T03:10:22+00:00",
+  "bystander_audit": {
+    "words": 716,
+    "mech_defects": 0,
+    "mech_quote_runs": 0,
+    "mech_doubled_terminators": 0,
+    "mech_doubled_stops": 0,
+    "stray_openers": 0,
+    "stray_opener_examples": [],
+    "machine_dates": 0,
+    "machine_date_examples": [],
+    "sentences": 50,
+    "avg_words_per_sentence": 14.3,
+    "stock_phrase_hits": {},
+    "stock_phrase_total": 0,
+    "banned_terms_present": [],
+    "simile_total": 1,
+    "simile_per_100_words": 0.14,
+    "simile_examples": [
+      "as if"
+    ],
+    "hyperbole_present": [],
+    "advice_ending_present": [],
+    "has_closing_question": true,
+    "closing_question": "Do you think staying quiet ever really protects the people you love, or does it just keep the lie alive?",
+    "last_sentence": "Do you think staying quiet ever really protects the people you love, or does it just keep the lie alive?",
+    "closing_question_repeat": false,
+    "closing_question_repeat_of": "",
+    "median_words_per_sentence": 12.0,
+    "pct_sentences_over_hard": 22.0,
+    "longest_sentence": 44,
+    "restated_sentences": 1,
+    "restated_pct": 2.0,
+    "restated_examples": [
+      "He stayed quiet."
+    ],
+    "anchored_pct": 52.0,
+    "reaction_only_sentences": 0,
+    "reaction_only_examples": [],
+    "filler_sentences": 0,
+    "filler_words": 0,
+    "filler_pct": 0.0,
+    "filler_examples": [],
+    "commentary_sentences": 2,
+    "commentary_pct": 4.0,
+    "commentary_examples": [
+      "I didn’t want to add another layer of pain to her already shattered routine.",
+      "We all knew the truth, though we pretended otherwise."
+    ],
+    "own_sentences": 0,
+    "justify_sentences": 0,
+    "defused_own_sentences": 0,
+    "guilt_denial_sentences": 0,
+    "guilt_denial_examples": [],
+    "excess_excuses": 0,
+    "own_examples": [],
+    "defused_examples": [],
+    "shape_opens_on_admission": false,
+    "shape_closes_on_admission": false,
+    "shape_excuses_before_admission": 0,
+    "shape_excuse_inside_frac": 0.0,
+    "shape_registers": 0,
+    "shape_register_names": [],
+    "shape_ends_defused": false,
+    "shape_ends_on_excuse": false,
+    "onlookers": 2,
+    "onlooker_mode": "group",
+    "onlooker_lead": "Lena Patel",
+    "onlooker_group_cues": 4,
+    "onlooker_group_examples": [
+      "the rest of us",
+      "none of us",
+      "we were all there",
+      "we all heard"
+    ],
+    "backstory_window_words": 227,
+    "backstory_sentences": 3,
+    "backstory_words": 44,
+    "backstory_tenure": true,
+    "backstory_relationship": true,
+    "backstory_examples": [
+      "He told Mom the dog had run away.",
+      "It was the same kitchen where Maya fed Baxter his chicken kibble every morning since the first day she brought him home.",
+      "Raj had shared our home for six years, working night shifts at the clinic."
+    ],
+    "backstory_overlong": false
+  },
+  "bystander_scene": {
+    "onlookers": 2,
+    "lead": "Lena Patel",
+    "lead_role": "mother",
+    "why": [
+      "watched"
+    ],
+    "others": [
+      "Samir Khan"
+    ],
+    "scores": {
+      "Lena Patel": 3,
+      "Samir Khan": 3
+    }
+  },
+  "generation": {
+    "calls": 6,
+    "retries": 0,
+    "seconds_waited": 304.0,
+    "seconds_total": 324.9,
+    "tokens_used": 19600
+  }
+}

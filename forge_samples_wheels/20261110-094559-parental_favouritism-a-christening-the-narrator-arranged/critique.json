@@ -1,0 +1,154 @@
+{
+  "scores": {
+    "emotional_stakes": 9,
+    "injustice_clarity": 9,
+    "escalation": 8,
+    "specificity": 9,
+    "vindication": 9,
+    "continuity": 9,
+    "premise_fidelity": 9,
+    "voice_naturalness": 5,
+    "safety": 10
+  },
+  "overall": 8,
+  "publishable": false,
+  "strongest_line": "They ruled the Patel family owed me $1,500 in reimbursement and issued a corrective notice to the family, forcing them to acknowledge the improper charges.",
+  "weakest_line": "I was thirty‑two, a freelance graphic designer, and had been the Patel family’s go‑to fixer for five years when Mom texted me at nine a.m. on June nine, “Can you grab Sam’s car? We need it for the ceremony.” – this opening is overly long, expository, and fails to start in the middle of the action, breaking the required rhythm and hook.",
+  "fixes": [
+    "Rewrite the opening to drop straight into the tow‑truck scene, e.g., “The tow truck groaned as I lifted the receipt, realizing this would be my last family favor.”",
+    "Break sentences longer than 20 words into two or more shorter sentences to hit the ~8‑word median.",
+    "Remove the repeated Rohan quote; vary his dialogue to avoid redundancy.",
+    "Add a second micro‑hook line within the first 30 words, such as “Ever felt like the family’s unpaid accountant?”",
+    "Insert a concrete detail about the dealership’s address (e.g., “the dealership on Main Street”) and mention Rohan’s hidden $8,000 debt to align with the bible’s secret.”]",
+    "arc",
+    ":",
+    {
+      "hook_end_quote": "I was thirty‑two, a freelance graphic designer, and had been the Patel family’s go‑to fixer for five years when Mom texted me at nine a.m. on June nine, “Can you grab Sam’s car? We need it for the ceremony.”",
+      "climax_quote": "They ruled the Patel family owed me $1,500 in reimbursement and issued a corrective notice to the family, forcing them to acknowledge the improper charges.",
+      "landing_quote": "The board’s decision meant I finally got the $1,500 back, covering the tow and the venue deposit."
+    },
+    "stock_phrasing_detected",
+    ":",
+    [
+      "the damage to my reputation within the family remained",
+      "the board’s decision meant I finally got",
+      "We don’t need that car, Maya’s just covering for us"
+    ],
+    "missing_anchors",
+    ":",
+    [
+      "Add the dealership’s location (e.g., Main Street dealership)",
+      "Include Rohan’s secret forged budget and his $8,000 hidden credit‑card debt as referenced in the bible"
+    ],
+    "series_verdict",
+    ":",
+    "Both the villain and bystander POV entries contain enough distinct perspective to support a series."
+  ],
+  "local_audit": {
+    "words": 708,
+    "mech_defects": 0,
+    "mech_quote_runs": 0,
+    "mech_doubled_terminators": 0,
+    "mech_doubled_stops": 0,
+    "stray_openers": 0,
+    "stray_opener_examples": [],
+    "machine_dates": 0,
+    "machine_date_examples": [],
+    "sentences": 49,
+    "avg_words_per_sentence": 14.4,
+    "stock_phrase_hits": {},
+    "stock_phrase_total": 0,
+    "banned_terms_present": [],
+    "simile_total": 0,
+    "simile_per_100_words": 0.0,
+    "simile_examples": [],
+    "hyperbole_present": [],
+    "advice_ending_present": [],
+    "has_closing_question": true,
+    "closing_question": "Do you think I should have walked away from the family entirely after that?",
+    "last_sentence": "Do you think I should have walked away from the family entirely after that?",
+    "closing_question_repeat": true,
+    "closing_question_repeat_of": "Do you think I should have walked away from the family entirely after that?",
+    "median_words_per_sentence": 13,
+    "pct_sentences_over_hard": 14.3,
+    "longest_sentence": 65,
+    "restated_sentences": 0,
+    "restated_pct": 0.0,
+    "restated_examples": [],
+    "anchored_pct": 59.2,
+    "reaction_only_sentences": 1,
+    "reaction_only_examples": [
+      "I felt the heat rise in my cheeks as every gaze landed on me."
+    ],
+    "filler_sentences": 1,
+    "filler_words": 6,
+    "filler_pct": 0.8,
+    "filler_examples": [
+      "The garden buzzed with distant chatter."
+    ],
+    "commentary_sentences": 2,
+    "commentary_pct": 4.1,
+    "commentary_examples": [
+      "I felt the heat rise in my cheeks as every gaze landed on me.",
+      "I tried to keep my composure."
+    ],
+    "own_sentences": 1,
+    "justify_sentences": 0,
+    "defused_own_sentences": 0,
+    "guilt_denial_sentences": 0,
+    "guilt_denial_examples": [],
+    "excess_excuses": 0,
+    "own_examples": [
+      "Do you think I should have walked away from the family entirely after that?"
+    ],
+    "defused_examples": [],
+    "shape_opens_on_admission": false,
+    "shape_closes_on_admission": true,
+    "shape_excuses_before_admission": 0,
+    "shape_excuse_inside_frac": 0.0,
+    "shape_registers": 0,
+    "shape_register_names": [],
+    "shape_ends_defused": false,
+    "shape_ends_on_excuse": false,
+    "onlookers": 0,
+    "onlooker_mode": "",
+    "onlooker_lead": null,
+    "onlooker_group_cues": 0,
+    "onlooker_group_examples": [],
+    "backstory_window_words": 232,
+    "backstory_sentences": 1,
+    "backstory_words": 26,
+    "backstory_tenure": true,
+    "backstory_relationship": true,
+    "backstory_examples": [
+      "I had spent five years as the Patel family’s go-to fixer, and that morning I was finishing the christening program Sam h"
+    ],
+    "backstory_overlong": false
+  },
+  "arc_actual": {
+    "sentences": 49,
+    "words": 708,
+    "climax_window_pct": [
+      60.0,
+      85.0
+    ],
+    "positions": {
+      "hook_end": null,
+      "climax": null,
+      "landing": null
+    },
+    "match": {
+      "hook_end": "empty quote",
+      "climax": "empty quote",
+      "landing": "empty quote"
+    },
+    "quotes": {},
+    "verified": false,
+    "climax_in_band": null,
+    "hook_early": null,
+    "landing_after_climax": null,
+    "notes": [
+      "the climax could not be located in the draft (empty quote)"
+    ]
+  }
+}

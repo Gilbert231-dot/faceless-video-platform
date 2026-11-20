@@ -1,0 +1,67 @@
+{
+  "family_title": "The Unpaid Keeper",
+  "archetype": "Parental favouritism",
+  "premise_summary": "Maya returns from the city to run her brother's christening, gets a work call to fetch the favoured sibling's car, and ends up shouldering the cost while the brother‑in‑law shifts blame onto her.",
+  "narrator": {
+    "name": "Maya Patel",
+    "age": 32,
+    "job": "freelance graphic designer",
+    "one_line_situation": "Came home to organize a christening and keep the Patel family financially afloat"
+  },
+  "villain": {
+    "name": "Rohan Patel",
+    "relationship": "brother‑in‑law (married to Maya's sister Leena)",
+    "motive_that_makes_sense": "Wants to preserve his image as helpful while avoiding any personal expense",
+    "what_they_want": "To make Maya the permanent family bank and dodge responsibility for the car"
+  },
+  "side_characters": [
+    {
+      "name": "Grandma Asha Patel",
+      "role": "matriarch",
+      "what_they_saw": "Saw Maya being berated in front of the whole family at the christening"
+    },
+    {
+      "name": "Uncle Vikram Shah",
+      "role": "family friend and accountant",
+      "what_they_saw": "Witnessed Rohan insisting the car was Sam's and later signing the complaint to the homeowners association"
+    }
+  ],
+  "setting": "Riverside suburb, June 2024, family home and local dealership",
+  "backstory": {
+    "narrator_before": "For five years Maya has been the go‑to fixer: paying bills, booking venues, and covering unexpected costs for the Patel clan",
+    "relation": "Leena, her sister, has been the family’s golden child for 15 years, always excused and praised",
+    "stake": "If Maya stops paying, she risks losing her freelance clients’ trust and her parents’ financial support",
+    "last_normal_day": "She spent the morning finalising the christening program and ordering a custom cake from the bakery"
+  },
+  "the_injustice": "When the family needed Sam’s 2015 Honda Civic for the christening procession, Maya got a work call asking her to collect it. Rohan argued the car was Sam’s responsibility, but the parents dismissed him and ordered Maya to pay the tow and repair fee. She arrived, covered the $1,200 bill, and drove it back, only to be publicly scolded for ‘wasting family money’ while Sam was praised for ‘helping out.’",
+  "escalation_ladder": [
+    "Parents ask Maya to borrow $300 for a last‑minute venue deposit",
+    "Maya pays the $300 from her savings and the car’s $1,200 tow fee",
+    "Rohan publicly blames Maya for the entire expense during the christening planning meeting",
+    "Parents announce at the christening that Maya will no longer be the family’s financial point of contact",
+    "Rohan files a formal complaint to the Riverside Homeowners Association claiming Maya misused family funds, triggering an official investigation"
+  ],
+  "powerlessness_beat": "During the christening, with cousins, aunts, and neighbours watching, Mom announced, ‘Maya has always been the one who pays. It’s time she stops being our bank.’ The room fell silent, eyes on Maya as she stood frozen, her cheeks burning, while Rohan smirked and whispered to Leena that the family would be ‘better off without her.’",
+  "evidence": [
+    "Bank transfer receipt #8421 dated 06/10/2024 for $1,200 tow payment",
+    "Text thread from Mom (06/09/2024 14:22) requesting Maya pick up the car",
+    "Signed family budget spreadsheet showing Maya’s contributions (Jan–May 2024)",
+    "Grandma Asha’s written statement confirming the public reprimand",
+    "Copy of the homeowners association complaint filed by Rohan (06/15/2024)"
+  ],
+  "vindication": "Maya presented the receipts and messages to the Riverside Consumer Affairs Board. The board ruled the family owed her $1,500 reimbursement and issued a corrective notice to the Patel family. Simultaneously, the homeowners association stripped Rohan of his Treasurer position and logged a permanent reprimand on his public record, preventing him from holding any fiduciary role in the community again.",
+  "anchors": [
+    "Christening date: 12 June 2024",
+    "Car model: 2015 Honda Civic, VIN 1HGCM82633A004352",
+    "Tow fee: $1,200 (receipt #8421)",
+    "Text from Mom 09:22 June 9: ‘Can you grab Sam’s car? We need it for the ceremony’",
+    "Rohan’s remark at the meeting: ‘We don’t need that car, Maya’s just covering for us’",
+    "Grandma Asha’s whispered comment: ‘She’s always the one who fixes everything’",
+    "Homeowners Association reprimand ID: HOA‑2024‑R-019"
+  ],
+  "villains_secret": "Rohan had secretly forged the family budget to hide his own $8,000 credit‑card debt, hoping the blame would stay on Maya",
+  "series_hooks": [
+    "Grandma Asha’s POV: how she rationalised defending Maya while protecting the family’s reputation",
+    "Sam Patel’s POV: his shock when he’s forced to explain the car arrangement and the fallout with Rohan"
+  ]
+}

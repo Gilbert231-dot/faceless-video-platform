@@ -1,0 +1,1101 @@
+{
+  "schema": 1,
+  "archetype": "corporate_injustice",
+  "premise": {
+    "archetype": "corporate_injustice",
+    "world": "a solicitor's office above a bank",
+    "narrator_role": "a manager on a handshake and a rolling contract",
+    "villain": "the managing director's nephew",
+    "injustice": "blamed for a delivery the driver logged under someone else's name",
+    "stakes": "the promise of the shop when the owner retired",
+    "vindication": "a former apprentice who now runs a depot and has one vacancy"
+  },
+  "model": "openai/gpt-oss-120b",
+  "povs": [
+    "bystander"
+  ],
+  "titles": false,
+  "rhythm": true,
+  "arc": true,
+  "seed": null,
+  "style_card": true,
+  "expected": [
+    "bible",
+    "origin",
+    "bystander",
+    "critic"
+  ],
+  "done": [
+    "bible",
+    "origin:draft",
+    "origin:length",
+    "origin:rhythm",
+    "origin:repair",
+    "origin:arc",
+    "origin",
+    "villain:draft",
+    "villain:length",
+    "villain:rhythm",
+    "villain:repair",
+    "villain:padding",
+    "villain",
+    "titles",
+    "critic",
+    "bystander:draft",
+    "bystander:length",
+    "bystander:rhythm",
+    "bystander:repair",
+    "bystander"
+  ],
+  "manifest": {
+    "archetype": "corporate_injustice",
+    "archetype_label": "Corporate injustice -> vindicated exit",
+    "premise": {
+      "archetype": "corporate_injustice",
+      "world": "a solicitor's office above a bank",
+      "narrator_role": "a manager on a handshake and a rolling contract",
+      "villain": "the managing director's nephew",
+      "injustice": "blamed for a delivery the driver logged under someone else's name",
+      "stakes": "the promise of the shop when the owner retired",
+      "vindication": "a former apprentice who now runs a depot and has one vacancy"
+    },
+    "premise_summary": "Corporate injustice -> vindicated exit — a manager on a handshake and a rolling contract at a solicitor's office above a bank, up against the managing director's nephew: blamed for a delivery the driver logged under someone else's name (at stake: the promise of the shop when the owner retired; won by a former apprentice who now runs a depot and has one vacancy).",
+    "model": "openai/gpt-oss-120b",
+    "style_card": true,
+    "created_at": "2026-11-09T03:31:50+00:00",
+    "out_dir": "D:\\Desktop\\faceless_project\\faceless-video-platform\\forge_samples_wheels\\20261109-033150-corporate_injustice-a-solicitor-s-office-above-a-bank",
+    "files": {
+      "bible.json": "bible.json",
+      "origin.md": "origin.md",
+      "villain_pov.md": "villain_pov.md",
+      "titles.json": "titles.json",
+      "critique.json": "critique.json",
+      "bystander_pov.md": "bystander_pov.md"
+    },
+    "rhythm": {
+      "origin": {
+        "applied": true,
+        "stage": "model rewrite",
+        "attempts": 1,
+        "before": {
+          "sentences": 47,
+          "median": 15,
+          "pct_over_hard": 21.3,
+          "longest": 31,
+          "words": 724
+        },
+        "after": {
+          "sentences": 60,
+          "median": 11.0,
+          "pct_over_hard": 6.7,
+          "longest": 25,
+          "words": 711
+        },
+        "landing": {
+          "restored": false,
+          "question": "",
+          "reason": "the rewrite kept its landing"
+        }
+      },
+      "villain_pov": {
+        "applied": true,
+        "stage": "split only — rewrite rejected",
+        "reason": "rewrite did not shorten any run-on",
+        "split_count": 12,
+        "before": {
+          "sentences": 47,
+          "median": 14,
+          "pct_over_hard": 21.3,
+          "longest": 30,
+          "words": 714
+        },
+        "after": {
+          "sentences": 59,
+          "median": 11,
+          "pct_over_hard": 8.5,
+          "longest": 26,
+          "words": 714
+        },
+        "rejected_candidate": {
+          "sentences": 59,
+          "median": 11,
+          "pct_over_hard": 8.5,
+          "longest": 26,
+          "words": 714
+        }
+      },
+      "bystander_pov": {
+        "applied": true,
+        "stage": "split only — rewrite rejected",
+        "reason": "rewrite left the median at 16.0 (needs under 11)",
+        "split_count": 6,
+        "before": {
+          "sentences": 52,
+          "median": 17.5,
+          "pct_over_hard": 28.8,
+          "longest": 29,
+          "words": 894
+        },
+        "after": {
+          "sentences": 58,
+          "median": 16.0,
+          "pct_over_hard": 22.4,
+          "longest": 29,
+          "words": 894
+        },
+        "rejected_candidate": {
+          "sentences": 58,
+          "median": 16.0,
+          "pct_over_hard": 22.4,
+          "longest": 29,
+          "words": 894
+        }
+      }
+    },
+    "repair": {
+      "origin": {
+        "applied": true,
+        "violations_before": 4,
+        "issues": [
+          "1 comparison(s) present: like a. Say what each thing WAS instead.",
+          "1 sentence(s) only report a feeling: I stared at the crisp paper, thinking about my aging mother’s medication bills.. Attach each one to an action.",
+          "1 sentence(s) restate something the viewer already has: My mother’s medication is paid, my brother’s tuition is on track.. Cut or replace them.",
+          "The account opens with no back story: its first sentences never says how long that goes back. Ground the listener in the life that was already running - 2-4 sentences from what this text already establishes - and let the first wrong arrive inside them."
+        ],
+        "violations_after": 2,
+        "fixed": 2,
+        "landing": {
+          "restored": false,
+          "question": "",
+          "reason": "the rewrite kept its landing"
+        }
+      },
+      "villain_pov": {
+        "applied": false,
+        "violations_before": 4,
+        "issues": [
+          "1 comparison(s) present: felt like. Say what each thing WAS instead.",
+          "2 sentence(s) only report a feeling: I knew the note would look convincing because the HR file was locked behind a password I could access as the nephew of the managing director.; I felt she’d gotten away with cutting corners before.. Attach each one to an action.",
+          "1 sentence(s) restate something the viewer already has: I sabotaged the delivery log and blamed Maya.. Cut or replace them."
+        ],
+        "violations_after": 2,
+        "reason": "rewrite dropped ['jenna']",
+        "landing": {
+          "salvaged": false,
+          "question": "",
+          "reason": "this account does not have to land on a question"
+        }
+      },
+      "bystander_pov": {
+        "applied": true,
+        "violations_before": 4,
+        "issues": [
+          "1 comparison(s) present: felt like. Say what each thing WAS instead.",
+          "1 sentence(s) only report a feeling: I felt a knot form in my stomach.. Attach each one to an action.",
+          "1 sentence(s) restate something the viewer already has: Do you think we should have spoken up when we saw the note being placed on the desk?. Cut or replace them.",
+          "22% of sentences run past 20 words. Split them at their clause joints."
+        ],
+        "violations_after": 2,
+        "fixed": 2,
+        "landing": {
+          "restored": true,
+          "question": "Do you think we should have spoken up when we saw the note being placed on the desk?"
+        }
+      }
+    },
+    "bible_cast_check": {
+      "assigned_villain": "the managing director's nephew",
+      "off_premise": [],
+      "corrected": true
+    },
+    "length_guard": {
+      "applied": true,
+      "before": 792,
+      "after": 724,
+      "band": [
+        690,
+        753
+      ],
+      "minutes": "2:53",
+      "landing": {
+        "restored": false,
+        "question": "",
+        "reason": "the rewrite kept its landing"
+      },
+      "attempts": 1,
+      "tried": [
+        {
+          "words": 724,
+          "reason": null
+        }
+      ],
+      "short_by": 0,
+      "over_by": 0,
+      "in_contract": true,
+      "failed": false
+    },
+    "arc_check": {
+      "applied": true,
+      "before_words": 715,
+      "after_words": 690,
+      "locate_calls": 1,
+      "repair_calls": 1,
+      "locate": {
+        "arc": {
+          "sentences": 61,
+          "words": 715,
+          "climax_window_pct": [
+            60.0,
+            85.0
+          ],
+          "positions": {
+            "hook_end": 21.3,
+            "climax": 68.1,
+            "landing": 71.7
+          },
+          "match": {
+            "hook_end": "exact",
+            "climax": "exact",
+            "landing": "exact"
+          },
+          "quotes": {
+            "hook_end_quote": "He demanded an immediate response.",
+            "climax_quote": "I presented the evidence during my exit interview.",
+            "landing_quote": "The policy clearly required a sixty‑day notice before terminating a rolling contract."
+          },
+          "verified": true,
+          "climax_in_band": true,
+          "hook_early": false,
+          "landing_after_climax": true,
+          "notes": [
+            "the setup runs past 20% of the story"
+          ]
+        },
+        "turn_pct": 68.1,
+        "humiliation_pct": 53.84615384615385,
+        "quotes": {
+          "setup_end": "He demanded an immediate response.",
+          "public_beat": "I gathered a single box of personal items while the heat of a hundred strangers watched my stunned face.",
+          "turn": "I presented the evidence during my exit interview.",
+          "landing": "The policy clearly required a sixty‑day notice before terminating a rolling contract."
+        }
+      },
+      "strategy": "cut",
+      "removed": 2,
+      "removed_sentences": [
+        "I’d been the go‑to person for the shop lease renewal when they threw me under the bus.",
+        "The third‑floor office hummed with its usual clatter."
+      ],
+      "repair_chars": 2,
+      "after": {
+        "arc": {
+          "sentences": 59,
+          "words": 690,
+          "climax_window_pct": [
+            60.0,
+            85.0
+          ],
+          "positions": {
+            "hook_end": 18.4,
+            "climax": 67.0,
+            "landing": 70.7
+          },
+          "match": {
+            "hook_end": "exact",
+            "climax": "exact",
+            "landing": "exact"
+          },
+          "quotes": {
+            "hook_end_quote": "He demanded an immediate response.",
+            "climax_quote": "I presented the evidence during my exit interview.",
+            "landing_quote": "The policy clearly required a sixty‑day notice before terminating a rolling contract."
+          },
+          "verified": true,
+          "climax_in_band": true,
+          "hook_early": true,
+          "landing_after_climax": true,
+          "notes": []
+        },
+        "humiliation_pct": 52.17391304347826
+      },
+      "split_count": 0,
+      "reason": "peak moved into band",
+      "attempts": 1
+    },
+    "origin_audit": {
+      "words": 709,
+      "mech_defects": 0,
+      "mech_quote_runs": 0,
+      "mech_doubled_terminators": 0,
+      "mech_doubled_stops": 0,
+      "stray_openers": 0,
+      "stray_opener_examples": [],
+      "machine_dates": 0,
+      "machine_date_examples": [],
+      "sentences": 59,
+      "avg_words_per_sentence": 12.0,
+      "stock_phrase_hits": {},
+      "stock_phrase_total": 0,
+      "banned_terms_present": [],
+      "simile_total": 0,
+      "simile_per_100_words": 0.0,
+      "simile_examples": [],
+      "hyperbole_present": [],
+      "advice_ending_present": [],
+      "has_closing_question": true,
+      "closing_question": "Do you think I should keep the severance money knowing the firm’s record still tarnishes my name?",
+      "last_sentence": "Do you think I should keep the severance money knowing the firm’s record still tarnishes my name?",
+      "closing_question_repeat": true,
+      "closing_question_repeat_of": "Do you think I should keep the severance money knowing the firm’s record still tarnishes my name?",
+      "median_words_per_sentence": 11,
+      "pct_sentences_over_hard": 6.8,
+      "longest_sentence": 25,
+      "restated_sentences": 0,
+      "restated_pct": 0.0,
+      "restated_examples": [],
+      "anchored_pct": 45.8,
+      "reaction_only_sentences": 1,
+      "reaction_only_examples": [
+        "I stared at the crisp paper, thinking about my aging mother’s medication bills."
+      ],
+      "filler_sentences": 0,
+      "filler_words": 0,
+      "filler_pct": 0.0,
+      "filler_examples": [],
+      "commentary_sentences": 0,
+      "commentary_pct": 0.0,
+      "commentary_examples": [],
+      "own_sentences": 1,
+      "justify_sentences": 0,
+      "defused_own_sentences": 0,
+      "guilt_denial_sentences": 0,
+      "guilt_denial_examples": [],
+      "excess_excuses": 0,
+      "own_examples": [
+        "Twelve years of climbing the ranks there did not buy me one phone call before they decided it was my fault."
+      ],
+      "defused_examples": [],
+      "shape_opens_on_admission": true,
+      "shape_closes_on_admission": false,
+      "shape_excuses_before_admission": 0,
+      "shape_excuse_inside_frac": 0.0,
+      "shape_registers": 0,
+      "shape_register_names": [],
+      "shape_ends_defused": false,
+      "shape_ends_on_excuse": false,
+      "onlookers": 0,
+      "onlooker_mode": "",
+      "onlooker_lead": null,
+      "onlooker_group_cues": 0,
+      "onlooker_group_examples": [],
+      "backstory_window_words": 222,
+      "backstory_sentences": 1,
+      "backstory_words": 21,
+      "backstory_tenure": true,
+      "backstory_relationship": true,
+      "backstory_examples": [
+        "Twelve years of climbing the ranks there did not buy me one phone call before they decided it was my fault."
+      ],
+      "backstory_overlong": false
+    },
+    "length_guard_povs": {
+      "villain_pov": {
+        "applied": true,
+        "before": 839,
+        "after": 714,
+        "band": [
+          690,
+          753
+        ],
+        "minutes": "2:51",
+        "landing": {
+          "restored": false,
+          "question": "",
+          "reason": "this account does not have to land on a question"
+        },
+        "attempts": 1,
+        "tried": [
+          {
+            "words": 714,
+            "reason": null
+          }
+        ],
+        "short_by": 0,
+        "over_by": 0,
+        "in_contract": true,
+        "failed": false
+      },
+      "bystander_pov": {
+        "applied": false,
+        "before": 896,
+        "after": 896,
+        "band": [
+          690,
+          753
+        ],
+        "minutes": "3:34",
+        "reason": "still out of contract (866 words = 3:27, band 690-753)",
+        "filler_added": {
+          "sentences": [],
+          "count": 0,
+          "words": 0
+        },
+        "landing": {
+          "salvaged": false,
+          "question": "",
+          "reason": "the draft already lands on a question"
+        },
+        "attempts": 2,
+        "tried": [
+          {
+            "words": 896,
+            "reason": "still out of contract (891 words = 3:33, band 690-753)"
+          },
+          {
+            "words": 896,
+            "reason": "still out of contract (866 words = 3:27, band 690-753)"
+          }
+        ],
+        "short_by": 0,
+        "over_by": 143,
+        "in_contract": false,
+        "failed": true
+      }
+    },
+    "villain_padding": {
+      "at": "2026-11-09T03:43:05+00:00",
+      "before": {
+        "words": 714,
+        "sentences": 59,
+        "padding_sentences": 0,
+        "beats": {
+          "collapse_ok": false,
+          "last_ok": false,
+          "name_ok": true,
+          "ok": false
+        },
+        "problems": [
+          "the collapse starts at sentence 23, not by sentence 2",
+          "the last line is not the cost: it names no part of the permanent consequence; it re-admits the act instead of stating the cost"
+        ]
+      },
+      "dropped": [],
+      "applied": false,
+      "reason": "no sentence is padding",
+      "after": {
+        "words": 714,
+        "sentences": 59,
+        "padding_sentences": 0,
+        "beats": {
+          "collapse_ok": false,
+          "last_ok": false,
+          "name_ok": true,
+          "ok": false
+        },
+        "problems": [
+          "the collapse starts at sentence 23, not by sentence 2",
+          "the last line is not the cost: it names no part of the permanent consequence; it re-admits the act instead of stating the cost"
+        ]
+      }
+    },
+    "villain_audit": {
+      "words": 716,
+      "mech_defects": 0,
+      "mech_quote_runs": 0,
+      "mech_doubled_terminators": 0,
+      "mech_doubled_stops": 0,
+      "stray_openers": 0,
+      "stray_opener_examples": [],
+      "machine_dates": 0,
+      "machine_date_examples": [],
+      "sentences": 59,
+      "avg_words_per_sentence": 12.1,
+      "stock_phrase_hits": {},
+      "stock_phrase_total": 0,
+      "banned_terms_present": [],
+      "simile_total": 1,
+      "simile_per_100_words": 0.14,
+      "simile_examples": [
+        "felt like"
+      ],
+      "hyperbole_present": [],
+      "advice_ending_present": [],
+      "has_closing_question": false,
+      "closing_question": "",
+      "last_sentence": "I sabotaged the delivery log and blamed Maya.",
+      "closing_question_repeat": false,
+      "closing_question_repeat_of": "",
+      "median_words_per_sentence": 11,
+      "pct_sentences_over_hard": 8.5,
+      "longest_sentence": 26,
+      "restated_sentences": 1,
+      "restated_pct": 1.7,
+      "restated_examples": [
+        "I sabotaged the delivery log and blamed Maya."
+      ],
+      "anchored_pct": 44.1,
+      "reaction_only_sentences": 2,
+      "reaction_only_examples": [
+        "I knew the note would look convincing because the HR file was locked behind a password I could access as the nephew of the managing director.",
+        "I felt she’d gotten away with cutting corners before."
+      ],
+      "filler_sentences": 0,
+      "filler_words": 0,
+      "filler_pct": 0.0,
+      "filler_examples": [],
+      "commentary_sentences": 3,
+      "commentary_pct": 5.1,
+      "commentary_examples": [
+        "I assumed she’d accept the accusation and move on.",
+        "I felt she’d gotten away with cutting corners before.",
+        "I thought the firm needed a reminder of who really held the power."
+      ],
+      "own_sentences": 6,
+      "justify_sentences": 2,
+      "defused_own_sentences": 0,
+      "guilt_denial_sentences": 0,
+      "guilt_denial_examples": [],
+      "excess_excuses": 0,
+      "own_examples": [
+        "I sabotaged the delivery log and blamed Maya.",
+        "I printed it on HR letterhead, dated it June eleven, and added a signature that matched the style of the firm’s internal memos.",
+        "I believed the written warning would reinforce the message that we couldn’t tolerate “gross negligence.”"
+      ],
+      "defused_examples": [],
+      "shape_opens_on_admission": true,
+      "shape_closes_on_admission": true,
+      "shape_excuses_before_admission": 0,
+      "shape_excuse_inside_frac": 1.0,
+      "shape_registers": 2,
+      "shape_register_names": [
+        "high_road",
+        "they_earned_it"
+      ],
+      "shape_ends_defused": false,
+      "shape_ends_on_excuse": false,
+      "onlookers": 0,
+      "onlooker_mode": "",
+      "onlooker_lead": null,
+      "onlooker_group_cues": 0,
+      "onlooker_group_examples": [],
+      "backstory_window_words": 220,
+      "backstory_sentences": 1,
+      "backstory_words": 9,
+      "backstory_tenure": true,
+      "backstory_relationship": true,
+      "backstory_examples": [
+        "I had watched Maya handle the lease for months."
+      ],
+      "backstory_overlong": false
+    },
+    "villain_remorse": {
+      "shape_n": 59,
+      "shape_ends_defused": false,
+      "shape_ends_on_excuse": false,
+      "shape_opens_on_admission": true,
+      "shape_closes_on_admission": true,
+      "shape_excuses_before_admission": 0,
+      "shape_excuse_inside_frac": 1.0,
+      "shape_registers": 2,
+      "shape_register_names": [
+        "high_road",
+        "they_earned_it"
+      ],
+      "shape_own_positions": [
+        0,
+        15,
+        21,
+        46,
+        56,
+        58
+      ],
+      "own_sentences": 6,
+      "justify_sentences": 2,
+      "defused_own_sentences": 0,
+      "guilt_denial_sentences": 0,
+      "excess_excuses": 0,
+      "own_pct": 10.2,
+      "own_examples": [
+        "I sabotaged the delivery log and blamed Maya.",
+        "I printed it on HR letterhead, dated it June eleven, and added a signature that matched the style of the firm’s internal memos.",
+        "I believed the written warning would reinforce the message that we couldn’t tolerate “gross negligence.”"
+      ],
+      "defused_examples": [],
+      "guilt_denial_examples": []
+    },
+    "scrub": {
+      "bystander_pov.md": {}
+    },
+    "drift": {
+      "origin": {
+        "words": 709,
+        "questions": 1,
+        "questions_per_100": 0.14,
+        "question_target_per_100": 0.52,
+        "sentence_median": 11,
+        "sentence_target": 8,
+        "tense": "past",
+        "past_markers": 7,
+        "present_markers": 0,
+        "closing_question_required": true,
+        "closing_question": true,
+        "stock_phrases": 0,
+        "machine_dates": 0,
+        "flags": [
+          "questions are sparse (0.14 per 100 words against the card's 0.52)"
+        ],
+        "clean": false
+      },
+      "villain": {
+        "words": 715,
+        "questions": 0,
+        "questions_per_100": 0.0,
+        "question_target_per_100": 0.52,
+        "sentence_median": 12,
+        "sentence_target": 8,
+        "tense": "past",
+        "past_markers": 19,
+        "present_markers": 2,
+        "closing_question_required": false,
+        "closing_question": false,
+        "stock_phrases": 0,
+        "machine_dates": 0,
+        "flags": [
+          "questions are sparse (0.00 per 100 words against the card's 0.52)",
+          "sentence median 12 is 4 words from the card's 8"
+        ],
+        "clean": false
+      },
+      "bystander": {
+        "words": 896,
+        "questions": 1,
+        "questions_per_100": 0.11,
+        "question_target_per_100": 0.52,
+        "sentence_median": 9.5,
+        "sentence_target": 8,
+        "tense": "past",
+        "past_markers": 10,
+        "present_markers": 1,
+        "closing_question_required": true,
+        "closing_question": true,
+        "stock_phrases": 0,
+        "machine_dates": 0,
+        "flags": [
+          "questions are sparse (0.11 per 100 words against the card's 0.52)"
+        ],
+        "clean": false
+      }
+    },
+    "family_overlap": {
+      "applied": true,
+      "before": 53,
+      "after": 16,
+      "ok": false,
+      "pairs": {
+        "origin~villain_pov": 0,
+        "origin~bystander_pov": 16,
+        "villain_pov~bystander_pov": 0
+      },
+      "longest": {
+        "pair": "origin~bystander_pov",
+        "words": 11,
+        "run": "of one hundred twelve thousand five hundred dollars on July fifteen"
+      },
+      "runs": [
+        "a missing file you altered it",
+        "delivery log shows a missing file",
+        "ethan had signed the delivery log",
+        "five hundred dollars on july fifteen",
+        "hundred twelve thousand five hundred dollars",
+        "listed the alleged delivery mix up",
+        "log shows a missing file you",
+        "logged under his name the gps"
+      ],
+      "repaired": {
+        "bystander_pov": {
+          "before": 53,
+          "after": 16
+        }
+      }
+    },
+    "continuity": {
+      "applied": false,
+      "ok": true,
+      "before": 0,
+      "after": 0,
+      "passes": 2,
+      "disagreed": false,
+      "ownership_before": 0,
+      "ownership_after": 0,
+      "claims_before": 2,
+      "claims_after": 2,
+      "repaired": {},
+      "calls": 2,
+      "accounts": {
+        "villain_pov": {
+          "ok": true,
+          "contradictions": [],
+          "unverified": []
+        }
+      },
+      "missed": [],
+      "history": [
+        {
+          "round": 1,
+          "before": 0,
+          "after": 0,
+          "own_before": 0,
+          "own_after": 0,
+          "claim_before": 2,
+          "claim_after": 2,
+          "applied": false
+        }
+      ],
+      "candidates": {}
+    },
+    "length_contract": {
+      "accounts": {
+        "origin": {
+          "words": 709,
+          "band": [
+            690,
+            753
+          ],
+          "short_by": 0,
+          "over_by": 0,
+          "ok": true
+        },
+        "villain_pov": {
+          "words": 715,
+          "band": [
+            690,
+            753
+          ],
+          "short_by": 0,
+          "over_by": 0,
+          "ok": true
+        },
+        "bystander_pov": {
+          "words": 896,
+          "band": [
+            690,
+            753
+          ],
+          "short_by": 0,
+          "over_by": 143,
+          "ok": false
+        }
+      },
+      "ok": false,
+      "missed": [
+        "bystander_pov"
+      ]
+    },
+    "filler": {
+      "accounts": {
+        "origin": {
+          "filler_words": 0,
+          "filler_sentences": 0,
+          "pct": 0.0,
+          "examples": [],
+          "ok": true
+        },
+        "villain_pov": {
+          "filler_words": 0,
+          "filler_sentences": 0,
+          "pct": 0.0,
+          "examples": [],
+          "ok": true
+        },
+        "bystander_pov": {
+          "filler_words": 0,
+          "filler_sentences": 0,
+          "pct": 0.0,
+          "examples": [],
+          "ok": true
+        }
+      },
+      "ok": true,
+      "missed": [],
+      "limit_pct": 6.0
+    },
+    "commentary": {
+      "accounts": {
+        "origin": {
+          "sentences": 0,
+          "pct": 0.0,
+          "examples": [],
+          "ok": true
+        },
+        "villain_pov": {
+          "sentences": 3,
+          "pct": 5.3,
+          "examples": [
+            "I assumed she’d accept the accusation and move on.",
+            "I felt she’d gotten away with cutting corners before.",
+            "I thought the firm needed a reminder of who really held the power."
+          ],
+          "ok": true
+        },
+        "bystander_pov": {
+          "sentences": 2,
+          "pct": 2.5,
+          "examples": [
+            "We both knew the lease renewal was the firm’s biggest revenue promise for the next quarter.",
+            "I hear the hum of the projector and think about the moment we all stayed quiet."
+          ],
+          "ok": true
+        }
+      },
+      "ok": true,
+      "missed": [],
+      "limit_pct": 15.0
+    },
+    "titles": {
+      "final": {
+        "origin": "I was blamed for a fabricated delivery note and fired",
+        "villain": "I forged the delivery log to cover my personal use of the company van"
+      },
+      "audit": {
+        "origin": {
+          "title": "I was blamed for a fabricated delivery note and fired",
+          "chars": 53,
+          "words": 10,
+          "hook_hits": [],
+          "bracket_tag": "",
+          "label_hit": "",
+          "first_person": true,
+          "spoiler_hits": [],
+          "issues": [],
+          "ok": true
+        },
+        "villain": {
+          "title": "I forged the delivery log to cover my personal use of the company van",
+          "chars": 69,
+          "words": 14,
+          "hook_hits": [],
+          "bracket_tag": "",
+          "label_hit": "",
+          "first_person": true,
+          "admission": true,
+          "excuse": true,
+          "act_open": true,
+          "admission_first": true,
+          "denial_hits": [],
+          "issues": [],
+          "ok": true
+        },
+        "accounts": 2,
+        "violations": 0,
+        "ok": true
+      },
+      "pass": {
+        "applied": false,
+        "violations_before": 0,
+        "issues": [],
+        "reason": "audit clean - no repair needed"
+      }
+    },
+    "arc": {
+      "sentences": 59,
+      "words": 709,
+      "climax_window_pct": [
+        60.0,
+        85.0
+      ],
+      "positions": {
+        "hook_end": 53.7,
+        "climax": 67.8,
+        "landing": 78.3
+      },
+      "match": {
+        "hook_end": "exact",
+        "climax": "exact",
+        "landing": "exact"
+      },
+      "quotes": {
+        "hook_end_quote": "I gathered a single box of personal items while the heat of a hundred strangers watched my stunned face.",
+        "climax_quote": "I presented the evidence during my exit interview.",
+        "landing_quote": "Two weeks later, Marco Silva, the apprentice I’d mentored who now owned Harbor Depot, called."
+      },
+      "verified": true,
+      "climax_in_band": true,
+      "hook_early": false,
+      "landing_after_climax": true,
+      "notes": [
+        "the setup runs past 20% of the story"
+      ]
+    },
+    "overall": 8,
+    "publishable": false,
+    "publishable_blocked_by": [
+      "family_overlap",
+      "length_contract"
+    ],
+    "bible": {
+      "family_title": "Handshake to Severance: The Nephew's Fallout",
+      "archetype": "Corporate injustice -> vindicated exit",
+      "premise_summary": "A manager on a handshake rolling contract at a solicitor's office above a bank is scapegoated by the managing director's nephew for a mis‑logged delivery, risking the promised shop handover.",
+      "narrator": {
+        "name": "Maya Liu",
+        "age": 38,
+        "job": "Operations Manager at Harbor Legal Services",
+        "one_line_situation": "I was the go‑to person for the shop lease renewal when they threw me under the bus."
+      },
+      "villain": {
+        "name": "Ethan Morales",
+        "relationship": "nephew of Managing Director Victor Morales",
+        "motive_that_makes_sense": "protect family reputation and secure his own promotion",
+        "what_they_want": "to be seen as decisive leader and claim the upcoming shop acquisition"
+      },
+      "side_characters": [
+        {
+          "name": "Carlos Diaz",
+          "role": "Senior Partner who signed the rolling contract",
+          "what_they_saw": "the meeting where the delivery mix‑up was blamed on Maya"
+        },
+        {
+          "name": "Jenna Lee",
+          "role": "Junior associate who stayed quiet",
+          "what_they_saw": "Maya being escorted out of the conference room"
+        }
+      ],
+      "setting": "Downtown Harbor City, 2024 – solicitor's office on the third floor above Harbor Bank",
+      "backstory": {
+        "narrator_before": "Maya had been the operations backbone for five years, coordinating client files and the pending shop lease; she supported her aging mother and funded her brother's tuition",
+        "relation": "Ethan Morales, nephew of the firm's Managing Director, had been Maya's indirect supervisor for two years since the firm merged with his uncle’s company",
+        "stake": "If the shop lease fell through, the retiring owner would lose the promised buyer and Maya’s team would lose a key revenue stream",
+        "last_normal_day": "On June 10, Maya spent the morning reviewing the final lease documents while sipping her usual flat white at the office kitchen"
+      },
+      "the_injustice": "During a routine audit, Ethan claimed the delivery of legal documents to the retiring shop owner was logged under the wrong driver, alleging Maya had altered the record to hide a missing file. He presented a fabricated note and demanded immediate action, despite Maya having no authority over courier logs.",
+      "escalation_ladder": [
+        "Accused of falsifying the delivery log and given a verbal warning",
+        "Issued a written warning for \"gross negligence\" in client handling",
+        "Demoted to administrative clerk with a 30% salary cut",
+        "Formally terminated on July 2, 2024 citing breach of trust",
+        "Negative reference entered into the firm's internal HR system, flagged for future employers"
+      ],
+      "powerlessness_beat": "At the quarterly all‑hands meeting of 120 staff, Ethan stood up, announced Maya had betrayed the firm by tampering with delivery records, and ordered her to collect her belongings. Security escorted her out while the room watched, and the live‑stream captured her stunned face for the entire firm.",
+      "evidence": [
+        "Email from courier driver confirming the original delivery logged under his name (June 12, 2024)",
+        "GPS timestamp data showing the vehicle route matched the driver’s schedule",
+        "Signed receipt from the shop owner approving the handover",
+        "Witness statement from Senior Partner Carlos Diaz recalling Maya’s innocence",
+        "Company HR policy stating a rolling contract requires 60‑day notice before termination"
+      ],
+      "vindication": "Maya leveraged the collected evidence during her exit interview, securing a severance package equal to 18 months' salary and a clean release. Shortly after, her former apprentice Marco Silva, now owner of Harbor Depot, offered her a logistics director role paying 25% more, effectively turning the loss into a career upgrade.",
+      "anchors": [
+        "June 12, 2024 – delivery logged under driver’s ID #4521",
+        "Driver’s email timestamp 09:14 AM confirming correct log",
+        "Severance package amount $112,500 paid on July 15, 2024",
+        "HR termination notice dated July 3, 2024",
+        "Quote: \"I never signed that form,\" Maya whispered to Carlos"
+      ],
+      "villains_secret": "Ethan knew he had personally signed the delivery log under the driver’s name to cover up his unauthorized use of the company van for a personal move, and he blamed Maya to deflect suspicion.",
+      "series_hooks": [
+        "Carlos Diaz’s POV: reflecting on signing the rolling contract and confronting the fallout when the HR board reviews his decision",
+        "Marco Silva’s POV: hiring Maya, discovering Ethan’s sabotage, and filing a formal complaint that leads to Ethan’s professional ban",
+        "Jenna Lee’s POV: living with the guilt of staying silent, later testifying before the firm's ethics committee and exposing the nepotistic pressure"
+      ]
+    },
+    "closing_questions": {
+      "origin": "Do you think I should keep the severance money knowing the firm’s record still tarnishes my name?",
+      "bystander": "Do you think we should have spoken up when we saw the note being placed on the desk?"
+    },
+    "resumed_at": "2026-11-19T02:47:43+00:00",
+    "bystander_audit": {
+      "words": 896,
+      "mech_defects": 0,
+      "mech_quote_runs": 0,
+      "mech_doubled_terminators": 0,
+      "mech_doubled_stops": 0,
+      "stray_openers": 0,
+      "stray_opener_examples": [],
+      "machine_dates": 0,
+      "machine_date_examples": [],
+      "sentences": 80,
+      "avg_words_per_sentence": 11.2,
+      "stock_phrase_hits": {},
+      "stock_phrase_total": 0,
+      "banned_terms_present": [],
+      "simile_total": 0,
+      "simile_per_100_words": 0.0,
+      "simile_examples": [],
+      "hyperbole_present": [],
+      "advice_ending_present": [],
+      "has_closing_question": true,
+      "closing_question": "Do you think we should have spoken up when we saw the note being placed on the desk?",
+      "last_sentence": "Do you think we should have spoken up when we saw the note being placed on the desk?",
+      "closing_question_repeat": false,
+      "closing_question_repeat_of": "",
+      "median_words_per_sentence": 9.5,
+      "pct_sentences_over_hard": 5.0,
+      "longest_sentence": 27,
+      "restated_sentences": 3,
+      "restated_pct": 3.8,
+      "restated_examples": [
+        "The lease renewal fell through a week later.",
+        "I sent the driver’s email, the GPS log, and my own written statement.",
+        "Do you think we should have spoken up when we saw the note being placed on the desk?"
+      ],
+      "anchored_pct": 38.8,
+      "reaction_only_sentences": 0,
+      "reaction_only_examples": [],
+      "filler_sentences": 0,
+      "filler_words": 0,
+      "filler_pct": 0.0,
+      "filler_examples": [],
+      "commentary_sentences": 2,
+      "commentary_pct": 2.5,
+      "commentary_examples": [
+        "We both knew the lease renewal was the firm’s biggest revenue promise for the next quarter.",
+        "I hear the hum of the projector and think about the moment we all stayed quiet."
+      ],
+      "own_sentences": 0,
+      "justify_sentences": 0,
+      "defused_own_sentences": 0,
+      "guilt_denial_sentences": 0,
+      "guilt_denial_examples": [],
+      "excess_excuses": 0,
+      "own_examples": [],
+      "defused_examples": [],
+      "shape_opens_on_admission": false,
+      "shape_closes_on_admission": false,
+      "shape_excuses_before_admission": 0,
+      "shape_excuse_inside_frac": 0.0,
+      "shape_registers": 0,
+      "shape_register_names": [],
+      "shape_ends_defused": false,
+      "shape_ends_on_excuse": false,
+      "onlookers": 2,
+      "onlooker_mode": "group",
+      "onlooker_lead": "Carlos Diaz",
+      "onlooker_group_cues": 3,
+      "onlooker_group_examples": [
+        "the rest of us",
+        "none of us",
+        "we heard"
+      ],
+      "backstory_window_words": 228,
+      "backstory_sentences": 0,
+      "backstory_words": 0,
+      "backstory_tenure": false,
+      "backstory_relationship": true,
+      "backstory_examples": [],
+      "backstory_overlong": false
+    },
+    "bystander_scene": {
+      "onlookers": 2,
+      "lead": "Carlos Diaz",
+      "lead_role": "Senior Partner who signed the rolling contract",
+      "why": [],
+      "others": [
+        "Jenna Lee"
+      ],
+      "scores": {
+        "Carlos Diaz": 0,
+        "Jenna Lee": 0
+      }
+    }
+  }
+}

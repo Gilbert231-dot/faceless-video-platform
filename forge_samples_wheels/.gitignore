@@ -1,0 +1,5 @@
+# Local hand-backup copies. These families are in git now, so the undo lives in
+# the history; the .before-* snapshots and the pre-fix folder stay out of it.
+_pre_fix/
+*.before-*
+*.prescrub

@@ -1,0 +1,145 @@
+{
+  "scores": {
+    "emotional_stakes": 8,
+    "injustice_clarity": 8,
+    "escalation": 8,
+    "specificity": 9,
+    "vindication": 8,
+    "continuity": 9,
+    "premise_fidelity": 9,
+    "voice_naturalness": 7,
+    "safety": 10
+  },
+  "overall": 8,
+  "publishable": true,
+  "strongest_line": "Management restored my overtime, issued a written apology, and updated my employee file to clear the accusation.",
+  "weakest_line": "The email notification pinged on my screen. Its subject line was a warning flag. - This line is vague, adds no concrete detail, and disrupts the story's rhythm.",
+  "fixes": [
+    "Replace the weak email line with the actual subject line and date of Jade's complaint email (e.g., “Subject: Overtime Adjustment – 03/12/2024”).",
+    "Add an early hook question after the opening sentence, such as “Ever been blamed for something you didn’t do?”",
+    "Split the long sentence that lists all evidence into shorter sentences to keep median length around 8 words.",
+    "Insert a second micro‑hook line before the escalation, e.g., “The whole lobby fell silent as Jade pointed at me.”",
+    "Remove redundant repetition of badge‑log details in the later paragraph."
+  ],
+  "arc": {
+    "hook_end_quote": "She grabbed the microphone at the service desk, eyes blazing.",
+    "climax_quote": "Management restored my overtime, issued a written apology, and updated my employee file to clear the accusation.",
+    "landing_quote": "I keep the badge swipe log on my phone and the delivery receipt in my email."
+  },
+  "stock_phrasing_detected": [
+    "My cheeks burned as the entire floor watched."
+  ],
+  "missing_anchors": [
+    "Exact date of the internal audit (e.g., March 20, 2024).",
+    "Name and title of the HR representative who received the evidence.",
+    "Exact subject line of Jade’s formal complaint email.",
+    "Exact start time of the staff meeting where overtime was revoked."
+  ],
+  "series_verdict": "The side characters' POV entries provide clear hooks for a continuation series.",
+  "local_audit": {
+    "words": 727,
+    "mech_defects": 0,
+    "mech_quote_runs": 0,
+    "mech_doubled_terminators": 0,
+    "mech_doubled_stops": 0,
+    "stray_openers": 0,
+    "stray_opener_examples": [],
+    "machine_dates": 0,
+    "machine_date_examples": [],
+    "sentences": 63,
+    "avg_words_per_sentence": 11.5,
+    "stock_phrase_hits": {},
+    "stock_phrase_total": 0,
+    "banned_terms_present": [],
+    "simile_total": 0,
+    "simile_per_100_words": 0.0,
+    "simile_examples": [],
+    "hyperbole_present": [],
+    "advice_ending_present": [],
+    "has_closing_question": true,
+    "closing_question": "Did I handle the fallout the right way, or should I have walked away from the hotel entirely?",
+    "last_sentence": "Did I handle the fallout the right way, or should I have walked away from the hotel entirely?",
+    "closing_question_repeat": true,
+    "closing_question_repeat_of": "Did I handle the fallout the right way, or should I have walked away from the hotel entirely?",
+    "median_words_per_sentence": 10,
+    "pct_sentences_over_hard": 4.8,
+    "longest_sentence": 28,
+    "restated_sentences": 2,
+    "restated_pct": 3.2,
+    "restated_examples": [
+      "Jade cut me off.",
+      "I keep the badge swipe log on my phone and the delivery receipt in my email."
+    ],
+    "anchored_pct": 23.8,
+    "reaction_only_sentences": 0,
+    "reaction_only_examples": [],
+    "filler_sentences": 0,
+    "filler_words": 0,
+    "filler_pct": 0.0,
+    "filler_examples": [],
+    "commentary_sentences": 2,
+    "commentary_pct": 3.2,
+    "commentary_examples": [
+      "I tried to explain that the driver had left the box on the desk.",
+      "I hoped the footage would prove my innocence beyond doubt."
+    ],
+    "own_sentences": 0,
+    "justify_sentences": 0,
+    "defused_own_sentences": 0,
+    "guilt_denial_sentences": 0,
+    "guilt_denial_examples": [],
+    "excess_excuses": 0,
+    "own_examples": [],
+    "defused_examples": [],
+    "shape_opens_on_admission": false,
+    "shape_closes_on_admission": false,
+    "shape_excuses_before_admission": 0,
+    "shape_excuse_inside_frac": 0.0,
+    "shape_registers": 0,
+    "shape_register_names": [],
+    "shape_ends_defused": false,
+    "shape_ends_on_excuse": false,
+    "onlookers": 0,
+    "onlooker_mode": "",
+    "onlooker_lead": null,
+    "onlooker_group_cues": 0,
+    "onlooker_group_examples": [],
+    "backstory_window_words": 220,
+    "backstory_sentences": 1,
+    "backstory_words": 11,
+    "backstory_tenure": true,
+    "backstory_relationship": true,
+    "backstory_examples": [
+      "She’d been my floor manager for six months, the owner’s daughter."
+    ],
+    "backstory_overlong": false
+  },
+  "arc_actual": {
+    "sentences": 63,
+    "words": 727,
+    "climax_window_pct": [
+      60.0,
+      85.0
+    ],
+    "positions": {
+      "hook_end": 12.7,
+      "climax": 76.6,
+      "landing": 89.5
+    },
+    "match": {
+      "hook_end": "exact",
+      "climax": "exact",
+      "landing": "exact"
+    },
+    "quotes": {
+      "hook_end_quote": "She grabbed the microphone at the service desk, eyes blazing.",
+      "climax_quote": "Management restored my overtime, issued a written apology, and updated my employee file to clear the accusation.",
+      "landing_quote": "I keep the badge swipe log on my phone and the delivery receipt in my email."
+    },
+    "verified": true,
+    "climax_in_band": true,
+    "hook_early": true,
+    "landing_after_climax": true,
+    "notes": []
+  }
+}

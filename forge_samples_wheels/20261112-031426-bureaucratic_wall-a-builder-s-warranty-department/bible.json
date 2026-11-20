@@ -1,0 +1,66 @@
+{
+  "family_title": "Warranty Refusal and the Lost Tenancy",
+  "archetype": "Faceless institution says no -> the narrator makes it their problem",
+  "premise_summary": "A mother of three on a fixed monthly payment at a builder's warranty department fights the manager who signed a refusal letter that threatens her tenancy ending in six weeks.",
+  "narrator": {
+    "name": "Nina Alvarez",
+    "age": 34,
+    "job": "Warranty Claims Coordinator",
+    "one_line_situation": "My rent is due in six weeks, but the builder's warranty department denied my repair claim and moved my case, leaving me homeless."
+  },
+  "villain": {
+    "name": "Mara Chen",
+    "relationship": "Warranty Department Manager who signed the refusal letter",
+    "motive_that_makes_sense": "Keeps department metrics low and avoids costly repairs",
+    "what_they_want": "Close the case quickly and protect the company's bottom line"
+  },
+  "side_characters": [
+    {
+      "name": "Tom Delgado",
+      "role": "Front‑line warranty agent who took my first call",
+      "what_they_saw": "He read the scripted denial and logged my call without noting the defect"
+    },
+    {
+      "name": "Liam Torres",
+      "role": "Neighbour and friend who knows my lease",
+      "what_they_saw": "He saw me argue with the manager on the phone in front of the building lobby"
+    }
+  ],
+  "setting": "Midvale, Ohio, summer 2024",
+  "backstory": {
+    "narrator_before": "I’ve worked five years in the builder’s warranty department, supporting three kids (ages 5, 8, 11) on a fixed $1,200 monthly payment from the warranty fund.",
+    "relation": "Mara has been my direct manager for the past three years since I was promoted.",
+    "stake": "If the claim stays denied I will lose my tenancy on June 30, six weeks from now.",
+    "last_normal_day": "I was packing school lunches for the kids before the morning shift."
+  },
+  "the_injustice": "When I reported a serious foundation crack, the case was abruptly moved to a new team, the history vanished, and Mara signed a refusal letter stating the defect was ‘cosmetic’ and not covered, despite clear evidence and the builder’s own warranty terms.",
+  "escalation_ladder": [
+    "Called the front‑line agent, received a scripted “no‑can‑do” response.",
+    "E‑mailed Mara asking for clarification; she replied with the signed refusal letter.",
+    "Submitted a formal complaint to corporate compliance, which placed the case on hold.",
+    "Contacted the State Consumer Protection Agency; they opened an investigation.",
+    "Posted the story on a local consumer forum; a journalist picked it up.",
+    "The regulator audited the warranty department, forcing a reversal of the denial."
+  ],
+  "powerlessness_beat": "At a community housing board meeting, the manager’s assistant read the refusal letter aloud, accusing me of fabricating the defect; the board recorded my “false claim” in the minutes while dozens of neighbours watched, and the local news quoted the manager’s statement.",
+  "evidence": [
+    "Bank transaction log dated 5 May 2024 showing the $1,200 warranty payment cleared.",
+    "Photographs of the foundation crack taken on 2 May 2024.",
+    "Original warranty contract clause 4.2 covering structural defects.",
+    "Email thread with Mara dated 8 May 2024 containing the refusal letter.",
+    "Recorded call (timestamp 14:32) with the front‑line agent confirming the case transfer."
+  ],
+  "vindication": "The regulator ordered the builder to reinstate coverage, fund the repair, and pay me $2,500 for the distress caused; the decision was entered into the state’s construction licensing board record.",
+  "anchors": [
+    "5 May 2024 – payment cleared",
+    "$1,200 monthly warranty fund",
+    "3‑year manager‑employee relationship",
+    "\"Your claim is denied because it's cosmetic,\" – line from the refusal letter",
+    "June 30 2024 – lease end date"
+  ],
+  "villains_secret": "Mara had deliberately deleted the original case file to meet her quarterly KPI for closed cases.",
+  "series_hooks": [
+    "Tom Delgado’s POV: how the scripted system forced him to ignore clear evidence.",
+    "State Consumer Protection Agent’s POV: the internal audit that uncovered systematic case‑file deletions."
+  ]
+}

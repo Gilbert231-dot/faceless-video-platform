@@ -1,0 +1,49 @@
+{
+  "titles": {
+    "origin": "I was fired over his forged delivery note, and the board banned him.",
+    "villain": "I forged the delivery log because rent jumped, and the board banned me."
+  },
+  "audit": {
+    "origin": {
+      "title": "I was fired over his forged delivery note, and the board banned him.",
+      "chars": 68,
+      "words": 13,
+      "hook_hits": [],
+      "bracket_tag": "",
+      "label_hit": "",
+      "first_person": true,
+      "outcome_hits": [
+        "banned him"
+      ],
+      "ending_second": true,
+      "issues": [],
+      "ok": true
+    },
+    "villain": {
+      "title": "I forged the delivery log because rent jumped, and the board banned me.",
+      "chars": 71,
+      "words": 13,
+      "hook_hits": [],
+      "bracket_tag": "",
+      "label_hit": "",
+      "first_person": true,
+      "admission": true,
+      "excuse": true,
+      "cost": true,
+      "act_open": true,
+      "admission_first": true,
+      "denial_hits": [],
+      "issues": [],
+      "ok": true
+    },
+    "accounts": 2,
+    "violations": 0,
+    "ok": true
+  },
+  "pass": {
+    "applied": false,
+    "violations_before": 0,
+    "issues": [],
+    "reason": "audit clean - no repair needed"
+  }
+}

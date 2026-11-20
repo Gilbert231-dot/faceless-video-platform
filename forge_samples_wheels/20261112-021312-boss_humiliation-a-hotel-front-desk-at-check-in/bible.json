@@ -1,0 +1,63 @@
+{
+  "family_title": "Front Desk Fallout",
+  "archetype": "Humiliated over something trivial -> the narrator is proved right",
+  "premise_summary": "I trained the new supervisor at the hotel front desk, but the owner’s daughter publicly scolded me for a missed delivery that the driver marked as refused, risking my overtime pay, until badge logs proved who was actually on the floor.",
+  "narrator": {
+    "name": "Ethan Cole",
+    "age": 28,
+    "job": "Front desk associate at Harborview Hotel",
+    "one_line_situation": "I was blamed for a missed package delivery during a packed check‑in rush, jeopardizing my overtime needed for rent."
+  },
+  "villain": {
+    "name": "Jade Kim",
+    "relationship": "Owner’s daughter, floor manager",
+    "motive_that_makes_sense": "Protects her reputation and wants to appear in control during a high‑profile event",
+    "what_they_want": "Maintain flawless appearance of the floor and shift blame away from herself."
+  },
+  "side_characters": [
+    {
+      "name": "Liam Torres",
+      "role": "Senior front‑desk colleague",
+      "what_they_saw": "Saw Jade berate me in front of the night‑shift staff while the delivery truck driver argued on the phone."
+    },
+    {
+      "name": "Mara Chen",
+      "role": "Hotel security officer",
+      "what_they_saw": "Recorded badge swipe times on the lobby cameras during the incident."
+    }
+  ],
+  "setting": "Harborview Hotel, downtown Seattle, March 2024, during the city’s tech conference weekend",
+  "backstory": {
+    "narrator_before": "Ethan, 28, has worked three years at Harborview, living alone and paying $1,200 rent; his overtime is his only way to afford a new car.",
+    "relation": "Jade Kim has been Ethan’s direct supervisor for six months, after he helped train her as the new floor manager.",
+    "stake": "If the overtime is docked, Ethan cannot afford his rent and will lose his car payment plan.",
+    "last_normal_day": "Yesterday I finished a double‑shift, logged a perfect 9‑hour badge swipe, and grabbed a coffee before the conference rush began."
+  },
+  "the_injustice": "During the conference’s peak check‑in hour, a delivery driver left a small parcel at the service desk, marked ‘refused’ in his log. Jade stormed into the lobby, shouted that I’d missed the delivery, and announced to the whole floor that I was careless, threatening to cut my overtime. Everyone stared; my manager, Alex Rivera, just nodded while Jade kept the spotlight on me.",
+  "escalation_ladder": [
+    "Jade publicly called me out in front of 20 staff members, demanding I explain the missing package.",
+    "She wrote a formal complaint to hotel management claiming negligence, citing the driver’s ‘refused’ note as proof.",
+    "She instructed the night‑shift supervisor to adjust my badge hours, removing the overtime I had earned that week.",
+    "She threatened to place me on a performance‑improvement plan, which would appear on my employee file."
+  ],
+  "powerlessness_beat": "The next morning the staff meeting began with Jade presenting a slide titled ‘Accountability’. She singled me out, read the driver’s note aloud, and announced my overtime would be revoked. I felt my cheeks burn as the entire floor watched, and Alex refused to intervene, saying ‘We’ll look into it later.’ My phone buzzed with messages from coworkers laughing, and I left the room feeling exposed and financially crippled.",
+  "evidence": [
+    "Badge swipe logs from March 12‑15 showing I was on the floor during the delivery time",
+    "The driver’s electronic delivery receipt timestamped 10:42 am, marked ‘refused’ by the driver, not the desk",
+    "Security camera footage captured the parcel being placed on the service desk and Jade walking past without taking it",
+    "A text chain with the driver confirming he left the package and never received a signature"
+  ],
+  "vindication": "I submitted the badge logs, receipt, and video to HR. An internal audit found Jade’s complaint baseless; the driver’s note was a clerical error. Management restored my overtime, issued a written apology, and updated my employee file to reflect the cleared accusation. I received the full $240 overtime pay, enough to cover my rent for the month.",
+  "anchors": [
+    "$240 overtime pay",
+    "Badge swipe ID #ECO-2024-0312",
+    "Delivery receipt #4478‑A",
+    "Security camera timestamp 10:44 am",
+    "Jade’s exact words: ‘You’re dropping the ball on a simple delivery!’"
+  ],
+  "villains_secret": "Jade knew the driver had mistakenly marked the parcel as refused because she had asked him to leave it at the back entrance, but she never told anyone to avoid looking incompetent during the conference.",
+  "series_hooks": [
+    "Liam Torres’ POV: He saw the whole scene and later confronts Jade about her pattern of shifting blame, revealing a deeper culture issue on the floor.",
+    "Mara Chen’s POV: She reviews the badge logs for a separate incident and discovers a discrepancy that could expose Jade’s manipulation of staff schedules, setting up a future showdown."
+  ]
+}

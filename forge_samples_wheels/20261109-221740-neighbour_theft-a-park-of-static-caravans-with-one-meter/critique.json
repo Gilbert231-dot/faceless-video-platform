@@ -1,0 +1,147 @@
+{
+  "scores": {
+    "emotional_stakes": 8,
+    "injustice_clarity": 9,
+    "escalation": 8,
+    "specificity": 9,
+    "vindication": 9,
+    "continuity": 9,
+    "premise_fidelity": 9,
+    "voice_naturalness": 6,
+    "safety": 10
+  },
+  "overall": 8,
+  "publishable": true,
+  "strongest_line": "He filed a violation report that triggered a disciplinary hearing. AquaFlow’s board revoked Victor’s field‑technician licence. It recorded the breach in their public registry. It barred him from any water‑utility work for five years.",
+  "weakest_line": "I was pruning rosemary on June 12, 2025. A new sprinkler head appeared out of nowhere. I’d run six caravan flats for five years. I pulled $2,400 rent each month and $320 water bill. So any extra spray meant extra cost.",
+  "weakness_explanation": "The opening rushes through exposition with choppy, list‑like sentences that lack a compelling hook and feel more like a résumé than an immersive scene.",
+  "fixes": [
+    "Combine the first three sentences into a vivid opening that drops the reader into the flooded garden, e.g., \"I was kneeling in the rosemary when the ground beneath my feet turned to mud.\"",
+    "Trim repetitive financial details; keep only the $320 water bill as the key anchor.",
+    "Add a clear question hook within the first 30 words, e.g., \"Did someone just steal my water?\"",
+    "Replace the redundant \"I pulled $2,400 rent each month\" with a concise detail about managing six flats.",
+    "Shorten the long run‑on sentence about Liam’s quote to: \"Your meter reads 12 m³, but the flow is double,\" Liam said."
+  ],
+  "arc": {
+    "hook_end_quote": "I was pruning rosemary on June 12, 2025. A new sprinkler head appeared out of nowhere.",
+    "climax_quote": "He filed a violation report that triggered a disciplinary hearing. AquaFlow’s board revoked Victor’s field‑technician licence.",
+    "landing_quote": "The soil remains saturated. And I’m still paying the $800 surcharge until the board finalizes the fine."
+  },
+  "stock_phrasing_detected": [
+    "I was pruning rosemary on June 12, 2025",
+    "I pulled $2,400 rent each month and $320 water bill"
+  ],
+  "missing_anchors": [
+    "Add the exact quote from Liam: “Your meter reads 12 m³, but the flow is double.”",
+    "Include the precise date of the engineer’s report (June 20, 2025) in the narrative earlier."
+  ],
+  "series_verdict": "Both Sam Patel’s and Liam Ortiz’s POVs could be expanded into separate episodes, offering fresh angles on the same evidence.",
+  "local_audit": {
+    "words": 737,
+    "mech_defects": 0,
+    "mech_quote_runs": 0,
+    "mech_doubled_terminators": 0,
+    "mech_doubled_stops": 0,
+    "stray_openers": 0,
+    "stray_opener_examples": [],
+    "machine_dates": 0,
+    "machine_date_examples": [],
+    "sentences": 64,
+    "avg_words_per_sentence": 11.5,
+    "stock_phrase_hits": {},
+    "stock_phrase_total": 0,
+    "banned_terms_present": [],
+    "simile_total": 0,
+    "simile_per_100_words": 0.0,
+    "simile_examples": [],
+    "hyperbole_present": [],
+    "advice_ending_present": [],
+    "has_closing_question": true,
+    "closing_question": "Do you think I should have let Victor keep his free water to avoid the hassle?",
+    "last_sentence": "Do you think I should have let Victor keep his free water to avoid the hassle?",
+    "closing_question_repeat": true,
+    "closing_question_repeat_of": "Do you think I should have let Victor keep his free water to avoid the hassle?",
+    "median_words_per_sentence": 11.0,
+    "pct_sentences_over_hard": 3.1,
+    "longest_sentence": 33,
+    "restated_sentences": 1,
+    "restated_pct": 1.6,
+    "restated_examples": [
+      "But I can’t get my garden back to normal."
+    ],
+    "anchored_pct": 51.6,
+    "reaction_only_sentences": 0,
+    "reaction_only_examples": [],
+    "filler_sentences": 0,
+    "filler_words": 0,
+    "filler_pct": 0.0,
+    "filler_examples": [],
+    "commentary_sentences": 0,
+    "commentary_pct": 0.0,
+    "commentary_examples": [],
+    "own_sentences": 1,
+    "justify_sentences": 0,
+    "defused_own_sentences": 0,
+    "guilt_denial_sentences": 0,
+    "guilt_denial_examples": [],
+    "excess_excuses": 0,
+    "own_examples": [
+      "Do you think I should have let Victor keep his free water to avoid the hassle?"
+    ],
+    "defused_examples": [],
+    "shape_opens_on_admission": false,
+    "shape_closes_on_admission": true,
+    "shape_excuses_before_admission": 0,
+    "shape_excuse_inside_frac": 0.0,
+    "shape_registers": 0,
+    "shape_register_names": [],
+    "shape_ends_defused": false,
+    "shape_ends_on_excuse": false,
+    "onlookers": 0,
+    "onlooker_mode": "",
+    "onlooker_lead": null,
+    "onlooker_group_cues": 0,
+    "onlooker_group_examples": [],
+    "backstory_window_words": 228,
+    "backstory_sentences": 3,
+    "backstory_words": 56,
+    "backstory_tenure": true,
+    "backstory_relationship": true,
+    "backstory_examples": [
+      "My neighbour diverted his drain into my plot and flooded the garden I had kept for five years, because he works for the ",
+      "I’d run six caravan flats for five years.",
+      "Victor Chen, my next‑door neighbour of three years, worked as a field tech for AquaFlow."
+    ],
+    "backstory_overlong": false
+  },
+  "arc_actual": {
+    "sentences": 64,
+    "words": 737,
+    "climax_window_pct": [
+      60.0,
+      85.0
+    ],
+    "positions": {
+      "hook_end": null,
+      "climax": 87.7,
+      "landing": 91.5
+    },
+    "match": {
+      "hook_end": "not found (best overlap 0.33)",
+      "climax": "exact",
+      "landing": "exact"
+    },
+    "quotes": {
+      "hook_end_quote": "I was pruning rosemary on June 12, 2025. A new sprinkler head appeared out of nowhere.",
+      "climax_quote": "He filed a violation report that triggered a disciplinary hearing. AquaFlow’s board revoked Victor’s field‑technician licence.",
+      "landing_quote": "The soil remains saturated. And I’m still paying the $800 surcharge until the board finalizes the fine."
+    },
+    "verified": true,
+    "climax_in_band": false,
+    "hook_early": null,
+    "landing_after_climax": true,
+    "notes": [
+      "the climax lands at 88% of the story, outside the 60-85% window"
+    ]
+  }
+}
