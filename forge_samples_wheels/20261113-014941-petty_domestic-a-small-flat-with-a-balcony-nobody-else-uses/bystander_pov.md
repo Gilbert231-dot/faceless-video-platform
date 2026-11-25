@@ -1,6 +1,6 @@
-Theo Patel dumped his damp shirts on Maya Singh’s drying rack. They lingered for weeks. The rack cost forty‑five dollars. It was the only thing keeping her towels from staying soggy. We were three flat‑mates: me, Maya, and Auntie Priya who popped in often. We watched the pile grow day after day, counting each new shirt.  
+Theo Patel put his wet washing on Maya Singh’s drying rack and would not take it off. Week after week her towels stayed damp while his shirts hung over the bars. The rack cost forty‑five dollars, and it was the only thing keeping her laundry from staying soggy. We were three flat‑mates: me, Maya, and Auntie Priya who popped in often.  
 
-I was behind the bar at the corner café when Maya first complained. She’d hung fresh towels on March 12, 2025. Seven days after, Theo slipped shirts and socks onto the same bars. She told him to place his laundry on the corner shelf in the spare room. He shrugged, shrugged, and left the rack full. Her own laundry stayed damp, smelled, and never dried.  
+I was behind the bar at the corner café when Maya first complained. She’d hung fresh towels on March twelfth, twenty twenty-five. Seven days after, Theo slipped shirts and socks onto the same bars. She told him to place his laundry on the corner shelf in the spare room. He shrugged, shrugged, and left the rack full. Her own laundry stayed damp, smelled, and never dried.  
 
 The rest of us kept quiet at first. I knew Maya relied on that rack for her evenings on the balcony. I didn’t want to stir up drama. Auntie Priya, who lived nearby, messaged the family chat defending Theo, saying “just being messy.” I saw the tension build, but I didn’t jump in.  
 

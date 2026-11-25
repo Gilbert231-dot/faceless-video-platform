@@ -2,7 +2,7 @@
   "titles": {
     "origin": "My warranty claim was refused, and the regulator made them pay.",
     "villain": "I deleted Nina's file because of targets, and it cost me my reputation.",
-    "bystander": "I watched the board label the crack cosmetic and stay quiet"
+    "bystander": "Mara called the crack cosmetic and I stood in the lobby saying nothing"
   },
   "audit": {
     "origin": {
@@ -38,9 +38,9 @@
       "ok": true
     },
     "bystander": {
-      "title": "I watched the board label the crack cosmetic and stay quiet",
-      "chars": 59,
-      "words": 11,
+      "title": "Mara called the crack cosmetic and I stood in the lobby saying nothing",
+      "chars": 70,
+      "words": 13,
       "hook_hits": [],
       "bracket_tag": "",
       "label_hit": "",

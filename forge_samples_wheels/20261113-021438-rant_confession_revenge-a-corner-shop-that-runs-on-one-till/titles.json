@@ -1,7 +1,8 @@
 {
   "titles": {
     "origin": "Maya cut my Wi-Fi on game night, and the city fined her $3,500.",
-    "villain": "I unplugged the router because game night mattered, and I owe $3,500."
+    "villain": "I unplugged the router because game night mattered, and I owe $3,500.",
+    "bystander": "The router died at the plug and I heard the stream cut out"
   },
   "audit": {
     "origin": {
@@ -36,7 +37,20 @@
       "issues": [],
       "ok": true
     },
-    "accounts": 2,
+    "bystander": {
+      "title": "The router died at the plug and I heard the stream cut out",
+      "chars": 58,
+      "words": 13,
+      "hook_hits": [],
+      "bracket_tag": "",
+      "label_hit": "",
+      "first_person": true,
+      "drama_hits": [],
+      "observer": true,
+      "issues": [],
+      "ok": true
+    },
+    "accounts": 3,
     "violations": 0,
     "ok": true
   },

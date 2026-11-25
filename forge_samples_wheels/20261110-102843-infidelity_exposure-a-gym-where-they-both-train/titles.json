@@ -1,7 +1,8 @@
 {
   "titles": {
     "origin": "I found his affair, and the licensing board revoked his licence.",
-    "villain": "I cheated on Maya because Lila needed it, so they revoked my licence."
+    "villain": "I cheated on Maya because Lila needed it, so they revoked my licence.",
+    "bystander": "I sat on the floor while Ethan paraded Jenna through Maya's class"
   },
   "audit": {
     "origin": {
@@ -36,17 +37,27 @@
       "issues": [],
       "ok": true
     },
-    "accounts": 2,
+    "bystander": {
+      "title": "I sat on the floor while Ethan paraded Jenna through Maya's class",
+      "chars": 65,
+      "words": 12,
+      "hook_hits": [],
+      "bracket_tag": "",
+      "label_hit": "",
+      "first_person": true,
+      "drama_hits": [],
+      "observer": true,
+      "issues": [],
+      "ok": true
+    },
+    "accounts": 3,
     "violations": 0,
     "ok": true
   },
   "pass": {
-    "applied": true,
-    "violations_before": 1,
-    "issues": [
-      "the title of the person who did it: it runs 84 characters and 15 words; the cap is 72 and 15, so it survives the truncated view on a phone and one spoken breath."
-    ],
-    "violations_after": 0,
-    "fixed": 1
+    "applied": false,
+    "violations_before": 0,
+    "issues": [],
+    "reason": "audit clean - no repair needed"
   }
 }

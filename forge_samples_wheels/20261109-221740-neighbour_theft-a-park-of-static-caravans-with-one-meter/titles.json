@@ -1,7 +1,8 @@
 {
   "titles": {
     "origin": "My neighbour stole my water, and he lost his job over it.",
-    "villain": "I diverted the park water because rent rose, and I got let go."
+    "villain": "I diverted the park water because rent rose, and I got let go.",
+    "bystander": "Victor's hose ran all night and I was there when the beds flooded"
   },
   "audit": {
     "origin": {
@@ -36,14 +37,30 @@
       "issues": [],
       "ok": true
     },
-    "accounts": 2,
+    "bystander": {
+      "title": "Victor's hose ran all night and I was there when the beds flooded",
+      "chars": 65,
+      "words": 13,
+      "hook_hits": [],
+      "bracket_tag": "",
+      "label_hit": "",
+      "first_person": true,
+      "drama_hits": [],
+      "observer": true,
+      "issues": [],
+      "ok": true
+    },
+    "accounts": 3,
     "violations": 0,
     "ok": true
   },
   "pass": {
-    "applied": false,
-    "violations_before": 0,
-    "issues": [],
-    "reason": "audit clean - no repair needed"
+    "applied": true,
+    "violations_before": 1,
+    "issues": [
+      "the onlooker's title: it runs 75 characters and 13 words; the cap is 72 and 15, so it survives the truncated view on a phone and one spoken breath."
+    ],
+    "violations_after": 0,
+    "fixed": 1
   }
 }

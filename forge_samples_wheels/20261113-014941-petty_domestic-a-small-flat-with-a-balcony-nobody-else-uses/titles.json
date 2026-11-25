@@ -1,7 +1,8 @@
 {
   "titles": {
     "origin": "My cousin filled my rack with his washing, and he got evicted over it.",
-    "villain": "I hogged her drying rack because rent was high, and I got evicted."
+    "villain": "I hogged her drying rack because rent was high, and I got evicted.",
+    "bystander": "I posted a fridge note and watched the laundry dispute spiral"
   },
   "audit": {
     "origin": {
@@ -36,7 +37,20 @@
       "issues": [],
       "ok": true
     },
-    "accounts": 2,
+    "bystander": {
+      "title": "I posted a fridge note and watched the laundry dispute spiral",
+      "chars": 61,
+      "words": 11,
+      "hook_hits": [],
+      "bracket_tag": "",
+      "label_hit": "",
+      "first_person": true,
+      "drama_hits": [],
+      "observer": true,
+      "issues": [],
+      "ok": true
+    },
+    "accounts": 3,
     "violations": 0,
     "ok": true
   },

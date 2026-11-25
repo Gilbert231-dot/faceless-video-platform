@@ -1,7 +1,8 @@
 {
   "titles": {
     "origin": "Rohan forged my family's budget, and our family cut him off.",
-    "villain": "I forged the budget because debt piled up, and I lost my family with it."
+    "villain": "I forged the budget because debt piled up, and I lost my family with it.",
+    "bystander": "Maya took the blame for the tow and I kept my mouth shut"
   },
   "audit": {
     "origin": {
@@ -36,17 +37,27 @@
       "issues": [],
       "ok": true
     },
-    "accounts": 2,
+    "bystander": {
+      "title": "Maya took the blame for the tow and I kept my mouth shut",
+      "chars": 56,
+      "words": 13,
+      "hook_hits": [],
+      "bracket_tag": "",
+      "label_hit": "",
+      "first_person": true,
+      "drama_hits": [],
+      "observer": true,
+      "issues": [],
+      "ok": true
+    },
+    "accounts": 3,
     "violations": 0,
     "ok": true
   },
   "pass": {
     "applied": false,
-    "violations_before": 1,
-    "issues": [
-      "the title of the person who did it: it carries no trace of the excuse, so it reads as a flat confession rather than a person defending themselves."
-    ],
-    "violations_after": 1,
-    "reason": "rewrite did not reduce the problems (1 -> 1)"
+    "violations_before": 0,
+    "issues": [],
+    "reason": "audit clean - no repair needed"
   }
 }

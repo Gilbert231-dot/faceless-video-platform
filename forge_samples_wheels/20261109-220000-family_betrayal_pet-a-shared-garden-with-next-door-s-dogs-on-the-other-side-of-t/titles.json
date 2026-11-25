@@ -1,7 +1,8 @@
 {
   "titles": {
     "origin": "My brother had my dog put down, and it cost him his licence.",
-    "villain": "I put Baxter down because I was broke, and I lost my licence."
+    "villain": "I put Baxter down because I was broke, and I lost my licence.",
+    "bystander": "Raj carried Baxter out and we sat at the table while he smiled"
   },
   "audit": {
     "origin": {
@@ -36,7 +37,20 @@
       "issues": [],
       "ok": true
     },
-    "accounts": 2,
+    "bystander": {
+      "title": "Raj carried Baxter out and we sat at the table while he smiled",
+      "chars": 62,
+      "words": 13,
+      "hook_hits": [],
+      "bracket_tag": "",
+      "label_hit": "",
+      "first_person": true,
+      "drama_hits": [],
+      "observer": true,
+      "issues": [],
+      "ok": true
+    },
+    "accounts": 3,
     "violations": 0,
     "ok": true
   },
