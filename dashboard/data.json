@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-29T12:17:59Z",
+  "generated_at": "2026-11-29T13:00:58Z",
   "total_stories": 367,
-  "unused_stories": 161,
-  "used_stories": 206,
+  "unused_stories": 160,
+  "used_stories": 207,
   "low_bank": false,
   "threshold": 100,
   "days_of_stories": 80,
@@ -68,8 +68,8 @@
     },
     {
       "name": "TalesFromRetail",
-      "total": 7,
-      "unused": 7
+      "total": 6,
+      "unused": 6
     },
     {
       "name": "MaliciousCompliance",
@@ -80,6 +80,11 @@
       "name": "pettyrevenge",
       "total": 2,
       "unused": 1
+    },
+    {
+      "name": "TalesFromRetail",
+      "total": 7,
+      "unused": 7
     },
     {
       "name": "TalesFromTheFrontDesk",
@@ -698,19 +703,21 @@
     }
   ],
   "schedule": {
-    "next_index": 236
+    "next_index": 237
   },
   "youtube": {
     "privacy": "public",
     "slots": [
+      "03:00",
       "12:00",
       "18:00",
       "23:00",
       "21:00",
-      "15:00",
-      "03:00"
+      "15:00"
     ],
     "next_publish_utc": [
+      "2026-11-30T03:00:00Z",
+      "2026-12-01T03:00:00Z",
       "2026-11-29T18:00:00Z",
       "2026-11-30T12:00:00Z",
       "2026-11-29T23:00:00Z",
@@ -720,7 +727,6 @@
       "2026-11-29T15:00:00Z",
       "2026-11-30T15:00:00Z",
       "2026-11-29T03:00:00Z",
-      "2026-11-30T03:00:00Z",
       "2026-11-28T23:00:00Z",
       "2026-11-28T18:00:00Z",
       "2026-11-29T12:00:00Z",
@@ -909,6 +915,30 @@
     ]
   },
   "videos": [
+    {
+      "video_file": "output_1795957136_captioned_1795957136.mp4",
+      "title": "[FULL STORY] “After quitting my meat job, my manager exposed a shocking, deadly secret.”",
+      "subreddit": "TalesFromRetail",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122139093687447442",
+      "url": "https://www.facebook.com/reel/1614096777156881",
+      "posted_at": "2026-11-29T13:00:58Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-30T03:00:00Z"
+    },
+    {
+      "video_file": "output_1795957136_captioned_1795957136.mp4",
+      "title": "[FULL STORY] “After quitting my meat job, my manager exposed a shocking, deadly secret.”",
+      "subreddit": "TalesFromRetail",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "kCtAzxd9ByY",
+      "url": "https://youtu.be/kCtAzxd9ByY",
+      "posted_at": "2026-11-29T12:59:48Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-30T03:00:00Z"
+    },
     {
       "video_file": "output_1795952974_captioned_1795952974.mp4",
       "title": "[FULL STORY] \"Posting podcasts, surveys, homework got me BANNED—my life is RUINED.\"",
