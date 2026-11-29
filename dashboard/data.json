@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-28T13:54:07Z",
+  "generated_at": "2026-11-29T08:55:57Z",
   "total_stories": 367,
-  "unused_stories": 164,
-  "used_stories": 203,
+  "unused_stories": 163,
+  "used_stories": 204,
   "low_bank": false,
   "threshold": 100,
-  "days_of_stories": 82,
+  "days_of_stories": 81,
   "runway_date": "2027-02-18",
   "videos_per_day": 2,
   "oldest_added_at": null,
@@ -23,8 +23,8 @@
     },
     {
       "name": "confession",
-      "total": 18,
-      "unused": 18
+      "total": 17,
+      "unused": 17
     },
     {
       "name": "relationship_advice",
@@ -80,6 +80,11 @@
       "name": "pettyrevenge",
       "total": 2,
       "unused": 1
+    },
+    {
+      "name": "confession",
+      "total": 18,
+      "unused": 18
     },
     {
       "name": "AmItheAsshole",
@@ -683,19 +688,21 @@
     }
   ],
   "schedule": {
-    "next_index": 233
+    "next_index": 234
   },
   "youtube": {
     "privacy": "public",
     "slots": [
+      "15:00",
       "03:00",
       "23:00",
       "12:00",
       "18:00",
-      "21:00",
-      "15:00"
+      "21:00"
     ],
     "next_publish_utc": [
+      "2026-11-29T15:00:00Z",
+      "2026-11-30T15:00:00Z",
       "2026-11-29T03:00:00Z",
       "2026-11-30T03:00:00Z",
       "2026-11-28T23:00:00Z",
@@ -705,7 +712,6 @@
       "2026-11-28T21:00:00Z",
       "2026-11-29T21:00:00Z",
       "2026-11-28T15:00:00Z",
-      "2026-11-29T15:00:00Z",
       "2026-11-28T03:00:00Z",
       "2026-11-27T23:00:00Z",
       "2026-11-27T18:00:00Z",
@@ -890,6 +896,30 @@
   },
   "videos": [
     {
+      "video_file": "output_1795942490_captioned_1795942490.mp4",
+      "title": "[FULL STORY] I short‑sold, destroyed my family’s future—now I’m trapped, begging for help.",
+      "subreddit": "confession",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122139057177447442",
+      "url": "https://www.facebook.com/reel/3574453522714390",
+      "posted_at": "2026-11-29T08:55:57Z",
+      "hook_score": 52,
+      "publish_at": "2026-11-29T15:00:00Z"
+    },
+    {
+      "video_file": "output_1795942490_captioned_1795942490.mp4",
+      "title": "[FULL STORY] I short‑sold, destroyed my family’s future—now I’m trapped, begging for help.",
+      "subreddit": "confession",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "ee2DKW9vmzM",
+      "url": "https://youtu.be/ee2DKW9vmzM",
+      "posted_at": "2026-11-29T08:55:37Z",
+      "hook_score": 52,
+      "publish_at": "2026-11-29T15:00:00Z"
+    },
+    {
       "video_file": "output_1795873897_captioned_1795873897.mp4",
       "title": "[FULL STORY] I demanded a new gift after family got our names wrong—unbelievable fallout!",
       "subreddit": "AmItheAsshole",
@@ -898,18 +928,6 @@
       "video_id": "122138932347447442",
       "url": "https://www.facebook.com/reel/1147898164760880",
       "posted_at": "2026-11-28T13:54:07Z",
-      "hook_score": 39,
-      "publish_at": "2026-11-29T03:00:00Z"
-    },
-    {
-      "video_file": "output_1795873897_captioned_1795873897.mp4",
-      "title": "[FULL STORY] I demanded a new gift after family got our names wrong—unbelievable fallout!",
-      "subreddit": "AmItheAsshole",
-      "platform": "youtube",
-      "status": "posted",
-      "video_id": "mCPafVgQXRo",
-      "url": "https://youtu.be/mCPafVgQXRo",
-      "posted_at": "2026-11-28T13:52:44Z",
       "hook_score": 39,
       "publish_at": "2026-11-29T03:00:00Z"
     },
@@ -996,6 +1014,18 @@
       "posted_at": "2026-11-27T11:25:01Z",
       "hook_score": 52,
       "publish_at": "2026-11-27T15:00:00Z"
+    },
+    {
+      "video_file": "output_1795873897_captioned_1795873897.mp4",
+      "title": "[FULL STORY] I demanded a new gift after family got our names wrong—unbelievable fallout!",
+      "subreddit": "AmItheAsshole",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "mCPafVgQXRo",
+      "url": "https://youtu.be/mCPafVgQXRo",
+      "posted_at": "2026-11-28T13:52:44Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-29T03:00:00Z"
     },
     {
       "video_file": "output_1795704139_captioned_1795704139.mp4",
