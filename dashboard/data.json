@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-30T09:56:05Z",
+  "generated_at": "2026-11-30T10:53:34Z",
   "total_stories": 367,
-  "unused_stories": 159,
-  "used_stories": 208,
+  "unused_stories": 158,
+  "used_stories": 209,
   "low_bank": false,
   "threshold": 100,
   "days_of_stories": 79,
@@ -23,8 +23,8 @@
     },
     {
       "name": "confession",
-      "total": 17,
-      "unused": 17
+      "total": 16,
+      "unused": 16
     },
     {
       "name": "relationship_advice",
@@ -80,6 +80,11 @@
       "name": "pettyrevenge",
       "total": 2,
       "unused": 1
+    },
+    {
+      "name": "confession",
+      "total": 17,
+      "unused": 17
     },
     {
       "name": "AmItheAsshole",
@@ -708,19 +713,21 @@
     }
   ],
   "schedule": {
-    "next_index": 238
+    "next_index": 239
   },
   "youtube": {
     "privacy": "public",
     "slots": [
+      "21:00",
       "15:00",
       "03:00",
       "12:00",
       "18:00",
-      "23:00",
-      "21:00"
+      "23:00"
     ],
     "next_publish_utc": [
+      "2026-11-30T21:00:00Z",
+      "2026-12-01T21:00:00Z",
       "2026-11-30T15:00:00Z",
       "2026-12-01T15:00:00Z",
       "2026-11-30T03:00:00Z",
@@ -730,7 +737,6 @@
       "2026-11-29T23:00:00Z",
       "2026-11-30T23:00:00Z",
       "2026-11-29T21:00:00Z",
-      "2026-11-30T21:00:00Z",
       "2026-11-29T15:00:00Z",
       "2026-11-29T03:00:00Z",
       "2026-11-28T23:00:00Z",
@@ -922,6 +928,30 @@
   },
   "videos": [
     {
+      "video_file": "output_1796035935_captioned_1796035935.mp4",
+      "title": "[FULL STORY] I starved myself living with my parents—my guilt turned into a deadly experiment.",
+      "subreddit": "confession",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122139293937447442",
+      "url": "https://www.facebook.com/reel/1845349926757083",
+      "posted_at": "2026-11-30T10:53:34Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-30T21:00:00Z"
+    },
+    {
+      "video_file": "output_1796035935_captioned_1796035935.mp4",
+      "title": "[FULL STORY] I starved myself living with my parents—my guilt turned into a deadly experiment.",
+      "subreddit": "confession",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "oYR2FrJX0iE",
+      "url": "https://youtu.be/oYR2FrJX0iE",
+      "posted_at": "2026-11-30T10:53:03Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-30T21:00:00Z"
+    },
+    {
       "video_file": "output_1796032505_captioned_1796032505.mp4",
       "title": "[FULL STORY] I warned him three times—now he’s $740 overdue, and I’m furious.",
       "subreddit": "AmItheAsshole",
@@ -930,18 +960,6 @@
       "video_id": "122139242811447442",
       "url": "https://www.facebook.com/reel/1465565155081063",
       "posted_at": "2026-11-30T09:56:05Z",
-      "hook_score": 26,
-      "publish_at": "2026-11-30T15:00:00Z"
-    },
-    {
-      "video_file": "output_1796032505_captioned_1796032505.mp4",
-      "title": "[FULL STORY] I warned him three times—now he’s $740 overdue, and I’m furious.",
-      "subreddit": "AmItheAsshole",
-      "platform": "youtube",
-      "status": "posted",
-      "video_id": "LFNvV5uz4yg",
-      "url": "https://youtu.be/LFNvV5uz4yg",
-      "posted_at": "2026-11-30T09:55:49Z",
       "hook_score": 26,
       "publish_at": "2026-11-30T15:00:00Z"
     },
@@ -1028,6 +1046,18 @@
       "posted_at": "2026-11-28T11:15:00Z",
       "hook_score": 26,
       "publish_at": "2026-11-28T21:00:00Z"
+    },
+    {
+      "video_file": "output_1796032505_captioned_1796032505.mp4",
+      "title": "[FULL STORY] I warned him three times—now he’s $740 overdue, and I’m furious.",
+      "subreddit": "AmItheAsshole",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "LFNvV5uz4yg",
+      "url": "https://youtu.be/LFNvV5uz4yg",
+      "posted_at": "2026-11-30T09:55:49Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-30T15:00:00Z"
     },
     {
       "video_file": "output_1795858963_captioned_1795858963.mp4",
