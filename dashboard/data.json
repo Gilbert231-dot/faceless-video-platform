@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-30T12:15:06Z",
+  "generated_at": "2026-11-30T13:52:56Z",
   "total_stories": 367,
-  "unused_stories": 157,
-  "used_stories": 210,
+  "unused_stories": 156,
+  "used_stories": 211,
   "low_bank": false,
   "threshold": 100,
   "days_of_stories": 78,
@@ -52,11 +52,6 @@
       "unused": 10
     },
     {
-      "name": "AITAH",
-      "total": 9,
-      "unused": 9
-    },
-    {
       "name": "EntitledPeople",
       "total": 9,
       "unused": 9
@@ -65,6 +60,11 @@
       "name": "TalesFromTheFrontDesk",
       "total": 9,
       "unused": 9
+    },
+    {
+      "name": "AITAH",
+      "total": 8,
+      "unused": 8
     },
     {
       "name": "TalesFromRetail",
@@ -80,6 +80,11 @@
       "name": "pettyrevenge",
       "total": 2,
       "unused": 1
+    },
+    {
+      "name": "AITAH",
+      "total": 9,
+      "unused": 9
     },
     {
       "name": "AITAH",
@@ -718,19 +723,21 @@
     }
   ],
   "schedule": {
-    "next_index": 240
+    "next_index": 241
   },
   "youtube": {
     "privacy": "public",
     "slots": [
+      "03:00",
       "23:00",
       "21:00",
       "15:00",
-      "03:00",
       "12:00",
       "18:00"
     ],
     "next_publish_utc": [
+      "2026-12-01T03:00:00Z",
+      "2026-12-02T03:00:00Z",
       "2026-11-30T23:00:00Z",
       "2026-12-01T23:00:00Z",
       "2026-11-30T21:00:00Z",
@@ -738,7 +745,6 @@
       "2026-11-30T15:00:00Z",
       "2026-12-01T15:00:00Z",
       "2026-11-30T03:00:00Z",
-      "2026-12-01T03:00:00Z",
       "2026-11-29T18:00:00Z",
       "2026-11-30T12:00:00Z",
       "2026-11-29T23:00:00Z",
@@ -934,6 +940,30 @@
   },
   "videos": [
     {
+      "video_file": "output_1796046588_captioned_1796046588.mp4",
+      "title": "[FULL STORY] I stood my ground, but that empty‑handed woman stunned everyone…",
+      "subreddit": "AITAH",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "1701357788311800",
+      "url": "https://www.facebook.com/1272041649331476/videos/1701357788311800",
+      "posted_at": "2026-11-30T13:52:55Z",
+      "hook_score": 26,
+      "publish_at": "2026-12-01T03:00:00Z"
+    },
+    {
+      "video_file": "output_1796046588_captioned_1796046588.mp4",
+      "title": "[FULL STORY] I stood my ground, but that empty‑handed woman stunned everyone…",
+      "subreddit": "AITAH",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "u4eyrDFLbzM",
+      "url": "https://youtu.be/u4eyrDFLbzM",
+      "posted_at": "2026-11-30T13:50:41Z",
+      "hook_score": 26,
+      "publish_at": "2026-12-01T03:00:00Z"
+    },
+    {
       "video_file": "output_1796040740_captioned_1796040740.mp4",
       "title": "[FULL STORY] My mom exposed our secret pregnancy, and I felt utterly betrayed.",
       "subreddit": "AITAH",
@@ -942,18 +972,6 @@
       "video_id": "122139305631447442",
       "url": "https://www.facebook.com/reel/1653090282437366",
       "posted_at": "2026-11-30T12:15:06Z",
-      "hook_score": 39,
-      "publish_at": "2026-11-30T23:00:00Z"
-    },
-    {
-      "video_file": "output_1796040740_captioned_1796040740.mp4",
-      "title": "[FULL STORY] My mom exposed our secret pregnancy, and I felt utterly betrayed.",
-      "subreddit": "AITAH",
-      "platform": "youtube",
-      "status": "posted",
-      "video_id": "rmJGUmvMKRY",
-      "url": "https://youtu.be/rmJGUmvMKRY",
-      "posted_at": "2026-11-30T12:13:22Z",
       "hook_score": 39,
       "publish_at": "2026-11-30T23:00:00Z"
     },
@@ -1040,6 +1058,18 @@
       "posted_at": "2026-11-28T13:54:07Z",
       "hook_score": 39,
       "publish_at": "2026-11-29T03:00:00Z"
+    },
+    {
+      "video_file": "output_1796040740_captioned_1796040740.mp4",
+      "title": "[FULL STORY] My mom exposed our secret pregnancy, and I felt utterly betrayed.",
+      "subreddit": "AITAH",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "rmJGUmvMKRY",
+      "url": "https://youtu.be/rmJGUmvMKRY",
+      "posted_at": "2026-11-30T12:13:22Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-30T23:00:00Z"
     },
     {
       "video_file": "output_1795868565_captioned_1795868565.mp4",
