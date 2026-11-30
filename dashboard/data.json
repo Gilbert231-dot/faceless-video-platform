@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-29T13:00:58Z",
+  "generated_at": "2026-11-30T09:56:05Z",
   "total_stories": 367,
-  "unused_stories": 160,
-  "used_stories": 207,
+  "unused_stories": 159,
+  "used_stories": 208,
   "low_bank": false,
   "threshold": 100,
-  "days_of_stories": 80,
+  "days_of_stories": 79,
   "runway_date": "2027-02-17",
   "videos_per_day": 2,
   "oldest_added_at": null,
@@ -32,14 +32,14 @@
       "unused": 15
     },
     {
-      "name": "AmItheAsshole",
+      "name": "offmychest",
       "total": 14,
       "unused": 14
     },
     {
-      "name": "offmychest",
-      "total": 14,
-      "unused": 14
+      "name": "AmItheAsshole",
+      "total": 13,
+      "unused": 13
     },
     {
       "name": "tifu",
@@ -47,13 +47,13 @@
       "unused": 12
     },
     {
-      "name": "unpopularopinion",
-      "total": 12,
+      "name": "AITAH",
+      "total": 10,
       "unused": 10
     },
     {
-      "name": "AITAH",
-      "total": 10,
+      "name": "unpopularopinion",
+      "total": 12,
       "unused": 10
     },
     {
@@ -80,6 +80,11 @@
       "name": "pettyrevenge",
       "total": 2,
       "unused": 1
+    },
+    {
+      "name": "AmItheAsshole",
+      "total": 14,
+      "unused": 14
     },
     {
       "name": "TalesFromRetail",
@@ -703,19 +708,21 @@
     }
   ],
   "schedule": {
-    "next_index": 237
+    "next_index": 238
   },
   "youtube": {
     "privacy": "public",
     "slots": [
+      "15:00",
       "03:00",
       "12:00",
       "18:00",
       "23:00",
-      "21:00",
-      "15:00"
+      "21:00"
     ],
     "next_publish_utc": [
+      "2026-11-30T15:00:00Z",
+      "2026-12-01T15:00:00Z",
       "2026-11-30T03:00:00Z",
       "2026-12-01T03:00:00Z",
       "2026-11-29T18:00:00Z",
@@ -725,7 +732,6 @@
       "2026-11-29T21:00:00Z",
       "2026-11-30T21:00:00Z",
       "2026-11-29T15:00:00Z",
-      "2026-11-30T15:00:00Z",
       "2026-11-29T03:00:00Z",
       "2026-11-28T23:00:00Z",
       "2026-11-28T18:00:00Z",
@@ -916,6 +922,30 @@
   },
   "videos": [
     {
+      "video_file": "output_1796032505_captioned_1796032505.mp4",
+      "title": "[FULL STORY] I warned him three times—now he’s $740 overdue, and I’m furious.",
+      "subreddit": "AmItheAsshole",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122139242811447442",
+      "url": "https://www.facebook.com/reel/1465565155081063",
+      "posted_at": "2026-11-30T09:56:05Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-30T15:00:00Z"
+    },
+    {
+      "video_file": "output_1796032505_captioned_1796032505.mp4",
+      "title": "[FULL STORY] I warned him three times—now he’s $740 overdue, and I’m furious.",
+      "subreddit": "AmItheAsshole",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "LFNvV5uz4yg",
+      "url": "https://youtu.be/LFNvV5uz4yg",
+      "posted_at": "2026-11-30T09:55:49Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-30T15:00:00Z"
+    },
+    {
       "video_file": "output_1795957136_captioned_1795957136.mp4",
       "title": "[FULL STORY] “After quitting my meat job, my manager exposed a shocking, deadly secret.”",
       "subreddit": "TalesFromRetail",
@@ -924,18 +954,6 @@
       "video_id": "122139093687447442",
       "url": "https://www.facebook.com/reel/1614096777156881",
       "posted_at": "2026-11-29T13:00:58Z",
-      "hook_score": 39,
-      "publish_at": "2026-11-30T03:00:00Z"
-    },
-    {
-      "video_file": "output_1795957136_captioned_1795957136.mp4",
-      "title": "[FULL STORY] “After quitting my meat job, my manager exposed a shocking, deadly secret.”",
-      "subreddit": "TalesFromRetail",
-      "platform": "youtube",
-      "status": "posted",
-      "video_id": "kCtAzxd9ByY",
-      "url": "https://youtu.be/kCtAzxd9ByY",
-      "posted_at": "2026-11-29T12:59:48Z",
       "hook_score": 39,
       "publish_at": "2026-11-30T03:00:00Z"
     },
@@ -1022,6 +1040,18 @@
       "posted_at": "2026-11-28T09:45:35Z",
       "hook_score": 47,
       "publish_at": "2026-11-28T15:00:00Z"
+    },
+    {
+      "video_file": "output_1795957136_captioned_1795957136.mp4",
+      "title": "[FULL STORY] “After quitting my meat job, my manager exposed a shocking, deadly secret.”",
+      "subreddit": "TalesFromRetail",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "kCtAzxd9ByY",
+      "url": "https://youtu.be/kCtAzxd9ByY",
+      "posted_at": "2026-11-29T12:59:48Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-30T03:00:00Z"
     },
     {
       "video_file": "output_1795793534_captioned_1795793534.mp4",
