@@ -1,45 +1,335 @@
 {
-  "generated_at": "2026-09-19T11:54:10Z",
+  "generated_at": "2026-11-29T13:00:58Z",
   "total_stories": 367,
-  "unused_stories": 295,
-  "used_stories": 72,
+  "unused_stories": 160,
+  "used_stories": 207,
   "low_bank": false,
   "threshold": 100,
-  "days_of_stories": 147,
-  "runway_date": "2027-02-13",
+  "days_of_stories": 80,
+  "runway_date": "2027-02-17",
   "videos_per_day": 2,
   "oldest_added_at": null,
   "newest_added_at": null,
   "subreddits": [
     {
-      "name": "TalesFromRetail",
-      "total": 25,
-      "unused": 25
-    },
-    {
       "name": "TrueOffMyChest",
-      "total": 25,
-      "unused": 24
+      "total": 22,
+      "unused": 21
     },
     {
-      "name": "AITAH",
-      "total": 24,
-      "unused": 24
+      "name": "self",
+      "total": 21,
+      "unused": 21
+    },
+    {
+      "name": "confession",
+      "total": 17,
+      "unused": 17
+    },
+    {
+      "name": "relationship_advice",
+      "total": 15,
+      "unused": 15
+    },
+    {
+      "name": "AmItheAsshole",
+      "total": 14,
+      "unused": 14
     },
     {
       "name": "offmychest",
-      "total": 24,
-      "unused": 24
-    },
-    {
-      "name": "TalesFromTheFrontDesk",
-      "total": 23,
-      "unused": 23
+      "total": 14,
+      "unused": 14
     },
     {
       "name": "tifu",
+      "total": 12,
+      "unused": 12
+    },
+    {
+      "name": "unpopularopinion",
+      "total": 12,
+      "unused": 10
+    },
+    {
+      "name": "AITAH",
+      "total": 10,
+      "unused": 10
+    },
+    {
+      "name": "EntitledPeople",
+      "total": 9,
+      "unused": 9
+    },
+    {
+      "name": "TalesFromTheFrontDesk",
+      "total": 9,
+      "unused": 9
+    },
+    {
+      "name": "TalesFromRetail",
+      "total": 6,
+      "unused": 6
+    },
+    {
+      "name": "MaliciousCompliance",
+      "total": 1,
+      "unused": 1
+    },
+    {
+      "name": "pettyrevenge",
+      "total": 2,
+      "unused": 1
+    },
+    {
+      "name": "TalesFromRetail",
+      "total": 7,
+      "unused": 7
+    },
+    {
+      "name": "TalesFromTheFrontDesk",
+      "total": 10,
+      "unused": 10
+    },
+    {
+      "name": "relationship_advice",
+      "total": 16,
+      "unused": 16
+    },
+    {
+      "name": "confession",
+      "total": 18,
+      "unused": 18
+    },
+    {
+      "name": "AmItheAsshole",
+      "total": 15,
+      "unused": 15
+    },
+    {
+      "name": "TalesFromRetail",
+      "total": 8,
+      "unused": 8
+    },
+    {
+      "name": "AITAH",
+      "total": 11,
+      "unused": 11
+    },
+    {
+      "name": "tifu",
+      "total": 13,
+      "unused": 13
+    },
+    {
+      "name": "AITAH",
+      "total": 12,
+      "unused": 12
+    },
+    {
+      "name": "pettyrevenge",
+      "total": 3,
+      "unused": 2
+    },
+    {
+      "name": "offmychest",
+      "total": 15,
+      "unused": 15
+    },
+    {
+      "name": "TalesFromRetail",
+      "total": 9,
+      "unused": 9
+    },
+    {
+      "name": "TrueOffMyChest",
       "total": 23,
-      "unused": 23
+      "unused": 22
+    },
+    {
+      "name": "AITAH",
+      "total": 13,
+      "unused": 13
+    },
+    {
+      "name": "unpopularopinion",
+      "total": 13,
+      "unused": 11
+    },
+    {
+      "name": "TalesFromTheFrontDesk",
+      "total": 11,
+      "unused": 11
+    },
+    {
+      "name": "AITAH",
+      "total": 14,
+      "unused": 14
+    },
+    {
+      "name": "AITAH",
+      "total": 15,
+      "unused": 15
+    },
+    {
+      "name": "TalesFromRetail",
+      "total": 10,
+      "unused": 10
+    },
+    {
+      "name": "TalesFromTheFrontDesk",
+      "total": 12,
+      "unused": 12
+    },
+    {
+      "name": "relationship_advice",
+      "total": 17,
+      "unused": 17
+    },
+    {
+      "name": "MaliciousCompliance",
+      "total": 2,
+      "unused": 2
+    },
+    {
+      "name": "TalesFromTheFrontDesk",
+      "total": 13,
+      "unused": 13
+    },
+    {
+      "name": "TalesFromTheFrontDesk",
+      "total": 14,
+      "unused": 14
+    },
+    {
+      "name": "EntitledPeople",
+      "total": 10,
+      "unused": 10
+    },
+    {
+      "name": "AmItheAsshole",
+      "total": 16,
+      "unused": 16
+    },
+    {
+      "name": "offmychest",
+      "total": 16,
+      "unused": 16
+    },
+    {
+      "name": "offmychest",
+      "total": 17,
+      "unused": 17
+    },
+    {
+      "name": "TalesFromTheFrontDesk",
+      "total": 15,
+      "unused": 15
+    },
+    {
+      "name": "tifu",
+      "total": 14,
+      "unused": 14
+    },
+    {
+      "name": "AITAH",
+      "total": 16,
+      "unused": 16
+    },
+    {
+      "name": "TalesFromTheFrontDesk",
+      "total": 16,
+      "unused": 16
+    },
+    {
+      "name": "AmItheAsshole",
+      "total": 17,
+      "unused": 17
+    },
+    {
+      "name": "TalesFromRetail",
+      "total": 11,
+      "unused": 11
+    },
+    {
+      "name": "TalesFromTheFrontDesk",
+      "total": 17,
+      "unused": 17
+    },
+    {
+      "name": "relationship_advice",
+      "total": 18,
+      "unused": 18
+    },
+    {
+      "name": "TalesFromRetail",
+      "total": 12,
+      "unused": 12
+    },
+    {
+      "name": "AITAH",
+      "total": 17,
+      "unused": 17
+    },
+    {
+      "name": "offmychest",
+      "total": 18,
+      "unused": 18
+    },
+    {
+      "name": "relationship_advice",
+      "total": 19,
+      "unused": 19
+    },
+    {
+      "name": "tifu",
+      "total": 15,
+      "unused": 15
+    },
+    {
+      "name": "unpopularopinion",
+      "total": 14,
+      "unused": 12
+    },
+    {
+      "name": "TalesFromTheFrontDesk",
+      "total": 18,
+      "unused": 18
+    },
+    {
+      "name": "EntitledPeople",
+      "total": 11,
+      "unused": 11
+    },
+    {
+      "name": "TalesFromTheFrontDesk",
+      "total": 19,
+      "unused": 19
+    },
+    {
+      "name": "confession",
+      "total": 19,
+      "unused": 19
+    },
+    {
+      "name": "offmychest",
+      "total": 19,
+      "unused": 19
+    },
+    {
+      "name": "TalesFromTheFrontDesk",
+      "total": 20,
+      "unused": 20
+    },
+    {
+      "name": "TalesFromRetail",
+      "total": 13,
+      "unused": 13
+    },
+    {
+      "name": "TalesFromRetail",
+      "total": 14,
+      "unused": 14
     },
     {
       "name": "self",
@@ -47,14 +337,244 @@
       "unused": 22
     },
     {
+      "name": "EntitledPeople",
+      "total": 12,
+      "unused": 12
+    },
+    {
+      "name": "tifu",
+      "total": 16,
+      "unused": 16
+    },
+    {
+      "name": "confession",
+      "total": 20,
+      "unused": 20
+    },
+    {
+      "name": "offmychest",
+      "total": 20,
+      "unused": 20
+    },
+    {
+      "name": "TalesFromRetail",
+      "total": 15,
+      "unused": 15
+    },
+    {
+      "name": "relationship_advice",
+      "total": 20,
+      "unused": 20
+    },
+    {
+      "name": "AITAH",
+      "total": 18,
+      "unused": 18
+    },
+    {
+      "name": "AmItheAsshole",
+      "total": 18,
+      "unused": 18
+    },
+    {
+      "name": "EntitledPeople",
+      "total": 13,
+      "unused": 13
+    },
+    {
+      "name": "pettyrevenge",
+      "total": 4,
+      "unused": 3
+    },
+    {
+      "name": "TalesFromRetail",
+      "total": 16,
+      "unused": 16
+    },
+    {
+      "name": "unpopularopinion",
+      "total": 15,
+      "unused": 13
+    },
+    {
+      "name": "relationship_advice",
+      "total": 21,
+      "unused": 21
+    },
+    {
+      "name": "tifu",
+      "total": 17,
+      "unused": 17
+    },
+    {
+      "name": "unpopularopinion",
+      "total": 16,
+      "unused": 14
+    },
+    {
+      "name": "TalesFromRetail",
+      "total": 17,
+      "unused": 17
+    },
+    {
+      "name": "tifu",
+      "total": 18,
+      "unused": 18
+    },
+    {
+      "name": "TrueOffMyChest",
+      "total": 24,
+      "unused": 23
+    },
+    {
+      "name": "AmItheAsshole",
+      "total": 19,
+      "unused": 19
+    },
+    {
+      "name": "offmychest",
+      "total": 21,
+      "unused": 21
+    },
+    {
+      "name": "TalesFromRetail",
+      "total": 18,
+      "unused": 18
+    },
+    {
+      "name": "pettyrevenge",
+      "total": 5,
+      "unused": 4
+    },
+    {
+      "name": "TalesFromRetail",
+      "total": 19,
+      "unused": 19
+    },
+    {
+      "name": "ProRevenge",
+      "total": 1,
+      "unused": 1
+    },
+    {
+      "name": "TalesFromTheFrontDesk",
+      "total": 21,
+      "unused": 21
+    },
+    {
+      "name": "TalesFromRetail",
+      "total": 20,
+      "unused": 20
+    },
+    {
+      "name": "MaliciousCompliance",
+      "total": 3,
+      "unused": 3
+    },
+    {
+      "name": "AITAH",
+      "total": 19,
+      "unused": 19
+    },
+    {
+      "name": "unpopularopinion",
+      "total": 17,
+      "unused": 15
+    },
+    {
+      "name": "TalesFromRetail",
+      "total": 21,
+      "unused": 21
+    },
+    {
+      "name": "tifu",
+      "total": 19,
+      "unused": 19
+    },
+    {
+      "name": "unpopularopinion",
+      "total": 18,
+      "unused": 16
+    },
+    {
+      "name": "AITAH",
+      "total": 20,
+      "unused": 20
+    },
+    {
+      "name": "unpopularopinion",
+      "total": 19,
+      "unused": 17
+    },
+    {
+      "name": "AITAH",
+      "total": 21,
+      "unused": 21
+    },
+    {
+      "name": "AmItheAsshole",
+      "total": 20,
+      "unused": 20
+    },
+    {
+      "name": "EntitledPeople",
+      "total": 14,
+      "unused": 14
+    },
+    {
       "name": "relationship_advice",
       "total": 22,
       "unused": 22
     },
     {
-      "name": "unpopularopinion",
-      "total": 24,
+      "name": "EntitledPeople",
+      "total": 15,
+      "unused": 15
+    },
+    {
+      "name": "TalesFromTheFrontDesk",
+      "total": 22,
       "unused": 22
+    },
+    {
+      "name": "AITAH",
+      "total": 22,
+      "unused": 22
+    },
+    {
+      "name": "TalesFromTheFrontDesk",
+      "total": 23,
+      "unused": 23
+    },
+    {
+      "name": "TrueOffMyChest",
+      "total": 25,
+      "unused": 24
+    },
+    {
+      "name": "TalesFromRetail",
+      "total": 22,
+      "unused": 22
+    },
+    {
+      "name": "unpopularopinion",
+      "total": 20,
+      "unused": 18
+    },
+    {
+      "name": "offmychest",
+      "total": 22,
+      "unused": 22
+    },
+    {
+      "name": "tifu",
+      "total": 20,
+      "unused": 20
+    },
+    {
+      "name": "AmItheAsshole",
+      "total": 21,
+      "unused": 21
     },
     {
       "name": "AmItheAsshole",
@@ -67,19 +587,114 @@
       "unused": 21
     },
     {
+      "name": "pettyrevenge",
+      "total": 6,
+      "unused": 5
+    },
+    {
+      "name": "pettyrevenge",
+      "total": 7,
+      "unused": 6
+    },
+    {
+      "name": "offmychest",
+      "total": 23,
+      "unused": 23
+    },
+    {
+      "name": "pettyrevenge",
+      "total": 8,
+      "unused": 7
+    },
+    {
+      "name": "unpopularopinion",
+      "total": 21,
+      "unused": 19
+    },
+    {
+      "name": "MaliciousCompliance",
+      "total": 4,
+      "unused": 4
+    },
+    {
+      "name": "offmychest",
+      "total": 24,
+      "unused": 24
+    },
+    {
+      "name": "MaliciousCompliance",
+      "total": 5,
+      "unused": 5
+    },
+    {
+      "name": "unpopularopinion",
+      "total": 22,
+      "unused": 20
+    },
+    {
+      "name": "tifu",
+      "total": 21,
+      "unused": 21
+    },
+    {
+      "name": "MaliciousCompliance",
+      "total": 6,
+      "unused": 6
+    },
+    {
+      "name": "MaliciousCompliance",
+      "total": 7,
+      "unused": 7
+    },
+    {
+      "name": "tifu",
+      "total": 22,
+      "unused": 22
+    },
+    {
+      "name": "ProRevenge",
+      "total": 2,
+      "unused": 2
+    },
+    {
+      "name": "MaliciousCompliance",
+      "total": 8,
+      "unused": 8
+    },
+    {
+      "name": "pettyrevenge",
+      "total": 9,
+      "unused": 8
+    },
+    {
+      "name": "ProRevenge",
+      "total": 3,
+      "unused": 3
+    },
+    {
       "name": "EntitledPeople",
       "total": 16,
       "unused": 16
     },
     {
-      "name": "MaliciousCompliance",
-      "total": 11,
-      "unused": 11
+      "name": "unpopularopinion",
+      "total": 23,
+      "unused": 21
     },
     {
-      "name": "pettyrevenge",
-      "total": 11,
-      "unused": 10
+      "name": "AITAH",
+      "total": 23,
+      "unused": 23
+    },
+    {
+      "name": "ProRevenge",
+      "total": 4,
+      "unused": 4
+    },
+    {
+      "name": "tifu",
+      "total": 23,
+      "unused": 23
     },
     {
       "name": "ProRevenge",
@@ -88,153 +703,3413 @@
     }
   ],
   "schedule": {
-    "next_index": 101
+    "next_index": 237
   },
   "youtube": {
     "privacy": "public",
     "slots": [
-      "03:00"
+      "03:00",
+      "12:00",
+      "18:00",
+      "23:00",
+      "21:00",
+      "15:00"
     ],
     "next_publish_utc": [
-      "2026-09-20T03:00:00Z",
-      "2026-09-21T03:00:00Z"
+      "2026-11-30T03:00:00Z",
+      "2026-12-01T03:00:00Z",
+      "2026-11-29T18:00:00Z",
+      "2026-11-30T12:00:00Z",
+      "2026-11-29T23:00:00Z",
+      "2026-11-30T23:00:00Z",
+      "2026-11-29T21:00:00Z",
+      "2026-11-30T21:00:00Z",
+      "2026-11-29T15:00:00Z",
+      "2026-11-30T15:00:00Z",
+      "2026-11-29T03:00:00Z",
+      "2026-11-28T23:00:00Z",
+      "2026-11-28T18:00:00Z",
+      "2026-11-29T12:00:00Z",
+      "2026-11-28T21:00:00Z",
+      "2026-11-28T15:00:00Z",
+      "2026-11-28T03:00:00Z",
+      "2026-11-27T23:00:00Z",
+      "2026-11-27T18:00:00Z",
+      "2026-11-28T12:00:00Z",
+      "2026-11-27T21:00:00Z",
+      "2026-11-27T15:00:00Z",
+      "2026-11-27T03:00:00Z",
+      "2026-11-26T23:00:00Z",
+      "2026-11-26T18:00:00Z",
+      "2026-11-27T12:00:00Z",
+      "2026-11-26T21:00:00Z",
+      "2026-11-26T15:00:00Z",
+      "2026-11-26T03:00:00Z",
+      "2026-11-25T23:00:00Z",
+      "2026-11-25T18:00:00Z",
+      "2026-11-26T12:00:00Z",
+      "2026-11-25T21:00:00Z",
+      "2026-11-25T15:00:00Z",
+      "2026-11-25T03:00:00Z",
+      "2026-11-24T18:00:00Z",
+      "2026-11-25T12:00:00Z",
+      "2026-11-24T23:00:00Z",
+      "2026-11-24T21:00:00Z",
+      "2026-11-24T15:00:00Z",
+      "2026-11-24T03:00:00Z",
+      "2026-11-23T18:00:00Z",
+      "2026-11-24T12:00:00Z",
+      "2026-11-23T23:00:00Z",
+      "2026-11-23T21:00:00Z",
+      "2026-11-23T15:00:00Z",
+      "2026-11-23T03:00:00Z",
+      "2026-11-22T18:00:00Z",
+      "2026-11-23T12:00:00Z",
+      "2026-11-22T23:00:00Z",
+      "2026-11-22T21:00:00Z",
+      "2026-11-22T15:00:00Z",
+      "2026-11-22T03:00:00Z",
+      "2026-11-21T23:00:00Z",
+      "2026-11-21T18:00:00Z",
+      "2026-11-22T12:00:00Z",
+      "2026-11-21T21:00:00Z",
+      "2026-11-21T15:00:00Z",
+      "2026-11-21T03:00:00Z",
+      "2026-11-20T23:00:00Z",
+      "2026-11-20T18:00:00Z",
+      "2026-11-21T12:00:00Z",
+      "2026-11-20T21:00:00Z",
+      "2026-11-20T15:00:00Z",
+      "2026-11-20T03:00:00Z",
+      "2026-11-19T23:00:00Z",
+      "2026-11-19T18:00:00Z",
+      "2026-11-20T12:00:00Z",
+      "2026-11-19T21:00:00Z",
+      "2026-11-19T15:00:00Z",
+      "2026-11-19T03:00:00Z",
+      "2026-11-18T23:00:00Z",
+      "2026-11-18T18:00:00Z",
+      "2026-11-19T12:00:00Z",
+      "2026-11-18T21:00:00Z",
+      "2026-11-18T15:00:00Z",
+      "2026-11-18T03:00:00Z",
+      "2026-11-17T18:00:00Z",
+      "2026-11-18T12:00:00Z",
+      "2026-11-17T23:00:00Z",
+      "2026-11-17T21:00:00Z",
+      "2026-11-17T15:00:00Z",
+      "2026-11-17T03:00:00Z",
+      "2026-11-16T18:00:00Z",
+      "2026-11-17T12:00:00Z",
+      "2026-11-16T23:00:00Z",
+      "2026-11-16T21:00:00Z",
+      "2026-11-16T15:00:00Z",
+      "2026-11-16T03:00:00Z",
+      "2026-11-15T18:00:00Z",
+      "2026-11-16T12:00:00Z",
+      "2026-11-15T23:00:00Z",
+      "2026-11-15T21:00:00Z",
+      "2026-11-15T15:00:00Z",
+      "2026-11-15T03:00:00Z",
+      "2026-11-14T23:00:00Z",
+      "2026-11-14T12:00:00Z",
+      "2026-11-14T18:00:00Z",
+      "2026-11-14T21:00:00Z",
+      "2026-11-14T15:00:00Z",
+      "2026-11-14T03:00:00Z",
+      "2026-11-13T23:00:00Z",
+      "2026-11-13T18:00:00Z",
+      "2026-11-13T21:00:00Z",
+      "2026-11-13T15:00:00Z",
+      "2026-11-13T03:00:00Z",
+      "2026-11-12T23:00:00Z",
+      "2026-11-12T18:00:00Z",
+      "2026-11-13T12:00:00Z",
+      "2026-11-12T21:00:00Z",
+      "2026-11-12T15:00:00Z",
+      "2026-11-12T03:00:00Z",
+      "2026-11-11T23:00:00Z",
+      "2026-11-11T18:00:00Z",
+      "2026-11-12T12:00:00Z",
+      "2026-11-11T21:00:00Z",
+      "2026-11-11T15:00:00Z",
+      "2026-11-11T03:00:00Z",
+      "2026-11-10T23:00:00Z",
+      "2026-11-10T18:00:00Z",
+      "2026-11-11T12:00:00Z",
+      "2026-11-10T21:00:00Z",
+      "2026-11-10T15:00:00Z",
+      "2026-11-10T03:00:00Z",
+      "2026-11-09T18:00:00Z",
+      "2026-11-10T12:00:00Z",
+      "2026-11-09T23:00:00Z",
+      "2026-11-09T21:00:00Z",
+      "2026-11-09T15:00:00Z",
+      "2026-11-09T03:00:00Z",
+      "2026-11-08T23:00:00Z",
+      "2026-11-08T12:00:00Z",
+      "2026-11-08T18:00:00Z",
+      "2026-11-08T21:00:00Z",
+      "2026-11-08T15:00:00Z",
+      "2026-10-02T12:00:00Z",
+      "2026-10-02T18:00:00Z",
+      "2026-10-02T03:00:00Z",
+      "2026-10-03T03:00:00Z",
+      "2026-10-01T23:00:00Z",
+      "2026-10-02T23:00:00Z",
+      "2026-10-01T12:00:00Z",
+      "2026-10-01T18:00:00Z",
+      "2026-10-01T21:00:00Z",
+      "2026-10-02T21:00:00Z",
+      "2026-10-01T15:00:00Z",
+      "2026-10-02T15:00:00Z",
+      "2026-10-01T03:00:00Z",
+      "2026-09-30T12:00:00Z",
+      "2026-09-30T18:00:00Z",
+      "2026-09-30T23:00:00Z",
+      "2026-09-30T21:00:00Z",
+      "2026-09-30T15:00:00Z",
+      "2026-09-30T03:00:00Z",
+      "2026-09-29T12:00:00Z",
+      "2026-09-29T18:00:00Z",
+      "2026-09-29T23:00:00Z",
+      "2026-09-29T21:00:00Z",
+      "2026-09-29T15:00:00Z",
+      "2026-09-29T03:00:00Z",
+      "2026-09-28T12:00:00Z",
+      "2026-09-28T18:00:00Z",
+      "2026-09-28T23:00:00Z",
+      "2026-09-28T21:00:00Z",
+      "2026-09-28T15:00:00Z",
+      "2026-09-28T03:00:00Z",
+      "2026-09-27T12:00:00Z",
+      "2026-09-27T18:00:00Z",
+      "2026-09-27T23:00:00Z",
+      "2026-09-27T21:00:00Z",
+      "2026-09-27T15:00:00Z",
+      "2026-09-27T03:00:00Z",
+      "2026-09-26T23:00:00Z",
+      "2026-09-26T21:00:00Z",
+      "2026-09-26T12:00:00Z",
+      "2026-09-26T18:00:00Z",
+      "2026-09-26T15:00:00Z",
+      "2026-09-26T03:00:00Z",
+      "2026-09-25T23:00:00Z",
+      "2026-09-25T12:00:00Z",
+      "2026-09-25T18:00:00Z",
+      "2026-09-25T21:00:00Z",
+      "2026-09-25T15:00:00Z",
+      "2026-09-25T03:00:00Z",
+      "2026-09-24T23:00:00Z",
+      "2026-09-24T12:00:00Z",
+      "2026-09-24T18:00:00Z",
+      "2026-09-24T21:00:00Z",
+      "2026-09-24T15:00:00Z",
+      "2026-09-24T03:00:00Z",
+      "2026-09-23T23:00:00Z",
+      "2026-09-23T12:00:00Z",
+      "2026-09-23T18:00:00Z",
+      "2026-09-23T21:00:00Z",
+      "2026-09-23T15:00:00Z",
+      "2026-09-23T03:00:00Z"
     ]
   },
   "videos": [
     {
-      "video_file": "output_1789818687_captioned_1789818687.mp4",
-      "title": "[FULL STORY] I thought Miami was paradise—then the city betrayed me.",
-      "subreddit": "unpopularopinion",
+      "video_file": "output_1795957136_captioned_1795957136.mp4",
+      "title": "[FULL STORY] “After quitting my meat job, my manager exposed a shocking, deadly secret.”",
+      "subreddit": "TalesFromRetail",
       "platform": "facebook",
       "status": "posted",
-      "video_id": "122113343505447442",
-      "url": "https://www.facebook.com/reel/3287568268097647",
-      "posted_at": "2026-09-19T11:54:10Z",
+      "video_id": "122139093687447442",
+      "url": "https://www.facebook.com/reel/1614096777156881",
+      "posted_at": "2026-11-29T13:00:58Z",
       "hook_score": 39,
-      "publish_at": "2026-09-20T03:00:00Z"
+      "publish_at": "2026-11-30T03:00:00Z"
     },
     {
-      "video_file": "output_1789818687_captioned_1789818687.mp4",
-      "title": "[FULL STORY] I thought Miami was paradise—then the city betrayed me.",
-      "subreddit": "unpopularopinion",
+      "video_file": "output_1795957136_captioned_1795957136.mp4",
+      "title": "[FULL STORY] “After quitting my meat job, my manager exposed a shocking, deadly secret.”",
+      "subreddit": "TalesFromRetail",
       "platform": "youtube",
       "status": "posted",
-      "video_id": "cgxm3wRXANg",
-      "url": "https://youtu.be/cgxm3wRXANg",
-      "posted_at": "2026-09-19T11:52:21Z",
+      "video_id": "kCtAzxd9ByY",
+      "url": "https://youtu.be/kCtAzxd9ByY",
+      "posted_at": "2026-11-29T12:59:48Z",
       "hook_score": 39,
-      "publish_at": "2026-09-20T03:00:00Z"
+      "publish_at": "2026-11-30T03:00:00Z"
     },
     {
-      "video_file": "output_1789813467_captioned_1789813467.mp4",
-      "title": "[FULL STORY] I left 100€ in my car, then my SIL’s boyfriend stole everything.",
+      "video_file": "output_1795952974_captioned_1795952974.mp4",
+      "title": "[FULL STORY] \"Posting podcasts, surveys, homework got me BANNED—my life is RUINED.\"",
+      "subreddit": "TalesFromTheFrontDesk",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122139081729447442",
+      "url": "https://www.facebook.com/reel/2151115025507718",
+      "posted_at": "2026-11-29T11:50:26Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-29T23:00:00Z"
+    },
+    {
+      "video_file": "output_1795949692_captioned_1795949692.mp4",
+      "title": "[FULL STORY] My twin’s revenge: she turned my parents against me—now I’m left alone.",
+      "subreddit": "relationship_advice",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "1159776746499575",
+      "url": "https://www.facebook.com/1272041649331476/videos/1159776746499575",
+      "posted_at": "2026-11-29T10:58:54Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-29T21:00:00Z"
+    },
+    {
+      "video_file": "output_1795942490_captioned_1795942490.mp4",
+      "title": "[FULL STORY] I short‑sold, destroyed my family’s future—now I’m trapped, begging for help.",
+      "subreddit": "confession",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122139057177447442",
+      "url": "https://www.facebook.com/reel/3574453522714390",
+      "posted_at": "2026-11-29T08:55:57Z",
+      "hook_score": 52,
+      "publish_at": "2026-11-29T15:00:00Z"
+    },
+    {
+      "video_file": "output_1795873897_captioned_1795873897.mp4",
+      "title": "[FULL STORY] I demanded a new gift after family got our names wrong—unbelievable fallout!",
+      "subreddit": "AmItheAsshole",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122138932347447442",
+      "url": "https://www.facebook.com/reel/1147898164760880",
+      "posted_at": "2026-11-28T13:54:07Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-29T03:00:00Z"
+    },
+    {
+      "video_file": "output_1795868565_captioned_1795868565.mp4",
+      "title": "[FULL STORY] He threatened to punch me over a burger discount—this shocked everyone.",
+      "subreddit": "TalesFromRetail",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122138921169447442",
+      "url": "https://www.facebook.com/reel/1493887306034224",
+      "posted_at": "2026-11-28T12:24:13Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-28T23:00:00Z"
+    },
+    {
+      "video_file": "output_1795864352_captioned_1795864352.mp4",
+      "title": "[FULL STORY] I donated my guitar, now my friend demands it back—shocking twist.",
       "subreddit": "AITAH",
       "platform": "facebook",
       "status": "posted",
-      "video_id": "122113320513447442",
-      "url": "https://www.facebook.com/reel/4485997764951457",
-      "posted_at": "2026-09-19T10:27:47Z",
-      "hook_score": 52,
-      "publish_at": "2026-09-19T23:00:00Z"
+      "video_id": "122138911851447442",
+      "url": "https://www.facebook.com/reel/1508292247939171",
+      "posted_at": "2026-11-28T11:15:00Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-28T21:00:00Z"
     },
     {
-      "video_file": "output_1789813467_captioned_1789813467.mp4",
-      "title": "[FULL STORY] I left 100€ in my car, then my SIL’s boyfriend stole everything.",
-      "subreddit": "AITAH",
-      "platform": "youtube",
+      "video_file": "output_1795858963_captioned_1795858963.mp4",
+      "title": "[FULL STORY] \"Almost blinded myself—my eyes betrayed me after 20 years of neglect, and it got worse…\"",
+      "subreddit": "tifu",
+      "platform": "facebook",
       "status": "posted",
-      "video_id": "xGfJoRPVnIA",
-      "url": "https://youtu.be/xGfJoRPVnIA",
-      "posted_at": "2026-09-19T10:25:42Z",
-      "hook_score": 52,
-      "publish_at": "2026-09-19T23:00:00Z"
+      "video_id": "1864698134539025",
+      "url": "https://www.facebook.com/1272041649331476/videos/1864698134539025",
+      "posted_at": "2026-11-28T09:45:35Z",
+      "hook_score": 47,
+      "publish_at": "2026-11-28T15:00:00Z"
     },
     {
-      "video_file": "output_1789800732_captioned_1789800732.mp4",
-      "title": "[FULL STORY] My new coworker’s wrath exploded—now I’m stuck in a nightmare I can’t escape.",
+      "video_file": "output_1795793534_captioned_1795793534.mp4",
+      "title": "[FULL STORY] I thought I could post, but moderators ruined my plan.",
+      "subreddit": "AITAH",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122138781771447442",
+      "url": "https://www.facebook.com/reel/1154256896980899",
+      "posted_at": "2026-11-27T15:34:58Z",
+      "hook_score": 52,
+      "publish_at": "2026-11-28T03:00:00Z"
+    },
+    {
+      "video_file": "output_1795787586_captioned_1795787586.mp4",
+      "title": "[FULL STORY] \"Pat betrayed my love; I planned revenge that turned my life upside down.\"",
       "subreddit": "pettyrevenge",
       "platform": "facebook",
       "status": "posted",
-      "video_id": "4690356181193199",
-      "url": "https://www.facebook.com/1272041649331476/videos/4690356181193199",
-      "posted_at": "2026-09-19T06:55:57Z",
-      "hook_score": 13,
-      "publish_at": "2026-09-19T15:00:00Z"
+      "video_id": "122138770695447442",
+      "url": "https://www.facebook.com/reel/1706203677686647",
+      "posted_at": "2026-11-27T13:54:12Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-27T23:00:00Z"
     },
     {
-      "video_file": "output_1789800732_captioned_1789800732.mp4",
-      "title": "[FULL STORY] My new coworker’s wrath exploded—now I’m stuck in a nightmare I can’t escape.",
+      "video_file": "output_1795783394_captioned_1795783394.mp4",
+      "title": "[FULL STORY] My 640‑lb secret finally exposed—my world collapsed after one donut.",
+      "subreddit": "offmychest",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122138761059447442",
+      "url": "https://www.facebook.com/reel/1166135359706001",
+      "posted_at": "2026-11-27T12:44:42Z",
+      "hook_score": 52,
+      "publish_at": "2026-11-27T21:00:00Z"
+    },
+    {
+      "video_file": "output_1795952974_captioned_1795952974.mp4",
+      "title": "[FULL STORY] \"Posting podcasts, surveys, homework got me BANNED—my life is RUINED.\"",
+      "subreddit": "TalesFromTheFrontDesk",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "5dO6TFfYYvE",
+      "url": "https://youtu.be/5dO6TFfYYvE",
+      "posted_at": "2026-11-29T11:50:18Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-29T23:00:00Z"
+    },
+    {
+      "video_file": "output_1795949692_captioned_1795949692.mp4",
+      "title": "[FULL STORY] My twin’s revenge: she turned my parents against me—now I’m left alone.",
+      "subreddit": "relationship_advice",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "JvKxO_lFtjo",
+      "url": "https://youtu.be/JvKxO_lFtjo",
+      "posted_at": "2026-11-29T10:55:48Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-29T21:00:00Z"
+    },
+    {
+      "video_file": "output_1795942490_captioned_1795942490.mp4",
+      "title": "[FULL STORY] I short‑sold, destroyed my family’s future—now I’m trapped, begging for help.",
+      "subreddit": "confession",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "ee2DKW9vmzM",
+      "url": "https://youtu.be/ee2DKW9vmzM",
+      "posted_at": "2026-11-29T08:55:37Z",
+      "hook_score": 52,
+      "publish_at": "2026-11-29T15:00:00Z"
+    },
+    {
+      "video_file": "output_1795778449_captioned_1795778449.mp4",
+      "title": "[FULL STORY] I can't believe how this 10-year anniversary exposed the darkest secret behind r/TalesFromRetail…",
+      "subreddit": "TalesFromRetail",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "1893377808211934",
+      "url": "https://www.facebook.com/1272041649331476/videos/1893377808211934",
+      "posted_at": "2026-11-27T11:25:01Z",
+      "hook_score": 52,
+      "publish_at": "2026-11-27T15:00:00Z"
+    },
+    {
+      "video_file": "output_1795873897_captioned_1795873897.mp4",
+      "title": "[FULL STORY] I demanded a new gift after family got our names wrong—unbelievable fallout!",
+      "subreddit": "AmItheAsshole",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "mCPafVgQXRo",
+      "url": "https://youtu.be/mCPafVgQXRo",
+      "posted_at": "2026-11-28T13:52:44Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-29T03:00:00Z"
+    },
+    {
+      "video_file": "output_1795704139_captioned_1795704139.mp4",
+      "title": "[FULL STORY] I finally took the pill—now I’m seeing her smile, and everything changes.",
+      "subreddit": "TrueOffMyChest",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122138618889447442",
+      "url": "https://www.facebook.com/reel/1828380114874815",
+      "posted_at": "2026-11-26T14:44:48Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-27T03:00:00Z"
+    },
+    {
+      "video_file": "output_1795868565_captioned_1795868565.mp4",
+      "title": "[FULL STORY] He threatened to punch me over a burger discount—this shocked everyone.",
+      "subreddit": "TalesFromRetail",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "j7KfnibIjuY",
+      "url": "https://youtu.be/j7KfnibIjuY",
+      "posted_at": "2026-11-28T12:23:34Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-28T23:00:00Z"
+    },
+    {
+      "video_file": "output_1795698527_captioned_1795698527.mp4",
+      "title": "[FULL STORY] \"After six years, I told her I’m tired—my proposal shattered everything.\"",
+      "subreddit": "AITAH",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122138609025447442",
+      "url": "https://www.facebook.com/reel/1695120018985488",
+      "posted_at": "2026-11-26T13:11:29Z",
+      "hook_score": 13,
+      "publish_at": "2026-11-26T23:00:00Z"
+    },
+    {
+      "video_file": "output_1795692946_captioned_1795692946.mp4",
+      "title": "[FULL STORY] \"Everyone’s flocking to the same tourist traps—yet the real gems are forever hidden.\"",
+      "subreddit": "unpopularopinion",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "1804379387490485",
+      "url": "https://www.facebook.com/1272041649331476/videos/1804379387490485",
+      "posted_at": "2026-11-26T11:38:55Z",
+      "hook_score": 0,
+      "publish_at": "2026-11-26T21:00:00Z"
+    },
+    {
+      "video_file": "output_1795686142_captioned_1795686142.mp4",
+      "title": "[FULL STORY] I booked my sister’s hospital stay—then this shocking mistake happened!",
+      "subreddit": "TalesFromTheFrontDesk",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122138576523447442",
+      "url": "https://www.facebook.com/reel/1738178611199391",
+      "posted_at": "2026-11-26T09:44:03Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-26T15:00:00Z"
+    },
+    {
+      "video_file": "output_1795864352_captioned_1795864352.mp4",
+      "title": "[FULL STORY] I donated my guitar, now my friend demands it back—shocking twist.",
+      "subreddit": "AITAH",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "VJd1VHSSSvM",
+      "url": "https://youtu.be/VJd1VHSSSvM",
+      "posted_at": "2026-11-28T11:13:26Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-28T21:00:00Z"
+    },
+    {
+      "video_file": "output_1795858963_captioned_1795858963.mp4",
+      "title": "[FULL STORY] \"Almost blinded myself—my eyes betrayed me after 20 years of neglect, and it got worse…\"",
+      "subreddit": "tifu",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "eYAcftCW5dA",
+      "url": "https://youtu.be/eYAcftCW5dA",
+      "posted_at": "2026-11-28T09:43:39Z",
+      "hook_score": 47,
+      "publish_at": "2026-11-28T15:00:00Z"
+    },
+    {
+      "video_file": "output_1795793534_captioned_1795793534.mp4",
+      "title": "[FULL STORY] I thought I could post, but moderators ruined my plan.",
+      "subreddit": "AITAH",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "aLj8WlWh57A",
+      "url": "https://youtu.be/aLj8WlWh57A",
+      "posted_at": "2026-11-27T15:33:09Z",
+      "hook_score": 52,
+      "publish_at": "2026-11-28T03:00:00Z"
+    },
+    {
+      "video_file": "output_1795620880_captioned_1795620880.mp4",
+      "title": "[FULL STORY] \"She thought firefighters would save her fish—my warning almost killed them.\"",
+      "subreddit": "AITAH",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "1935339964490537",
+      "url": "https://www.facebook.com/1272041649331476/videos/1935339964490537",
+      "posted_at": "2026-11-25T15:37:48Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-26T03:00:00Z"
+    },
+    {
+      "video_file": "output_1795787586_captioned_1795787586.mp4",
+      "title": "[FULL STORY] \"Pat betrayed my love; I planned revenge that turned my life upside down.\"",
       "subreddit": "pettyrevenge",
       "platform": "youtube",
       "status": "posted",
-      "video_id": "i_F9FukUcxs",
-      "url": "https://youtu.be/i_F9FukUcxs",
-      "posted_at": "2026-09-19T06:53:11Z",
+      "video_id": "uZ8h-_OOv5M",
+      "url": "https://youtu.be/uZ8h-_OOv5M",
+      "posted_at": "2026-11-27T13:53:56Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-27T23:00:00Z"
+    },
+    {
+      "video_file": "output_1795613605_captioned_1795613605.mp4",
+      "title": "[FULL STORY] I was invited, but my cousin’s mom uninvited me—now I’m torn.",
+      "subreddit": "AITAH",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122138460213447442",
+      "url": "https://www.facebook.com/reel/1807708623781379",
+      "posted_at": "2026-11-25T13:36:04Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-25T23:00:00Z"
+    },
+    {
+      "video_file": "output_1795607883_captioned_1795607883.mp4",
+      "title": "[FULL STORY] I threatened to “female‑Me‑Up” after refusing a discount—now the truth is insane.",
+      "subreddit": "TalesFromRetail",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "1704428461302296",
+      "url": "https://www.facebook.com/1272041649331476/videos/1704428461302296",
+      "posted_at": "2026-11-25T12:01:48Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-25T21:00:00Z"
+    },
+    {
+      "video_file": "output_1795602669_captioned_1795602669.mp4",
+      "title": "[FULL STORY] I booked him a room, but his bank app shows a betrayal.",
+      "subreddit": "TalesFromTheFrontDesk",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122138414745447442",
+      "url": "https://www.facebook.com/reel/2194292321475332",
+      "posted_at": "2026-11-25T10:33:48Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-25T15:00:00Z"
+    },
+    {
+      "video_file": "output_1795783394_captioned_1795783394.mp4",
+      "title": "[FULL STORY] My 640‑lb secret finally exposed—my world collapsed after one donut.",
+      "subreddit": "offmychest",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "RU3vsLIVjwE",
+      "url": "https://youtu.be/RU3vsLIVjwE",
+      "posted_at": "2026-11-27T12:44:04Z",
+      "hook_score": 52,
+      "publish_at": "2026-11-27T21:00:00Z"
+    },
+    {
+      "video_file": "output_1795778449_captioned_1795778449.mp4",
+      "title": "[FULL STORY] I can't believe how this 10-year anniversary exposed the darkest secret behind r/TalesFromRetail…",
+      "subreddit": "TalesFromRetail",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "n2KcxAyK3Tc",
+      "url": "https://youtu.be/n2KcxAyK3Tc",
+      "posted_at": "2026-11-27T11:21:55Z",
+      "hook_score": 52,
+      "publish_at": "2026-11-27T15:00:00Z"
+    },
+    {
+      "video_file": "output_1795704139_captioned_1795704139.mp4",
+      "title": "[FULL STORY] I finally took the pill—now I’m seeing her smile, and everything changes.",
+      "subreddit": "TrueOffMyChest",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "Nktkzbqwhb4",
+      "url": "https://youtu.be/Nktkzbqwhb4",
+      "posted_at": "2026-11-26T14:43:16Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-27T03:00:00Z"
+    },
+    {
+      "video_file": "output_1795534725_captioned_1795534725.mp4",
+      "title": "[FULL STORY] My boyfriend keeps waking me up 5 hours early—what’s his sinister plan?",
+      "subreddit": "relationship_advice",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "1136879512585272",
+      "url": "https://www.facebook.com/1272041649331476/videos/1136879512585272",
+      "posted_at": "2026-11-24T15:42:09Z",
+      "hook_score": 52,
+      "publish_at": "2026-11-25T03:00:00Z"
+    },
+    {
+      "video_file": "output_1795698527_captioned_1795698527.mp4",
+      "title": "[FULL STORY] \"After six years, I told her I’m tired—my proposal shattered everything.\"",
+      "subreddit": "AITAH",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "vnnasTuBEew",
+      "url": "https://youtu.be/vnnasTuBEew",
+      "posted_at": "2026-11-26T13:09:50Z",
       "hook_score": 13,
-      "publish_at": "2026-09-19T15:00:00Z",
+      "publish_at": "2026-11-26T23:00:00Z"
+    },
+    {
+      "video_file": "output_1795528586_captioned_1795528586.mp4",
+      "title": "[FULL STORY] New hire asks about manager’s flirting, gets fired for daring question!",
+      "subreddit": "MaliciousCompliance",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122137895925447442",
+      "url": "https://www.facebook.com/reel/1123637063808397",
+      "posted_at": "2026-11-24T13:57:44Z",
+      "hook_score": 1,
+      "publish_at": "2026-11-24T23:00:00Z"
+    },
+    {
+      "video_file": "output_1795525384_captioned_1795525384.mp4",
+      "title": "[FULL STORY] “Every caller screams I’m the enemy—why can’t they just book directly?”",
+      "subreddit": "TalesFromTheFrontDesk",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122137887471447442",
+      "url": "https://www.facebook.com/reel/1155618950272258",
+      "posted_at": "2026-11-24T13:05:41Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-24T21:00:00Z"
+    },
+    {
+      "video_file": "output_1795519823_captioned_1795519823.mp4",
+      "title": "[FULL STORY] I warned every guest, then the smoking rule exposed my darkest secret.",
+      "subreddit": "TalesFromTheFrontDesk",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "1461689466076213",
+      "url": "https://www.facebook.com/1272041649331476/videos/1461689466076213",
+      "posted_at": "2026-11-24T11:32:48Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-24T15:00:00Z"
+    },
+    {
+      "video_file": "output_1795692946_captioned_1795692946.mp4",
+      "title": "[FULL STORY] \"Everyone’s flocking to the same tourist traps—yet the real gems are forever hidden.\"",
+      "subreddit": "unpopularopinion",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "ta00R27h_Eg",
+      "url": "https://youtu.be/ta00R27h_Eg",
+      "posted_at": "2026-11-26T11:36:45Z",
+      "hook_score": 0,
+      "publish_at": "2026-11-26T21:00:00Z"
+    },
+    {
+      "video_file": "output_1795686142_captioned_1795686142.mp4",
+      "title": "[FULL STORY] I booked my sister’s hospital stay—then this shocking mistake happened!",
+      "subreddit": "TalesFromTheFrontDesk",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "411OiJAasPw",
+      "url": "https://youtu.be/411OiJAasPw",
+      "posted_at": "2026-11-26T09:43:34Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-26T15:00:00Z"
+    },
+    {
+      "video_file": "output_1795620880_captioned_1795620880.mp4",
+      "title": "[FULL STORY] \"She thought firefighters would save her fish—my warning almost killed them.\"",
+      "subreddit": "AITAH",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "jFiftmTlCa8",
+      "url": "https://youtu.be/jFiftmTlCa8",
+      "posted_at": "2026-11-25T15:35:44Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-26T03:00:00Z"
+    },
+    {
+      "video_file": "output_1795442030_captioned_1795442030.mp4",
+      "title": "[FULL STORY] My mom forced the teacher to apologize—watch her face when she finally did.",
+      "subreddit": "EntitledPeople",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "1335413961994168",
+      "url": "https://www.facebook.com/1272041649331476/videos/1335413961994168",
+      "posted_at": "2026-11-23T13:56:08Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-24T03:00:00Z"
+    },
+    {
+      "video_file": "output_1795613605_captioned_1795613605.mp4",
+      "title": "[FULL STORY] I was invited, but my cousin’s mom uninvited me—now I’m torn.",
+      "subreddit": "AITAH",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "GNGslDPKzuk",
+      "url": "https://youtu.be/GNGslDPKzuk",
+      "posted_at": "2026-11-25T13:34:18Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-25T23:00:00Z"
+    },
+    {
+      "video_file": "output_1795436907_captioned_1795436907.mp4",
+      "title": "[FULL STORY] I hit a car—my ex‑bestfriend’s sister. Now I’m *destroyed* and *stunned*… what happens next?",
+      "subreddit": "AmItheAsshole",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "1166441019373438",
+      "url": "https://www.facebook.com/1272041649331476/videos/1166441019373438",
+      "posted_at": "2026-11-23T12:32:13Z",
+      "hook_score": 52,
+      "publish_at": "2026-11-23T23:00:00Z"
+    },
+    {
+      "video_file": "output_1795429179_captioned_1795429179.mp4",
+      "title": "[FULL STORY] My son’s silent scream exposed a family secret that shattered everything.",
+      "subreddit": "offmychest",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122137652409447442",
+      "url": "https://www.facebook.com/reel/1295108989466048",
+      "posted_at": "2026-11-23T10:21:47Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-23T21:00:00Z"
+    },
+    {
+      "video_file": "output_1795424671_captioned_1795424671.mp4",
+      "title": "[FULL STORY] My boyfriend, the ultimate cool guy, just blushed—here’s how I made it happen.",
+      "subreddit": "offmychest",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122137638447447442",
+      "url": "https://www.facebook.com/reel/4850808041814694",
+      "posted_at": "2026-11-23T09:05:38Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-23T15:00:00Z"
+    },
+    {
+      "video_file": "output_1795607883_captioned_1795607883.mp4",
+      "title": "[FULL STORY] I threatened to “female‑Me‑Up” after refusing a discount—now the truth is insane.",
+      "subreddit": "TalesFromRetail",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "7WpwGuskHuU",
+      "url": "https://youtu.be/7WpwGuskHuU",
+      "posted_at": "2026-11-25T12:00:02Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-25T21:00:00Z"
+    },
+    {
+      "video_file": "output_1795602669_captioned_1795602669.mp4",
+      "title": "[FULL STORY] I booked him a room, but his bank app shows a betrayal.",
+      "subreddit": "TalesFromTheFrontDesk",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "Pw5doL1VoZg",
+      "url": "https://youtu.be/Pw5doL1VoZg",
+      "posted_at": "2026-11-25T10:32:13Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-25T15:00:00Z"
+    },
+    {
+      "video_file": "output_1795534725_captioned_1795534725.mp4",
+      "title": "[FULL STORY] My boyfriend keeps waking me up 5 hours early—what’s his sinister plan?",
+      "subreddit": "relationship_advice",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "ohqPCBR-qBU",
+      "url": "https://youtu.be/ohqPCBR-qBU",
+      "posted_at": "2026-11-24T15:39:47Z",
+      "hook_score": 52,
+      "publish_at": "2026-11-25T03:00:00Z"
+    },
+    {
+      "video_file": "output_1795351475_captioned_1795351475.mp4",
+      "title": "[FULL STORY] \"Her brother’s drunk guests stole my keys—now I’m stuck, and I’m terrified.\"",
+      "subreddit": "TalesFromTheFrontDesk",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "2871148683270800",
+      "url": "https://www.facebook.com/1272041649331476/videos/2871148683270800",
+      "posted_at": "2026-11-22T12:47:37Z",
+      "hook_score": 52,
+      "publish_at": "2026-11-23T03:00:00Z"
+    },
+    {
+      "video_file": "output_1795344930_captioned_1795344930.mp4",
+      "title": "[FULL STORY] I ran my fanfic through a university AI and got stunned.",
+      "subreddit": "tifu",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122137438209447442",
+      "url": "https://www.facebook.com/reel/2215360523198547",
+      "posted_at": "2026-11-22T10:57:29Z",
+      "hook_score": 13,
+      "publish_at": "2026-11-22T23:00:00Z"
+    },
+    {
+      "video_file": "output_1795340403_captioned_1795340403.mp4",
+      "title": "[FULL STORY] I thought I saved my mom—then she vanished, and now I'm terrified.",
+      "subreddit": "AITAH",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122137431639447442",
+      "url": "https://www.facebook.com/reel/1799345824511849",
+      "posted_at": "2026-11-22T09:41:14Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-22T21:00:00Z"
+    },
+    {
+      "video_file": "output_1795528586_captioned_1795528586.mp4",
+      "title": "[FULL STORY] New hire asks about manager’s flirting, gets fired for daring question!",
+      "subreddit": "MaliciousCompliance",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "PkkpJjO34rs",
+      "url": "https://youtu.be/PkkpJjO34rs",
+      "posted_at": "2026-11-24T13:57:29Z",
+      "hook_score": 1,
+      "publish_at": "2026-11-24T23:00:00Z"
+    },
+    {
+      "video_file": "output_1795525384_captioned_1795525384.mp4",
+      "title": "[FULL STORY] “Every caller screams I’m the enemy—why can’t they just book directly?”",
+      "subreddit": "TalesFromTheFrontDesk",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "WXNB9dFOCFI",
+      "url": "https://youtu.be/WXNB9dFOCFI",
+      "posted_at": "2026-11-24T13:03:59Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-24T21:00:00Z"
+    },
+    {
+      "video_file": "output_1795519823_captioned_1795519823.mp4",
+      "title": "[FULL STORY] I warned every guest, then the smoking rule exposed my darkest secret.",
+      "subreddit": "TalesFromTheFrontDesk",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "25BjoUy9R7A",
+      "url": "https://youtu.be/25BjoUy9R7A",
+      "posted_at": "2026-11-24T11:31:30Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-24T15:00:00Z"
+    },
+    {
+      "video_file": "output_1795336306_captioned_1795336306.mp4",
+      "title": "[FULL STORY] I said hello, they walked past—then one did something insane.",
+      "subreddit": "TalesFromTheFrontDesk",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122137423833447442",
+      "url": "https://www.facebook.com/reel/1171358961956899",
+      "posted_at": "2026-11-22T08:33:02Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-22T15:00:00Z"
+    },
+    {
+      "video_file": "output_1795442030_captioned_1795442030.mp4",
+      "title": "[FULL STORY] My mom forced the teacher to apologize—watch her face when she finally did.",
+      "subreddit": "EntitledPeople",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "uplIGG87CO0",
+      "url": "https://youtu.be/uplIGG87CO0",
+      "posted_at": "2026-11-23T13:54:42Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-24T03:00:00Z"
+    },
+    {
+      "video_file": "output_1795269289_captioned_1795269289.mp4",
+      "title": "[FULL STORY] \"Pedro betrayed us for money—my friend called me the asshole, but I didn't believe it.\"",
+      "subreddit": "AmItheAsshole",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "1447422297371353",
+      "url": "https://www.facebook.com/1272041649331476/videos/1447422297371353",
+      "posted_at": "2026-11-21T13:57:50Z",
+      "hook_score": 60,
+      "publish_at": "2026-11-22T03:00:00Z"
+    },
+    {
+      "video_file": "output_1795263685_captioned_1795263685.mp4",
+      "title": "[FULL STORY] High‑profile visit ruined: I exposed the supermarket’s secret heatwave disaster.",
+      "subreddit": "TalesFromRetail",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122137296213447442",
+      "url": "https://www.facebook.com/reel/2144965749490736",
+      "posted_at": "2026-11-21T12:24:37Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-21T23:00:00Z"
+    },
+    {
+      "video_file": "output_1795257716_captioned_1795257716.mp4",
+      "title": "[FULL STORY] I can't believe this mentally ill woman exposed our hotel’s deadly secret.",
+      "subreddit": "TalesFromTheFrontDesk",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122137278453447442",
+      "url": "https://www.facebook.com/reel/1771841163914267",
+      "posted_at": "2026-11-21T10:44:44Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-21T21:00:00Z"
+    },
+    {
+      "video_file": "output_1795436907_captioned_1795436907.mp4",
+      "title": "[FULL STORY] I hit a car—my ex‑bestfriend’s sister. Now I’m *destroyed* and *stunned*… what happens next?",
+      "subreddit": "AmItheAsshole",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "PS6Y6h9Alnc",
+      "url": "https://youtu.be/PS6Y6h9Alnc",
+      "posted_at": "2026-11-23T12:29:29Z",
+      "hook_score": 52,
+      "publish_at": "2026-11-23T23:00:00Z"
+    },
+    {
+      "video_file": "output_1795429179_captioned_1795429179.mp4",
+      "title": "[FULL STORY] My son’s silent scream exposed a family secret that shattered everything.",
+      "subreddit": "offmychest",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "LXv5fKOUUH8",
+      "url": "https://youtu.be/LXv5fKOUUH8",
+      "posted_at": "2026-11-23T10:20:33Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-23T21:00:00Z"
+    },
+    {
+      "video_file": "output_1795424671_captioned_1795424671.mp4",
+      "title": "[FULL STORY] My boyfriend, the ultimate cool guy, just blushed—here’s how I made it happen.",
+      "subreddit": "offmychest",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "wmEdRaaaZh0",
+      "url": "https://youtu.be/wmEdRaaaZh0",
+      "posted_at": "2026-11-23T09:05:20Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-23T15:00:00Z"
+    },
+    {
+      "video_file": "output_1795251453_captioned_1795251453.mp4",
+      "title": "[FULL STORY] Her “big penis myth” turned into a confession that shattered everything.",
+      "subreddit": "relationship_advice",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122137261473447442",
+      "url": "https://www.facebook.com/reel/2722168008217668",
+      "posted_at": "2026-11-21T09:00:11Z",
+      "hook_score": 0,
+      "publish_at": "2026-11-21T15:00:00Z"
+    },
+    {
+      "video_file": "output_1795351475_captioned_1795351475.mp4",
+      "title": "[FULL STORY] \"Her brother’s drunk guests stole my keys—now I’m stuck, and I’m terrified.\"",
+      "subreddit": "TalesFromTheFrontDesk",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "vRwzALQr4j0",
+      "url": "https://youtu.be/vRwzALQr4j0",
+      "posted_at": "2026-11-22T12:45:32Z",
+      "hook_score": 52,
+      "publish_at": "2026-11-23T03:00:00Z"
+    },
+    {
+      "video_file": "output_1795180335_captioned_1795180335.mp4",
+      "title": "[FULL STORY] She threw her entire cart on the floor, yelled at me, and stormed out—what happened next?",
+      "subreddit": "TalesFromRetail",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122137121319447442",
+      "url": "https://www.facebook.com/reel/1758664871859508",
+      "posted_at": "2026-11-20T13:13:24Z",
+      "hook_score": 47,
+      "publish_at": "2026-11-21T03:00:00Z"
+    },
+    {
+      "video_file": "output_1795176661_captioned_1795176661.mp4",
+      "title": "[FULL STORY] I refused to attend my sister’s wedding—my family is stunned.",
+      "subreddit": "AITAH",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "29831434843211696",
+      "url": "https://www.facebook.com/1272041649331476/videos/29831434843211696",
+      "posted_at": "2026-11-20T12:14:02Z",
+      "hook_score": 52,
+      "publish_at": "2026-11-20T23:00:00Z"
+    },
+    {
+      "video_file": "output_1795169883_captioned_1795169883.mp4",
+      "title": "[FULL STORY] My dad exposed a hidden secret about Lolita that shattered my world.",
+      "subreddit": "offmychest",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122137088217447442",
+      "url": "https://www.facebook.com/reel/1084071911356365",
+      "posted_at": "2026-11-20T10:19:44Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-20T21:00:00Z"
+    },
+    {
+      "video_file": "output_1795344930_captioned_1795344930.mp4",
+      "title": "[FULL STORY] I ran my fanfic through a university AI and got stunned.",
+      "subreddit": "tifu",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "fxdp21ju8r4",
+      "url": "https://youtu.be/fxdp21ju8r4",
+      "posted_at": "2026-11-22T10:56:19Z",
+      "hook_score": 13,
+      "publish_at": "2026-11-22T23:00:00Z"
+    },
+    {
+      "video_file": "output_1795340403_captioned_1795340403.mp4",
+      "title": "[FULL STORY] I thought I saved my mom—then she vanished, and now I'm terrified.",
+      "subreddit": "AITAH",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "WR2KTyLMY-U",
+      "url": "https://youtu.be/WR2KTyLMY-U",
+      "posted_at": "2026-11-22T09:40:54Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-22T21:00:00Z"
+    },
+    {
+      "video_file": "output_1795336306_captioned_1795336306.mp4",
+      "title": "[FULL STORY] I said hello, they walked past—then one did something insane.",
+      "subreddit": "TalesFromTheFrontDesk",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "fQfes8PFNE4",
+      "url": "https://youtu.be/fQfes8PFNE4",
+      "posted_at": "2026-11-22T08:32:37Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-22T15:00:00Z"
+    },
+    {
+      "video_file": "output_1795165435_captioned_1795165435.mp4",
+      "title": "[FULL STORY] I thought my love was safe—until I read these twisted comments.",
+      "subreddit": "relationship_advice",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122137077621447442",
+      "url": "https://www.facebook.com/reel/2147413059200403",
+      "posted_at": "2026-11-20T09:05:49Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-20T15:00:00Z"
+    },
+    {
+      "video_file": "output_1795269289_captioned_1795269289.mp4",
+      "title": "[FULL STORY] \"Pedro betrayed us for money—my friend called me the asshole, but I didn't believe it.\"",
+      "subreddit": "AmItheAsshole",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "e3iZW_DfAYA",
+      "url": "https://youtu.be/e3iZW_DfAYA",
+      "posted_at": "2026-11-21T13:55:53Z",
+      "hook_score": 60,
+      "publish_at": "2026-11-22T03:00:00Z"
+    },
+    {
+      "video_file": "output_1795095370_captioned_1795095370.mp4",
+      "title": "[FULL STORY] I complimented her photo—then I was *caught* in a nightmare.",
+      "subreddit": "tifu",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122136926247447442",
+      "url": "https://www.facebook.com/reel/1020929910265728",
+      "posted_at": "2026-11-19T13:37:32Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-20T03:00:00Z"
+    },
+    {
+      "video_file": "output_1795263685_captioned_1795263685.mp4",
+      "title": "[FULL STORY] High‑profile visit ruined: I exposed the supermarket’s secret heatwave disaster.",
+      "subreddit": "TalesFromRetail",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "8cfi1G-God0",
+      "url": "https://youtu.be/8cfi1G-God0",
+      "posted_at": "2026-11-21T12:22:42Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-21T23:00:00Z"
+    },
+    {
+      "video_file": "output_1795090576_captioned_1795090576.mp4",
+      "title": "[FULL STORY] Tom Holland’s Spider‑Man got ruined—why did his hero turn into a bully?",
+      "subreddit": "unpopularopinion",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122136904977447442",
+      "url": "https://www.facebook.com/reel/2246796042881184",
+      "posted_at": "2026-11-19T12:18:50Z",
+      "hook_score": 14,
+      "publish_at": "2026-11-19T23:00:00Z"
+    },
+    {
+      "video_file": "output_1795084817_captioned_1795084817.mp4",
+      "title": "[FULL STORY] They demanded my credit card physically—my peace was destroyed.",
+      "subreddit": "TalesFromTheFrontDesk",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122136890919447442",
+      "url": "https://www.facebook.com/reel/1778524863450491",
+      "posted_at": "2026-11-19T10:41:26Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-19T21:00:00Z"
+    },
+    {
+      "video_file": "output_1795080449_captioned_1795080449.mp4",
+      "title": "[FULL STORY] My phone's volume shattered a quiet restaurant—everyone gasped, leaving me stunned.",
+      "subreddit": "EntitledPeople",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122136879057447442",
+      "url": "https://www.facebook.com/reel/1439985494887156",
+      "posted_at": "2026-11-19T09:29:46Z",
+      "hook_score": 13,
+      "publish_at": "2026-11-19T15:00:00Z"
+    },
+    {
+      "video_file": "output_1795257716_captioned_1795257716.mp4",
+      "title": "[FULL STORY] I can't believe this mentally ill woman exposed our hotel’s deadly secret.",
+      "subreddit": "TalesFromTheFrontDesk",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "ANIssuQM9Ro",
+      "url": "https://youtu.be/ANIssuQM9Ro",
+      "posted_at": "2026-11-21T10:42:51Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-21T21:00:00Z"
+    },
+    {
+      "video_file": "output_1795251453_captioned_1795251453.mp4",
+      "title": "[FULL STORY] Her “big penis myth” turned into a confession that shattered everything.",
+      "subreddit": "relationship_advice",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "BK0zZPipQWo",
+      "url": "https://youtu.be/BK0zZPipQWo",
+      "posted_at": "2026-11-21T08:58:33Z",
+      "hook_score": 0,
+      "publish_at": "2026-11-21T15:00:00Z"
+    },
+    {
+      "video_file": "output_1795180335_captioned_1795180335.mp4",
+      "title": "[FULL STORY] She threw her entire cart on the floor, yelled at me, and stormed out—what happened next?",
+      "subreddit": "TalesFromRetail",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "Zk7nfj9LtMY",
+      "url": "https://youtu.be/Zk7nfj9LtMY",
+      "posted_at": "2026-11-20T13:13:04Z",
+      "hook_score": 47,
+      "publish_at": "2026-11-21T03:00:00Z"
+    },
+    {
+      "video_file": "output_1795014067_captioned_1795014067.mp4",
+      "title": "[FULL STORY] \"That actor's stalker turned out to be his own guest—my life was destroyed.\"",
+      "subreddit": "TalesFromTheFrontDesk",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122136731001447442",
+      "url": "https://www.facebook.com/reel/4757993231136169",
+      "posted_at": "2026-11-18T15:03:54Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-19T03:00:00Z"
+    },
+    {
+      "video_file": "output_1795176661_captioned_1795176661.mp4",
+      "title": "[FULL STORY] I refused to attend my sister’s wedding—my family is stunned.",
+      "subreddit": "AITAH",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "AwN4mKXHEqM",
+      "url": "https://youtu.be/AwN4mKXHEqM",
+      "posted_at": "2026-11-20T12:12:03Z",
+      "hook_score": 52,
+      "publish_at": "2026-11-20T23:00:00Z"
+    },
+    {
+      "video_file": "output_1795007968_captioned_1795007968.mp4",
+      "title": "[FULL STORY] CEO tried to short me— I exposed betrayal, stole back, never caught.",
+      "subreddit": "confession",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "1145986271314495",
+      "url": "https://www.facebook.com/1272041649331476/videos/1145986271314495",
+      "posted_at": "2026-11-18T13:23:12Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-18T23:00:00Z"
+    },
+    {
+      "video_file": "output_1795001473_captioned_1795001473.mp4",
+      "title": "[FULL STORY] My heart shattered when cops raided our home—he was arrested for trafficking minors.",
+      "subreddit": "offmychest",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "4598333273712487",
+      "url": "https://www.facebook.com/1272041649331476/videos/4598333273712487",
+      "posted_at": "2026-11-18T11:34:31Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-18T21:00:00Z"
+    },
+    {
+      "video_file": "output_1794995654_captioned_1794995654.mp4",
+      "title": "[FULL STORY] \"Guests begged for beds, hotel denied, and I was forced to charge them.\"",
+      "subreddit": "TalesFromTheFrontDesk",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "1760378445060612",
+      "url": "https://www.facebook.com/1272041649331476/videos/1760378445060612",
+      "posted_at": "2026-11-18T09:57:41Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-18T15:00:00Z"
+    },
+    {
+      "video_file": "output_1795169883_captioned_1795169883.mp4",
+      "title": "[FULL STORY] My dad exposed a hidden secret about Lolita that shattered my world.",
+      "subreddit": "offmychest",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "dcsvDY_2D-E",
+      "url": "https://youtu.be/dcsvDY_2D-E",
+      "posted_at": "2026-11-20T10:18:53Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-20T21:00:00Z"
+    },
+    {
+      "video_file": "output_1795165435_captioned_1795165435.mp4",
+      "title": "[FULL STORY] I thought my love was safe—until I read these twisted comments.",
+      "subreddit": "relationship_advice",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "0SGroO_Uo1A",
+      "url": "https://youtu.be/0SGroO_Uo1A",
+      "posted_at": "2026-11-20T09:04:54Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-20T15:00:00Z"
+    },
+    {
+      "video_file": "output_1795095370_captioned_1795095370.mp4",
+      "title": "[FULL STORY] I complimented her photo—then I was *caught* in a nightmare.",
+      "subreddit": "tifu",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "8XZQ0vEFVIY",
+      "url": "https://youtu.be/8XZQ0vEFVIY",
+      "posted_at": "2026-11-19T13:37:06Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-20T03:00:00Z"
+    },
+    {
+      "video_file": "output_1794920885_captioned_1794920885.mp4",
+      "title": "[FULL STORY] She bargained for a whole bolt—now my boss is furious and my life’s ruined.",
+      "subreddit": "TalesFromRetail",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122136484395447442",
+      "url": "https://www.facebook.com/reel/1750745419750176",
+      "posted_at": "2026-11-17T13:09:25Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-18T03:00:00Z"
+    },
+    {
+      "video_file": "output_1795090576_captioned_1795090576.mp4",
+      "title": "[FULL STORY] Tom Holland’s Spider‑Man got ruined—why did his hero turn into a bully?",
+      "subreddit": "unpopularopinion",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "jnc72DlvAFk",
+      "url": "https://youtu.be/jnc72DlvAFk",
+      "posted_at": "2026-11-19T12:17:09Z",
+      "hook_score": 14,
+      "publish_at": "2026-11-19T23:00:00Z"
+    },
+    {
+      "video_file": "output_1794916900_captioned_1794916900.mp4",
+      "title": "[FULL STORY] I told him I knew nothing—until he threatened to expose my secret.",
+      "subreddit": "TalesFromRetail",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122136474249447442",
+      "url": "https://www.facebook.com/reel/1656520562878304",
+      "posted_at": "2026-11-17T12:03:39Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-17T23:00:00Z"
+    },
+    {
+      "video_file": "output_1794912734_captioned_1794912734.mp4",
+      "title": "[FULL STORY] I was always there—now I'm sick, and everyone vanished.",
+      "subreddit": "self",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122136465009447442",
+      "url": "https://www.facebook.com/reel/2993536161039082",
+      "posted_at": "2026-11-17T10:53:33Z",
+      "hook_score": 13,
+      "publish_at": "2026-11-17T21:00:00Z"
+    },
+    {
+      "video_file": "output_1794908464_captioned_1794908464.mp4",
+      "title": "[FULL STORY] I brought his precious stone, and the teacher did something unimaginable.",
+      "subreddit": "EntitledPeople",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122136454683447442",
+      "url": "https://www.facebook.com/reel/29003637772664427",
+      "posted_at": "2026-11-17T09:43:14Z",
+      "hook_score": 13,
+      "publish_at": "2026-11-17T15:00:00Z"
+    },
+    {
+      "video_file": "output_1795084817_captioned_1795084817.mp4",
+      "title": "[FULL STORY] They demanded my credit card physically—my peace was destroyed.",
+      "subreddit": "TalesFromTheFrontDesk",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "st3Iu5_WpB8",
+      "url": "https://youtu.be/st3Iu5_WpB8",
+      "posted_at": "2026-11-19T10:41:06Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-19T21:00:00Z"
+    },
+    {
+      "video_file": "output_1795080449_captioned_1795080449.mp4",
+      "title": "[FULL STORY] My phone's volume shattered a quiet restaurant—everyone gasped, leaving me stunned.",
+      "subreddit": "EntitledPeople",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "GEmh54_TILs",
+      "url": "https://youtu.be/GEmh54_TILs",
+      "posted_at": "2026-11-19T09:28:21Z",
+      "hook_score": 13,
+      "publish_at": "2026-11-19T15:00:00Z"
+    },
+    {
+      "video_file": "output_1795014067_captioned_1795014067.mp4",
+      "title": "[FULL STORY] \"That actor's stalker turned out to be his own guest—my life was destroyed.\"",
+      "subreddit": "TalesFromTheFrontDesk",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "MrFaIkOb-sQ",
+      "url": "https://youtu.be/MrFaIkOb-sQ",
+      "posted_at": "2026-11-18T15:02:04Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-19T03:00:00Z"
+    },
+    {
+      "video_file": "output_1794832399_captioned_1794832399.mp4",
+      "title": "[FULL STORY] I thought powdering my underwear would save me—then everything went wrong.",
+      "subreddit": "tifu",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122135709525447442",
+      "url": "https://www.facebook.com/reel/2405597100250312",
+      "posted_at": "2026-11-16T12:34:37Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-17T03:00:00Z"
+    },
+    {
+      "video_file": "output_1795007968_captioned_1795007968.mp4",
+      "title": "[FULL STORY] CEO tried to short me— I exposed betrayal, stole back, never caught.",
+      "subreddit": "confession",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "KQWKgpyPVJk",
+      "url": "https://youtu.be/KQWKgpyPVJk",
+      "posted_at": "2026-11-18T13:20:54Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-18T23:00:00Z"
+    },
+    {
+      "video_file": "output_1794828650_captioned_1794828650.mp4",
+      "title": "[FULL STORY] “Friends vanished overnight—now my texts feel like echoes from a dead world.”",
+      "subreddit": "confession",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "3312943002232277",
+      "url": "https://www.facebook.com/1272041649331476/videos/3312943002232277",
+      "posted_at": "2026-11-16T11:33:52Z",
+      "hook_score": 13,
+      "publish_at": "2026-11-16T23:00:00Z"
+    },
+    {
+      "video_file": "output_1794822985_captioned_1794822985.mp4",
+      "title": "[FULL STORY] I started Ozempic, my best friend exposed a nightmare—now I’m terrified.",
+      "subreddit": "offmychest",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122135687439447442",
+      "url": "https://www.facebook.com/reel/1693514949210634",
+      "posted_at": "2026-11-16T09:59:04Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-16T21:00:00Z"
+    },
+    {
+      "video_file": "output_1794817372_captioned_1794817372.mp4",
+      "title": "[FULL STORY] My coworker asked me to hold the register for 10 minutes—then everything changed.",
+      "subreddit": "TalesFromRetail",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122135677941447442",
+      "url": "https://www.facebook.com/reel/1141168008306341",
+      "posted_at": "2026-11-16T08:25:15Z",
+      "hook_score": 78,
+      "publish_at": "2026-11-16T15:00:00Z"
+    },
+    {
+      "video_file": "output_1795001473_captioned_1795001473.mp4",
+      "title": "[FULL STORY] My heart shattered when cops raided our home—he was arrested for trafficking minors.",
+      "subreddit": "offmychest",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "uRXaqlyw750",
+      "url": "https://youtu.be/uRXaqlyw750",
+      "posted_at": "2026-11-18T11:32:29Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-18T21:00:00Z"
+    },
+    {
+      "video_file": "output_1794995654_captioned_1794995654.mp4",
+      "title": "[FULL STORY] \"Guests begged for beds, hotel denied, and I was forced to charge them.\"",
+      "subreddit": "TalesFromTheFrontDesk",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "vmSmvZ41PkU",
+      "url": "https://youtu.be/vmSmvZ41PkU",
+      "posted_at": "2026-11-18T09:55:11Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-18T15:00:00Z"
+    },
+    {
+      "video_file": "output_1794920885_captioned_1794920885.mp4",
+      "title": "[FULL STORY] She bargained for a whole bolt—now my boss is furious and my life’s ruined.",
+      "subreddit": "TalesFromRetail",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "xw9CLyn4388",
+      "url": "https://youtu.be/xw9CLyn4388",
+      "posted_at": "2026-11-17T13:09:03Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-18T03:00:00Z"
+    },
+    {
+      "video_file": "output_1794744444_captioned_1794744444.mp4",
+      "title": "[FULL STORY] He left after 4 minutes—stunned, naked, and begging: “What did he do?”",
+      "subreddit": "relationship_advice",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122135514711447442",
+      "url": "https://www.facebook.com/reel/2898287283890938",
+      "posted_at": "2026-11-15T12:08:42Z",
+      "hook_score": 14,
+      "publish_at": "2026-11-16T03:00:00Z"
+    },
+    {
+      "video_file": "output_1794738844_captioned_1794738844.mp4",
+      "title": "[FULL STORY] My boss accused me of AI, but I blamed him—shocking fallout!",
+      "subreddit": "AITAH",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122135502543447442",
+      "url": "https://www.facebook.com/reel/1156153293502665",
+      "posted_at": "2026-11-15T10:35:17Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-15T23:00:00Z"
+    },
+    {
+      "video_file": "output_1794734908_captioned_1794734908.mp4",
+      "title": "[FULL STORY] \"She vanished, I stole her plot—now the garden’s secrets are killing us.\"",
+      "subreddit": "AmItheAsshole",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122135492391447442",
+      "url": "https://www.facebook.com/reel/2336836197084995",
+      "posted_at": "2026-11-15T09:30:52Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-15T21:00:00Z"
+    },
+    {
+      "video_file": "output_1794916900_captioned_1794916900.mp4",
+      "title": "[FULL STORY] I told him I knew nothing—until he threatened to expose my secret.",
+      "subreddit": "TalesFromRetail",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "wV6YVH-6fBM",
+      "url": "https://youtu.be/wV6YVH-6fBM",
+      "posted_at": "2026-11-17T12:02:31Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-17T23:00:00Z"
+    },
+    {
+      "video_file": "output_1794912734_captioned_1794912734.mp4",
+      "title": "[FULL STORY] I was always there—now I'm sick, and everyone vanished.",
+      "subreddit": "self",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "wTa1OkF9zNI",
+      "url": "https://youtu.be/wTa1OkF9zNI",
+      "posted_at": "2026-11-17T10:53:05Z",
+      "hook_score": 13,
+      "publish_at": "2026-11-17T21:00:00Z"
+    },
+    {
+      "video_file": "output_1794908464_captioned_1794908464.mp4",
+      "title": "[FULL STORY] I brought his precious stone, and the teacher did something unimaginable.",
+      "subreddit": "EntitledPeople",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "PQ4GA8Mcsv4",
+      "url": "https://youtu.be/PQ4GA8Mcsv4",
+      "posted_at": "2026-11-17T09:41:55Z",
+      "hook_score": 13,
+      "publish_at": "2026-11-17T15:00:00Z"
+    },
+    {
+      "video_file": "output_1794729862_captioned_1794729862.mp4",
+      "title": "[FULL STORY] I walked home, a 7th grader ambushed me—what happened next shocked everyone.",
+      "subreddit": "EntitledPeople",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122135482677447442",
+      "url": "https://www.facebook.com/reel/2053022145352346",
+      "posted_at": "2026-11-15T08:05:31Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-15T15:00:00Z"
+    },
+    {
+      "video_file": "output_1794832399_captioned_1794832399.mp4",
+      "title": "[FULL STORY] I thought powdering my underwear would save me—then everything went wrong.",
+      "subreddit": "tifu",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "xznj70FnSyA",
+      "url": "https://youtu.be/xznj70FnSyA",
+      "posted_at": "2026-11-16T12:34:10Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-17T03:00:00Z"
+    },
+    {
+      "video_file": "output_1794658582_captioned_1794658582.mp4",
+      "title": "[FULL STORY] I rode my bike, then the refuse lorry driver swerved—my life went to pieces.",
+      "subreddit": "pettyrevenge",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122135011041447442",
+      "url": "https://www.facebook.com/reel/2222766305112783",
+      "posted_at": "2026-11-14T12:17:48Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-15T03:00:00Z"
+    },
+    {
+      "video_file": "output_1794654200_captioned_1794654200.mp4",
+      "title": "[FULL STORY] \"She ignored a cockroach crawling off her—why would anyone stay silent?\"",
+      "subreddit": "TalesFromRetail",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122135000829447442",
+      "url": "https://www.facebook.com/reel/1829073891478128",
+      "posted_at": "2026-11-14T11:04:34Z",
+      "hook_score": 1,
+      "publish_at": "2026-11-14T23:00:00Z"
+    },
+    {
+      "video_file": "output_1794649632_captioned_1794649632.mp4",
+      "title": "[FULL STORY] They capped pre‑med loans, but my teaching major got a death sentence.",
+      "subreddit": "unpopularopinion",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122134905645447442",
+      "url": "https://www.facebook.com/reel/1159606376636193",
+      "posted_at": "2026-11-14T09:48:15Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-14T21:00:00Z"
+    },
+    {
+      "video_file": "output_1794828650_captioned_1794828650.mp4",
+      "title": "[FULL STORY] “Friends vanished overnight—now my texts feel like echoes from a dead world.”",
+      "subreddit": "confession",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "lD4db7Akzbk",
+      "url": "https://youtu.be/lD4db7Akzbk",
+      "posted_at": "2026-11-16T11:31:45Z",
+      "hook_score": 13,
+      "publish_at": "2026-11-16T23:00:00Z"
+    },
+    {
+      "video_file": "output_1794822985_captioned_1794822985.mp4",
+      "title": "[FULL STORY] I started Ozempic, my best friend exposed a nightmare—now I’m terrified.",
+      "subreddit": "offmychest",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "yYnlDnd1J-c",
+      "url": "https://youtu.be/yYnlDnd1J-c",
+      "posted_at": "2026-11-16T09:57:32Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-16T21:00:00Z"
+    },
+    {
+      "video_file": "output_1794817372_captioned_1794817372.mp4",
+      "title": "[FULL STORY] My coworker asked me to hold the register for 10 minutes—then everything changed.",
+      "subreddit": "TalesFromRetail",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "2ejTnKoXgio",
+      "url": "https://youtu.be/2ejTnKoXgio",
+      "posted_at": "2026-11-16T08:23:51Z",
+      "hook_score": 78,
+      "publish_at": "2026-11-16T15:00:00Z"
+    },
+    {
+      "video_file": "output_1794645984_captioned_1794645984.mp4",
+      "title": "[FULL STORY] My boyfriend demanded an abortion—now I’m 7 months pregnant, wedding looming.",
+      "subreddit": "relationship_advice",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "1726343209139931",
+      "url": "https://www.facebook.com/1272041649331476/videos/1726343209139931",
+      "posted_at": "2026-11-14T08:50:14Z",
+      "hook_score": 65,
+      "publish_at": "2026-11-14T15:00:00Z"
+    },
+    {
+      "video_file": "output_1794744444_captioned_1794744444.mp4",
+      "title": "[FULL STORY] He left after 4 minutes—stunned, naked, and begging: “What did he do?”",
+      "subreddit": "relationship_advice",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "OGVtA05hhyo",
+      "url": "https://youtu.be/OGVtA05hhyo",
+      "posted_at": "2026-11-15T12:08:20Z",
+      "hook_score": 14,
+      "publish_at": "2026-11-16T03:00:00Z"
+    },
+    {
+      "video_file": "output_1794577551_captioned_1794577551.mp4",
+      "title": "[FULL STORY] \"Micro‑dosing my child with raw chicken? I never imagined the fallout…\"",
+      "subreddit": "tifu",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122134689687447442",
+      "url": "https://www.facebook.com/reel/4154590194672158",
+      "posted_at": "2026-11-13T13:48:11Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-14T03:00:00Z"
+    },
+    {
+      "video_file": "output_1794572947_captioned_1794572947.mp4",
+      "title": "[FULL STORY] I can't believe they ruined my favorite dessert—this changed everything!",
+      "subreddit": "unpopularopinion",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122134595601447442",
+      "url": "https://www.facebook.com/reel/2635203893667235",
+      "posted_at": "2026-11-13T12:30:22Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-13T23:00:00Z"
+    },
+    {
+      "video_file": "output_1794567501_captioned_1794567501.mp4",
+      "title": "[FULL STORY] \"She walked in, and the whole thrift store turned into a nightmare.\"",
+      "subreddit": "TalesFromRetail",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "1850637882927301",
+      "url": "https://www.facebook.com/1272041649331476/videos/1850637882927301",
+      "posted_at": "2026-11-13T11:02:20Z",
+      "hook_score": 1,
+      "publish_at": "2026-11-13T21:00:00Z"
+    },
+    {
+      "video_file": "output_1794738844_captioned_1794738844.mp4",
+      "title": "[FULL STORY] My boss accused me of AI, but I blamed him—shocking fallout!",
+      "subreddit": "AITAH",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "aFAt62yAwpw",
+      "url": "https://youtu.be/aFAt62yAwpw",
+      "posted_at": "2026-11-15T10:34:56Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-15T23:00:00Z"
+    },
+    {
+      "video_file": "output_1794734908_captioned_1794734908.mp4",
+      "title": "[FULL STORY] \"She vanished, I stole her plot—now the garden’s secrets are killing us.\"",
+      "subreddit": "AmItheAsshole",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "lq22XzeOG_o",
+      "url": "https://youtu.be/lq22XzeOG_o",
+      "posted_at": "2026-11-15T09:29:20Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-15T21:00:00Z"
+    },
+    {
+      "video_file": "output_1794729862_captioned_1794729862.mp4",
+      "title": "[FULL STORY] I walked home, a 7th grader ambushed me—what happened next shocked everyone.",
+      "subreddit": "EntitledPeople",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "D2OG8wEb5MU",
+      "url": "https://youtu.be/D2OG8wEb5MU",
+      "posted_at": "2026-11-15T08:05:12Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-15T15:00:00Z"
+    },
+    {
+      "video_file": "output_1794560014_captioned_1794560014.mp4",
+      "title": "[FULL STORY] I walked 45km drunk, and what I found in Yeppoon stunned me.",
+      "subreddit": "tifu",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "1150740974487762",
+      "url": "https://www.facebook.com/1272041649331476/videos/1150740974487762",
+      "posted_at": "2026-11-13T08:56:42Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-13T15:00:00Z"
+    },
+    {
+      "video_file": "output_1794658582_captioned_1794658582.mp4",
+      "title": "[FULL STORY] I rode my bike, then the refuse lorry driver swerved—my life went to pieces.",
+      "subreddit": "pettyrevenge",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "Swug1XLbV9c",
+      "url": "https://youtu.be/Swug1XLbV9c",
+      "posted_at": "2026-11-14T12:17:28Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-15T03:00:00Z"
+    },
+    {
+      "video_file": "output_1794490397_captioned_1794490397.mp4",
+      "title": "[FULL STORY] My 15‑year‑old self faced a lead singer’s shocking ultimatum—what happened next?",
+      "subreddit": "TrueOffMyChest",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122133840789447442",
+      "url": "https://www.facebook.com/reel/997284083430995",
+      "posted_at": "2026-11-12T13:34:25Z",
+      "hook_score": 65,
+      "publish_at": "2026-11-13T03:00:00Z"
+    },
+    {
+      "video_file": "output_1794654200_captioned_1794654200.mp4",
+      "title": "[FULL STORY] \"She ignored a cockroach crawling off her—why would anyone stay silent?\"",
+      "subreddit": "TalesFromRetail",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "9xAv7kN2MFE",
+      "url": "https://youtu.be/9xAv7kN2MFE",
+      "posted_at": "2026-11-14T11:04:09Z",
+      "hook_score": 1,
+      "publish_at": "2026-11-14T23:00:00Z"
+    },
+    {
+      "video_file": "output_1794485704_captioned_1794485704.mp4",
+      "title": "[FULL STORY] They begged me after everyone bailed—my refusal turned their wedding into chaos.",
+      "subreddit": "AmItheAsshole",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122133647841447442",
+      "url": "https://www.facebook.com/reel/996969006816019",
+      "posted_at": "2026-11-12T12:17:50Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-12T23:00:00Z"
+    },
+    {
+      "video_file": "output_1794479832_captioned_1794479832.mp4",
+      "title": "[FULL STORY] My wealthy father refused help—now I’m fighting brain cancer alone, stunned.",
+      "subreddit": "offmychest",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122133626787447442",
+      "url": "https://www.facebook.com/reel/1014482021164593",
+      "posted_at": "2026-11-12T10:39:39Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-12T21:00:00Z"
+    },
+    {
+      "video_file": "output_1794474373_captioned_1794474373.mp4",
+      "title": "[FULL STORY] I told them it was out of stock—then I got a surprise offer!",
+      "subreddit": "TalesFromRetail",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "4591767384431469",
+      "url": "https://www.facebook.com/1272041649331476/videos/4591767384431469",
+      "posted_at": "2026-11-12T09:09:12Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-12T15:00:00Z"
+    },
+    {
+      "video_file": "output_1794649632_captioned_1794649632.mp4",
+      "title": "[FULL STORY] They capped pre‑med loans, but my teaching major got a death sentence.",
+      "subreddit": "unpopularopinion",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "_lyWCXrDPMk",
+      "url": "https://youtu.be/_lyWCXrDPMk",
+      "posted_at": "2026-11-14T09:47:57Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-14T21:00:00Z"
+    },
+    {
+      "video_file": "output_1794645984_captioned_1794645984.mp4",
+      "title": "[FULL STORY] My boyfriend demanded an abortion—now I’m 7 months pregnant, wedding looming.",
+      "subreddit": "relationship_advice",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "6Uf4_5qQaW0",
+      "url": "https://youtu.be/6Uf4_5qQaW0",
+      "posted_at": "2026-11-14T08:47:28Z",
+      "hook_score": 65,
+      "publish_at": "2026-11-14T15:00:00Z"
+    },
+    {
+      "video_file": "output_1794577551_captioned_1794577551.mp4",
+      "title": "[FULL STORY] \"Micro‑dosing my child with raw chicken? I never imagined the fallout…\"",
+      "subreddit": "tifu",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "EXFXtFx3ZZw",
+      "url": "https://youtu.be/EXFXtFx3ZZw",
+      "posted_at": "2026-11-13T13:46:45Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-14T03:00:00Z"
+    },
+    {
+      "video_file": "output_1794403742_captioned_1794403742.mp4",
+      "title": "[FULL STORY] I crashed my ex’s 21st, she exploded—now I’m stuck in a nightmare.",
+      "subreddit": "pettyrevenge",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122133361227447442",
+      "url": "https://www.facebook.com/reel/1108547792156150",
+      "posted_at": "2026-11-11T13:30:11Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-12T03:00:00Z"
+    },
+    {
+      "video_file": "output_1794572947_captioned_1794572947.mp4",
+      "title": "[FULL STORY] I can't believe they ruined my favorite dessert—this changed everything!",
+      "subreddit": "unpopularopinion",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "ZkAfROous18",
+      "url": "https://youtu.be/ZkAfROous18",
+      "posted_at": "2026-11-13T12:30:01Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-13T23:00:00Z"
+    },
+    {
+      "video_file": "output_1794399423_captioned_1794399423.mp4",
+      "title": "[FULL STORY] I was caught in a warehouse nightmare—my boss tried to destroy my life.",
+      "subreddit": "TalesFromRetail",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "4423817501216689",
+      "url": "https://www.facebook.com/1272041649331476/videos/4423817501216689",
+      "posted_at": "2026-11-11T12:20:49Z",
+      "hook_score": 52,
+      "publish_at": "2026-11-11T23:00:00Z"
+    },
+    {
+      "video_file": "output_1794393071_captioned_1794393071.mp4",
+      "title": "[FULL STORY] I exposed the creep—snorting baking soda ruined his internet reputation forever.",
+      "subreddit": "ProRevenge",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "1920404778941546",
+      "url": "https://www.facebook.com/1272041649331476/videos/1920404778941546",
+      "posted_at": "2026-11-11T10:34:28Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-11T21:00:00Z"
+    },
+    {
+      "video_file": "output_1794386121_captioned_1794386121.mp4",
+      "title": "[FULL STORY] “That rude guest tried to book a room, but I exposed the killer secret…”",
+      "subreddit": "TalesFromTheFrontDesk",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "2569375406808427",
+      "url": "https://www.facebook.com/1272041649331476/videos/2569375406808427",
+      "posted_at": "2026-11-11T08:38:03Z",
+      "hook_score": 52,
+      "publish_at": "2026-11-11T15:00:00Z"
+    },
+    {
+      "video_file": "output_1794567501_captioned_1794567501.mp4",
+      "title": "[FULL STORY] \"She walked in, and the whole thrift store turned into a nightmare.\"",
+      "subreddit": "TalesFromRetail",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "20Qggp6clAg",
+      "url": "https://youtu.be/20Qggp6clAg",
+      "posted_at": "2026-11-13T10:59:23Z",
+      "hook_score": 1,
+      "publish_at": "2026-11-13T21:00:00Z"
+    },
+    {
+      "video_file": "output_1794560014_captioned_1794560014.mp4",
+      "title": "[FULL STORY] I walked 45km drunk, and what I found in Yeppoon stunned me.",
+      "subreddit": "tifu",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "56w9lyDDV0k",
+      "url": "https://youtu.be/56w9lyDDV0k",
+      "posted_at": "2026-11-13T08:54:32Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-13T15:00:00Z"
+    },
+    {
+      "video_file": "output_1794490397_captioned_1794490397.mp4",
+      "title": "[FULL STORY] My 15‑year‑old self faced a lead singer’s shocking ultimatum—what happened next?",
+      "subreddit": "TrueOffMyChest",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "T3uUib_y080",
+      "url": "https://youtu.be/T3uUib_y080",
+      "posted_at": "2026-11-12T13:34:08Z",
+      "hook_score": 65,
+      "publish_at": "2026-11-13T03:00:00Z"
+    },
+    {
+      "video_file": "output_1794315447_captioned_1794315447.mp4",
+      "title": "[FULL STORY] \"Three card‑only signs, a coin geyser, and the cashier’s silent scream.\"",
+      "subreddit": "TalesFromRetail",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122132611065447442",
+      "url": "https://www.facebook.com/reel/1441241671448944",
+      "posted_at": "2026-11-10T12:58:50Z",
+      "hook_score": 0,
+      "publish_at": "2026-11-11T03:00:00Z"
+    },
+    {
+      "video_file": "output_1794485704_captioned_1794485704.mp4",
+      "title": "[FULL STORY] They begged me after everyone bailed—my refusal turned their wedding into chaos.",
+      "subreddit": "AmItheAsshole",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "TjMes918eg0",
+      "url": "https://youtu.be/TjMes918eg0",
+      "posted_at": "2026-11-12T12:16:04Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-12T23:00:00Z"
+    },
+    {
+      "video_file": "output_1794311456_captioned_1794311456.mp4",
+      "title": "[FULL STORY] My hands cramp, I’m trapped… but the doctor’s secret will blow everything.",
+      "subreddit": "MaliciousCompliance",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122132602821447442",
+      "url": "https://www.facebook.com/reel/1597119205431286",
+      "posted_at": "2026-11-10T11:52:08Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-10T23:00:00Z"
+    },
+    {
+      "video_file": "output_1794306995_captioned_1794306995.mp4",
+      "title": "[FULL STORY] I got banned for a harmless comment—this policy ruined my life.",
+      "subreddit": "AITAH",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122132592801447442",
+      "url": "https://www.facebook.com/reel/1693669705661641",
+      "posted_at": "2026-11-10T10:39:15Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-10T21:00:00Z"
+    },
+    {
+      "video_file": "output_1794300931_captioned_1794300931.mp4",
+      "title": "[FULL STORY] I’m tired of “future will be Mad‑Max.” What’s really ruining our optimism?",
+      "subreddit": "unpopularopinion",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122132580027447442",
+      "url": "https://www.facebook.com/reel/1709163953976138",
+      "posted_at": "2026-11-10T08:58:24Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-10T15:00:00Z"
+    },
+    {
+      "video_file": "output_1794479832_captioned_1794479832.mp4",
+      "title": "[FULL STORY] My wealthy father refused help—now I’m fighting brain cancer alone, stunned.",
+      "subreddit": "offmychest",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "uCysbU-CspA",
+      "url": "https://youtu.be/uCysbU-CspA",
+      "posted_at": "2026-11-12T10:38:09Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-12T21:00:00Z"
+    },
+    {
+      "video_file": "output_1794474373_captioned_1794474373.mp4",
+      "title": "[FULL STORY] I told them it was out of stock—then I got a surprise offer!",
+      "subreddit": "TalesFromRetail",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "4HTeFGX-Vgo",
+      "url": "https://youtu.be/4HTeFGX-Vgo",
+      "posted_at": "2026-11-12T09:07:17Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-12T15:00:00Z"
+    },
+    {
+      "video_file": "output_1794403742_captioned_1794403742.mp4",
+      "title": "[FULL STORY] I crashed my ex’s 21st, she exploded—now I’m stuck in a nightmare.",
+      "subreddit": "pettyrevenge",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "Wh-CkX0tuA4",
+      "url": "https://youtu.be/Wh-CkX0tuA4",
+      "posted_at": "2026-11-11T13:29:53Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-12T03:00:00Z"
+    },
+    {
+      "video_file": "output_1794225784_captioned_1794225784.mp4",
+      "title": "[FULL STORY] I saw her stare, then she asked for something I never sold.",
+      "subreddit": "TalesFromRetail",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122132395161447442",
+      "url": "https://www.facebook.com/reel/1438196391857438",
+      "posted_at": "2026-11-09T12:04:18Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-10T03:00:00Z"
+    },
+    {
+      "video_file": "output_1794399423_captioned_1794399423.mp4",
+      "title": "[FULL STORY] I was caught in a warehouse nightmare—my boss tried to destroy my life.",
+      "subreddit": "TalesFromRetail",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "fxB52NDJiMY",
+      "url": "https://youtu.be/fxB52NDJiMY",
+      "posted_at": "2026-11-11T12:18:32Z",
+      "hook_score": 52,
+      "publish_at": "2026-11-11T23:00:00Z"
+    },
+    {
+      "video_file": "output_1794220074_captioned_1794220074.mp4",
+      "title": "[FULL STORY] \"She hid a $300 scam—now she's begging for $100. My heart shattered.\"",
+      "subreddit": "tifu",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122132382585447442",
+      "url": "https://www.facebook.com/reel/1537690031716030",
+      "posted_at": "2026-11-09T10:29:17Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-09T23:00:00Z"
+    },
+    {
+      "video_file": "output_1794215845_captioned_1794215845.mp4",
+      "title": "[FULL STORY] I discovered Toronto’s coffee shops are a sham—fast‑food beats them all.",
+      "subreddit": "unpopularopinion",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122132374995447442",
+      "url": "https://www.facebook.com/reel/1402052015333841",
+      "posted_at": "2026-11-09T09:18:37Z",
+      "hook_score": 13,
+      "publish_at": "2026-11-09T21:00:00Z"
+    },
+    {
+      "video_file": "output_1794212134_captioned_1794212134.mp4",
+      "title": "[FULL STORY] My husband vanished, eviction papers arrived—what I did next shocked us both.",
+      "subreddit": "AITAH",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122132326851447442",
+      "url": "https://www.facebook.com/reel/1010873638724785",
+      "posted_at": "2026-11-09T08:16:39Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-09T15:00:00Z"
+    },
+    {
+      "video_file": "output_1794393071_captioned_1794393071.mp4",
+      "title": "[FULL STORY] I exposed the creep—snorting baking soda ruined his internet reputation forever.",
+      "subreddit": "ProRevenge",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "57hAX745hx0",
+      "url": "https://youtu.be/57hAX745hx0",
+      "posted_at": "2026-11-11T10:32:07Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-11T21:00:00Z"
+    },
+    {
+      "video_file": "output_1794386121_captioned_1794386121.mp4",
+      "title": "[FULL STORY] “That rude guest tried to book a room, but I exposed the killer secret…”",
+      "subreddit": "TalesFromTheFrontDesk",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "eP2GYZnV0_g",
+      "url": "https://youtu.be/eP2GYZnV0_g",
+      "posted_at": "2026-11-11T08:36:17Z",
+      "hook_score": 52,
+      "publish_at": "2026-11-11T15:00:00Z"
+    },
+    {
+      "video_file": "output_1794315447_captioned_1794315447.mp4",
+      "title": "[FULL STORY] \"Three card‑only signs, a coin geyser, and the cashier’s silent scream.\"",
+      "subreddit": "TalesFromRetail",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "kNU6I6cnVDI",
+      "url": "https://youtu.be/kNU6I6cnVDI",
+      "posted_at": "2026-11-10T12:58:21Z",
+      "hook_score": 0,
+      "publish_at": "2026-11-11T03:00:00Z"
+    },
+    {
+      "video_file": "output_1794190166_captioned_1794190166.mp4",
+      "title": "[TEST] I watched my life crumble—then a secret plan exposed Iran’s hidden escape.",
+      "subreddit": "self",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122132280627447442",
+      "url": "https://www.facebook.com/reel/29363928849892866",
+      "posted_at": "2026-11-09T02:10:36Z",
+      "hook_score": 39
+    },
+    {
+      "video_file": "output_1794311456_captioned_1794311456.mp4",
+      "title": "[FULL STORY] My hands cramp, I’m trapped… but the doctor’s secret will blow everything.",
+      "subreddit": "MaliciousCompliance",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "IzZtB6TNncA",
+      "url": "https://youtu.be/IzZtB6TNncA",
+      "posted_at": "2026-11-10T11:51:44Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-10T23:00:00Z"
+    },
+    {
+      "video_file": "output_1794140481_captioned_1794140481.mp4",
+      "title": "[FULL STORY] I watched Nolan's Odyssey and felt utterly betrayed by its grim silence.",
+      "subreddit": "unpopularopinion",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122132171451447442",
+      "url": "https://www.facebook.com/reel/1128660819947635",
+      "posted_at": "2026-11-08T12:23:55Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-09T03:00:00Z"
+    },
+    {
+      "video_file": "output_1794136006_captioned_1794136006.mp4",
+      "title": "[FULL STORY] I said “be nicer” to his mom, and the whole family turned on me.",
+      "subreddit": "AITAH",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "1029248540244354",
+      "url": "https://www.facebook.com/1272041649331476/videos/1029248540244354",
+      "posted_at": "2026-11-08T11:10:13Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-08T23:00:00Z"
+    },
+    {
+      "video_file": "output_1794130065_captioned_1794130065.mp4",
+      "title": "[FULL STORY] I’d skip my dad’s kids, but babysitting my niece exposed a dark secret.",
+      "subreddit": "AmItheAsshole",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "1915446226092255",
+      "url": "https://www.facebook.com/1272041649331476/videos/1915446226092255",
+      "posted_at": "2026-11-08T09:31:53Z",
+      "hook_score": 52,
+      "publish_at": "2026-11-08T21:00:00Z"
+    },
+    {
+      "video_file": "output_1794306995_captioned_1794306995.mp4",
+      "title": "[FULL STORY] I got banned for a harmless comment—this policy ruined my life.",
+      "subreddit": "AITAH",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "IiDr0CxdEtw",
+      "url": "https://youtu.be/IiDr0CxdEtw",
+      "posted_at": "2026-11-10T10:37:29Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-10T21:00:00Z"
+    },
+    {
+      "video_file": "output_1794300931_captioned_1794300931.mp4",
+      "title": "[FULL STORY] I’m tired of “future will be Mad‑Max.” What’s really ruining our optimism?",
+      "subreddit": "unpopularopinion",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "D3gEAmTKQnw",
+      "url": "https://youtu.be/D3gEAmTKQnw",
+      "posted_at": "2026-11-10T08:56:46Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-10T15:00:00Z"
+    },
+    {
+      "video_file": "output_1794225784_captioned_1794225784.mp4",
+      "title": "[FULL STORY] I saw her stare, then she asked for something I never sold.",
+      "subreddit": "TalesFromRetail",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "q89d4EACYkM",
+      "url": "https://youtu.be/q89d4EACYkM",
+      "posted_at": "2026-11-09T12:03:56Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-10T03:00:00Z"
+    },
+    {
+      "video_file": "output_1794123973_captioned_1794123973.mp4",
+      "title": "[FULL STORY] My sister‑in‑law demanded a full day of free labor, and I…",
+      "subreddit": "EntitledPeople",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "1432238685178897",
+      "url": "https://www.facebook.com/1272041649331476/videos/1432238685178897",
+      "posted_at": "2026-11-08T07:49:06Z",
+      "hook_score": 52,
+      "publish_at": "2026-11-08T15:00:00Z"
+    },
+    {
+      "video_file": "output_1794107332_captioned_1794107332.mp4",
+      "title": "[TEST] I confessed love after she’d already moved on—her reply shattered me.",
+      "subreddit": "TrueOffMyChest",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "2228078424806493",
+      "url": "https://www.facebook.com/1272041649331476/videos/2228078424806493",
+      "posted_at": "2026-11-08T03:13:20Z",
+      "hook_score": 13
+    },
+    {
+      "video_file": "output_1790855036_captioned_1790855036.mp4",
+      "title": "[FULL STORY] I lied about prescriptions—my husband caught me, and the truth stunned everyone.",
+      "subreddit": "relationship_advice",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122117623767447442",
+      "url": "https://www.facebook.com/reel/1816899932988620",
+      "posted_at": "2026-10-01T11:45:07Z",
+      "hook_score": 39,
+      "publish_at": "2026-10-02T03:00:00Z"
+    },
+    {
+      "video_file": "output_1794220074_captioned_1794220074.mp4",
+      "title": "[FULL STORY] \"She hid a $300 scam—now she's begging for $100. My heart shattered.\"",
+      "subreddit": "tifu",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "QljTV_njtXs",
+      "url": "https://youtu.be/QljTV_njtXs",
+      "posted_at": "2026-11-09T10:28:55Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-09T23:00:00Z"
+    },
+    {
+      "video_file": "output_1794215845_captioned_1794215845.mp4",
+      "title": "[FULL STORY] I discovered Toronto’s coffee shops are a sham—fast‑food beats them all.",
+      "subreddit": "unpopularopinion",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "2ieNi7A6nQ4",
+      "url": "https://youtu.be/2ieNi7A6nQ4",
+      "posted_at": "2026-11-09T09:18:19Z",
+      "hook_score": 13,
+      "publish_at": "2026-11-09T21:00:00Z"
+    },
+    {
+      "video_file": "output_1794212134_captioned_1794212134.mp4",
+      "title": "[FULL STORY] My husband vanished, eviction papers arrived—what I did next shocked us both.",
+      "subreddit": "AITAH",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "A-WvG9PRe-I",
+      "url": "https://youtu.be/A-WvG9PRe-I",
+      "posted_at": "2026-11-09T08:16:21Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-09T15:00:00Z"
+    },
+    {
+      "video_file": "output_1790850811_captioned_1790850811.mp4",
+      "title": "[FULL STORY] “I sued for $100,000 after a taco ruined me—judge blew my case!”",
+      "subreddit": "EntitledPeople",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122117611389447442",
+      "url": "https://www.facebook.com/reel/1067298469464899",
+      "posted_at": "2026-10-01T10:36:16Z",
+      "hook_score": 39,
+      "publish_at": "2026-10-01T23:00:00Z"
+    },
+    {
+      "video_file": "output_1794190166_captioned_1794190166.mp4",
+      "title": "[TEST] I watched my life crumble—then a secret plan exposed Iran’s hidden escape.",
+      "subreddit": "self",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "qfvZ0wdn4k8",
+      "url": "https://youtu.be/qfvZ0wdn4k8",
+      "posted_at": "2026-11-09T02:10:18Z",
+      "hook_score": 39
+    },
+    {
+      "video_file": "output_1790846151_captioned_1790846151.mp4",
+      "title": "[FULL STORY] \"They booked a day early, then betrayed us—my staff was STUNNED by the fallout!\"",
+      "subreddit": "TalesFromTheFrontDesk",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122117579043447442",
+      "url": "https://www.facebook.com/reel/1970433900318825",
+      "posted_at": "2026-10-01T09:18:44Z",
+      "hook_score": 39,
+      "publish_at": "2026-10-01T21:00:00Z"
+    },
+    {
+      "video_file": "output_1794140481_captioned_1794140481.mp4",
+      "title": "[FULL STORY] I watched Nolan's Odyssey and felt utterly betrayed by its grim silence.",
+      "subreddit": "unpopularopinion",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "nqKE0iFbDb0",
+      "url": "https://youtu.be/nqKE0iFbDb0",
+      "posted_at": "2026-11-08T12:22:36Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-09T03:00:00Z"
+    },
+    {
+      "video_file": "output_1790841114_captioned_1790841114.mp4",
+      "title": "[FULL STORY] My parents saw my new cabin, but I didn’t invite them—why?",
+      "subreddit": "AITAH",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122117554797447442",
+      "url": "https://www.facebook.com/reel/1108764454989206",
+      "posted_at": "2026-10-01T07:53:07Z",
+      "hook_score": 52,
+      "publish_at": "2026-10-01T15:00:00Z"
+    },
+    {
+      "video_file": "output_1794136006_captioned_1794136006.mp4",
+      "title": "[FULL STORY] I said “be nicer” to his mom, and the whole family turned on me.",
+      "subreddit": "AITAH",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "hAdasad9peQ",
+      "url": "https://youtu.be/hAdasad9peQ",
+      "posted_at": "2026-11-08T11:07:52Z",
+      "hook_score": 26,
+      "publish_at": "2026-11-08T23:00:00Z"
+    },
+    {
+      "video_file": "output_1790763875_captioned_1790763875.mp4",
+      "title": "[FULL STORY] The rude guest’s call turned my career upside down—find out why!",
+      "subreddit": "TalesFromTheFrontDesk",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122117327163447442",
+      "url": "https://www.facebook.com/reel/2391770428297240",
+      "posted_at": "2026-09-30T10:25:47Z",
+      "hook_score": 13,
+      "publish_at": "2026-10-01T03:00:00Z"
+    },
+    {
+      "video_file": "output_1790759698_captioned_1790759698.mp4",
+      "title": "[FULL STORY] I thought my mom was redeemed, until she got arrested—shocking truth revealed.",
+      "subreddit": "TrueOffMyChest",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122117313009447442",
+      "url": "https://www.facebook.com/reel/1842831243373366",
+      "posted_at": "2026-09-30T09:17:54Z",
+      "hook_score": 52,
+      "publish_at": "2026-09-30T23:00:00Z"
+    },
+    {
+      "video_file": "output_1790754601_captioned_1790754601.mp4",
+      "title": "[FULL STORY] \"She screamed: ‘This Sprite is lemon‑lime—what’s you store hiding?’\"",
+      "subreddit": "TalesFromRetail",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122117296761447442",
+      "url": "https://www.facebook.com/reel/1955449418485603",
+      "posted_at": "2026-09-30T07:51:12Z",
+      "hook_score": 14,
+      "publish_at": "2026-09-30T21:00:00Z"
+    },
+    {
+      "video_file": "output_1794130065_captioned_1794130065.mp4",
+      "title": "[FULL STORY] I’d skip my dad’s kids, but babysitting my niece exposed a dark secret.",
+      "subreddit": "AmItheAsshole",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "17GqnvT2U-w",
+      "url": "https://youtu.be/17GqnvT2U-w",
+      "posted_at": "2026-11-08T09:29:34Z",
+      "hook_score": 52,
+      "publish_at": "2026-11-08T21:00:00Z"
+    },
+    {
+      "video_file": "output_1794123973_captioned_1794123973.mp4",
+      "title": "[FULL STORY] My sister‑in‑law demanded a full day of free labor, and I…",
+      "subreddit": "EntitledPeople",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "trFNgXqROko",
+      "url": "https://youtu.be/trFNgXqROko",
+      "posted_at": "2026-11-08T07:47:30Z",
+      "hook_score": 52,
+      "publish_at": "2026-11-08T15:00:00Z"
+    },
+    {
+      "video_file": "output_1794107332_captioned_1794107332.mp4",
+      "title": "[TEST] I confessed love after she’d already moved on—her reply shattered me.",
+      "subreddit": "TrueOffMyChest",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "_mex0ZkX2Iw",
+      "url": "https://youtu.be/_mex0ZkX2Iw",
+      "posted_at": "2026-11-08T03:10:23Z",
+      "hook_score": 13
+    },
+    {
+      "video_file": "output_1790750714_captioned_1790750714.mp4",
+      "title": "[FULL STORY] I uncovered Bear’s hidden motive—now the whole film is ruined.",
+      "subreddit": "unpopularopinion",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122117278443447442",
+      "url": "https://www.facebook.com/reel/1455901003019218",
+      "posted_at": "2026-09-30T06:46:28Z",
+      "hook_score": 26,
+      "publish_at": "2026-09-30T15:00:00Z"
+    },
+    {
+      "video_file": "output_1790679434_captioned_1790679434.mp4",
+      "title": "[FULL STORY] \"People died in ICE custody, yet I voted—now my conscience is ruined.\"",
+      "subreddit": "offmychest",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122117073339447442",
+      "url": "https://www.facebook.com/reel/1295713245931624",
+      "posted_at": "2026-09-29T11:00:44Z",
+      "hook_score": 26,
+      "publish_at": "2026-09-30T03:00:00Z"
+    },
+    {
+      "video_file": "output_1790674431_captioned_1790674431.mp4",
+      "title": "[FULL STORY] My passport vanished after I donated the book that hid it. 😱🥴",
+      "subreddit": "tifu",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122117052411447442",
+      "url": "https://www.facebook.com/reel/936063012530664",
+      "posted_at": "2026-09-29T09:35:03Z",
+      "hook_score": 13,
+      "publish_at": "2026-09-29T23:00:00Z"
+    },
+    {
+      "video_file": "output_1790855036_captioned_1790855036.mp4",
+      "title": "[FULL STORY] I lied about prescriptions—my husband caught me, and the truth stunned everyone.",
+      "subreddit": "relationship_advice",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "pMnm33hduwY",
+      "url": "https://youtu.be/pMnm33hduwY",
+      "posted_at": "2026-10-01T11:44:46Z",
+      "hook_score": 39,
+      "publish_at": "2026-10-02T03:00:00Z"
+    },
+    {
+      "video_file": "output_1790850811_captioned_1790850811.mp4",
+      "title": "[FULL STORY] “I sued for $100,000 after a taco ruined me—judge blew my case!”",
+      "subreddit": "EntitledPeople",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "jnK4MXMuHCY",
+      "url": "https://youtu.be/jnK4MXMuHCY",
+      "posted_at": "2026-10-01T10:34:27Z",
+      "hook_score": 39,
+      "publish_at": "2026-10-01T23:00:00Z"
+    },
+    {
+      "video_file": "output_1790670538_captioned_1790670538.mp4",
+      "title": "[FULL STORY] I said no, but her sister’s move will destroy my love.",
+      "subreddit": "AmItheAsshole",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122117037069447442",
+      "url": "https://www.facebook.com/reel/1428687875371762",
+      "posted_at": "2026-09-29T08:30:33Z",
+      "hook_score": 26,
+      "publish_at": "2026-09-29T21:00:00Z"
+    },
+    {
+      "video_file": "output_1790666426_captioned_1790666426.mp4",
+      "title": "[FULL STORY] My brother said racial slurs, I made him walk home—this changed everything.",
+      "subreddit": "AmItheAsshole",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122117022915447442",
+      "url": "https://www.facebook.com/reel/2132583394010151",
+      "posted_at": "2026-09-29T07:24:20Z",
+      "hook_score": 26,
+      "publish_at": "2026-09-29T15:00:00Z"
+    },
+    {
+      "video_file": "output_1790846151_captioned_1790846151.mp4",
+      "title": "[FULL STORY] \"They booked a day early, then betrayed us—my staff was STUNNED by the fallout!\"",
+      "subreddit": "TalesFromTheFrontDesk",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "wkjjER-0JuE",
+      "url": "https://youtu.be/wkjjER-0JuE",
+      "posted_at": "2026-10-01T09:16:47Z",
+      "hook_score": 39,
+      "publish_at": "2026-10-01T21:00:00Z"
+    },
+    {
+      "video_file": "output_1790841114_captioned_1790841114.mp4",
+      "title": "[FULL STORY] My parents saw my new cabin, but I didn’t invite them—why?",
+      "subreddit": "AITAH",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "Ol-chc6ZFJI",
+      "url": "https://youtu.be/Ol-chc6ZFJI",
+      "posted_at": "2026-10-01T07:52:45Z",
+      "hook_score": 52,
+      "publish_at": "2026-10-01T15:00:00Z"
+    },
+    {
+      "video_file": "output_1790763875_captioned_1790763875.mp4",
+      "title": "[FULL STORY] The rude guest’s call turned my career upside down—find out why!",
+      "subreddit": "TalesFromTheFrontDesk",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "IuDbezsLYS4",
+      "url": "https://youtu.be/IuDbezsLYS4",
+      "posted_at": "2026-09-30T10:25:27Z",
+      "hook_score": 13,
+      "publish_at": "2026-10-01T03:00:00Z"
+    },
+    {
+      "video_file": "output_1790592308_captioned_1790592308.mp4",
+      "title": "[FULL STORY] I took $400, lied about a wallet—what happened next shocked me.",
+      "subreddit": "confession",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122116788267447442",
+      "url": "https://www.facebook.com/reel/1051735921013545",
+      "posted_at": "2026-09-28T10:46:20Z",
+      "hook_score": 52,
+      "publish_at": "2026-09-29T03:00:00Z"
+    },
+    {
+      "video_file": "output_1790588685_captioned_1790588685.mp4",
+      "title": "[FULL STORY] High school nose bleeds forced me home—what my teachers never told me.",
+      "subreddit": "pettyrevenge",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122116775457447442",
+      "url": "https://www.facebook.com/reel/1045258748548185",
+      "posted_at": "2026-09-28T09:47:00Z",
+      "hook_score": 26,
+      "publish_at": "2026-09-28T23:00:00Z"
+    },
+    {
+      "video_file": "output_1790584590_captioned_1790584590.mp4",
+      "title": "[FULL STORY] My boss tried to destroy us; I caught his ruthless secret—watch.",
+      "subreddit": "pettyrevenge",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122116755411447442",
+      "url": "https://www.facebook.com/reel/2165493857651107",
+      "posted_at": "2026-09-28T08:37:52Z",
+      "hook_score": 52,
+      "publish_at": "2026-09-28T21:00:00Z"
+    },
+    {
+      "video_file": "output_1790759698_captioned_1790759698.mp4",
+      "title": "[FULL STORY] I thought my mom was redeemed, until she got arrested—shocking truth revealed.",
+      "subreddit": "TrueOffMyChest",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "_q8ssAPrmSs",
+      "url": "https://youtu.be/_q8ssAPrmSs",
+      "posted_at": "2026-09-30T09:15:53Z",
+      "hook_score": 52,
+      "publish_at": "2026-09-30T23:00:00Z"
+    },
+    {
+      "video_file": "output_1790754601_captioned_1790754601.mp4",
+      "title": "[FULL STORY] \"She screamed: ‘This Sprite is lemon‑lime—what’s you store hiding?’\"",
+      "subreddit": "TalesFromRetail",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "CAUBT43fAZk",
+      "url": "https://youtu.be/CAUBT43fAZk",
+      "posted_at": "2026-09-30T07:50:49Z",
+      "hook_score": 14,
+      "publish_at": "2026-09-30T21:00:00Z"
+    },
+    {
+      "video_file": "output_1790750714_captioned_1790750714.mp4",
+      "title": "[FULL STORY] I uncovered Bear’s hidden motive—now the whole film is ruined.",
+      "subreddit": "unpopularopinion",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "HNwv8mxrJ1o",
+      "url": "https://youtu.be/HNwv8mxrJ1o",
+      "posted_at": "2026-09-30T06:46:05Z",
+      "hook_score": 26,
+      "publish_at": "2026-09-30T15:00:00Z"
+    },
+    {
+      "video_file": "output_1790580352_captioned_1790580352.mp4",
+      "title": "[FULL STORY] I was the one who offered a scammer a job—here’s what happened next.",
+      "subreddit": "offmychest",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "1403519941301967",
+      "url": "https://www.facebook.com/1272041649331476/videos/1403519941301967",
+      "posted_at": "2026-09-28T07:29:39Z",
+      "hook_score": 26,
+      "publish_at": "2026-09-28T15:00:00Z"
+    },
+    {
+      "video_file": "output_1790679434_captioned_1790679434.mp4",
+      "title": "[FULL STORY] \"People died in ICE custody, yet I voted—now my conscience is ruined.\"",
+      "subreddit": "offmychest",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "XEAKpmiFwGQ",
+      "url": "https://youtu.be/XEAKpmiFwGQ",
+      "posted_at": "2026-09-29T10:58:31Z",
+      "hook_score": 26,
+      "publish_at": "2026-09-30T03:00:00Z"
+    },
+    {
+      "video_file": "output_1790503746_captioned_1790503746.mp4",
+      "title": "[FULL STORY] I hacked my coworker’s solitaire, and it crashed—now I’m the villain.",
+      "subreddit": "pettyrevenge",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122116106631447442",
+      "url": "https://www.facebook.com/reel/1548792413676761",
+      "posted_at": "2026-09-27T10:10:17Z",
+      "hook_score": 26,
+      "publish_at": "2026-09-28T03:00:00Z"
+    },
+    {
+      "video_file": "output_1790500187_captioned_1790500187.mp4",
+      "title": "[FULL STORY] Dogs got the freedom I never did—until the day the owner tried to cage them.",
+      "subreddit": "unpopularopinion",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122116096497447442",
+      "url": "https://www.facebook.com/reel/1298283592328304",
+      "posted_at": "2026-09-27T09:12:44Z",
+      "hook_score": 47,
+      "publish_at": "2026-09-27T23:00:00Z"
+    },
+    {
+      "video_file": "output_1790495310_captioned_1790495310.mp4",
+      "title": "[FULL STORY] My boss banned coaching. I started returning incomplete forms—then something happened.",
+      "subreddit": "MaliciousCompliance",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122116078953447442",
+      "url": "https://www.facebook.com/reel/1399363405679188",
+      "posted_at": "2026-09-27T07:49:43Z",
+      "hook_score": 52,
+      "publish_at": "2026-09-27T21:00:00Z"
+    },
+    {
+      "video_file": "output_1790674431_captioned_1790674431.mp4",
+      "title": "[FULL STORY] My passport vanished after I donated the book that hid it. 😱🥴",
+      "subreddit": "tifu",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "cI4EcATCjRc",
+      "url": "https://youtu.be/cI4EcATCjRc",
+      "posted_at": "2026-09-29T09:34:41Z",
+      "hook_score": 13,
+      "publish_at": "2026-09-29T23:00:00Z"
+    },
+    {
+      "video_file": "output_1790670538_captioned_1790670538.mp4",
+      "title": "[FULL STORY] I said no, but her sister’s move will destroy my love.",
+      "subreddit": "AmItheAsshole",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "1XQmqUQAinw",
+      "url": "https://youtu.be/1XQmqUQAinw",
+      "posted_at": "2026-09-29T08:29:49Z",
+      "hook_score": 26,
+      "publish_at": "2026-09-29T21:00:00Z"
+    },
+    {
+      "video_file": "output_1790666426_captioned_1790666426.mp4",
+      "title": "[FULL STORY] My brother said racial slurs, I made him walk home—this changed everything.",
+      "subreddit": "AmItheAsshole",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "Aika6JpzKOI",
+      "url": "https://youtu.be/Aika6JpzKOI",
+      "posted_at": "2026-09-29T07:22:26Z",
+      "hook_score": 26,
+      "publish_at": "2026-09-29T15:00:00Z"
+    },
+    {
+      "video_file": "output_1790492165_captioned_1790492165.mp4",
+      "title": "[FULL STORY] I watched the Odyssey remake… they ruined the hero, exposed the gods.",
+      "subreddit": "offmychest",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122116067463447442",
+      "url": "https://www.facebook.com/reel/1630898048688118",
+      "posted_at": "2026-09-27T06:58:34Z",
+      "hook_score": 26,
+      "publish_at": "2026-09-27T15:00:00Z"
+    },
+    {
+      "video_file": "output_1790592308_captioned_1790592308.mp4",
+      "title": "[FULL STORY] I took $400, lied about a wallet—what happened next shocked me.",
+      "subreddit": "confession",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "-e_g1upcwVM",
+      "url": "https://youtu.be/-e_g1upcwVM",
+      "posted_at": "2026-09-28T10:45:59Z",
+      "hook_score": 52,
+      "publish_at": "2026-09-29T03:00:00Z"
+    },
+    {
+      "video_file": "output_1790423112_captioned_1790423112.mp4",
+      "title": "[FULL STORY] They banned phones, then demanded a WhatsApp photo—my boss just got caught.",
+      "subreddit": "MaliciousCompliance",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122115875979447442",
+      "url": "https://www.facebook.com/reel/28200686389630067",
+      "posted_at": "2026-09-26T11:46:33Z",
+      "hook_score": 65,
+      "publish_at": "2026-09-27T03:00:00Z"
+    },
+    {
+      "video_file": "output_1790419400_captioned_1790419400.mp4",
+      "title": "[FULL STORY] \"Airlines' hidden rules pushed me to the brink—watch what triggered the chaos.\"",
+      "subreddit": "unpopularopinion",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "967485129704558",
+      "url": "https://www.facebook.com/1272041649331476/videos/967485129704558",
+      "posted_at": "2026-09-26T10:47:36Z",
+      "hook_score": 26,
+      "publish_at": "2026-09-26T23:00:00Z"
+    },
+    {
+      "video_file": "output_1790412293_captioned_1790412293.mp4",
+      "title": "[FULL STORY] My robot baby exploded on the bus—watch the chaos that followed.",
+      "subreddit": "tifu",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "1064170413160346",
+      "url": "https://www.facebook.com/1272041649331476/videos/1064170413160346",
+      "posted_at": "2026-09-26T08:50:21Z",
+      "hook_score": 13,
+      "publish_at": "2026-09-26T21:00:00Z"
+    },
+    {
+      "video_file": "output_1790588685_captioned_1790588685.mp4",
+      "title": "[FULL STORY] High school nose bleeds forced me home—what my teachers never told me.",
+      "subreddit": "pettyrevenge",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "BW32PU_4zmA",
+      "url": "https://youtu.be/BW32PU_4zmA",
+      "posted_at": "2026-09-28T09:45:37Z",
+      "hook_score": 26,
+      "publish_at": "2026-09-28T23:00:00Z"
+    },
+    {
+      "video_file": "output_1790584590_captioned_1790584590.mp4",
+      "title": "[FULL STORY] My boss tried to destroy us; I caught his ruthless secret—watch.",
+      "subreddit": "pettyrevenge",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "0DFV5xEiiw8",
+      "url": "https://youtu.be/0DFV5xEiiw8",
+      "posted_at": "2026-09-28T08:37:26Z",
+      "hook_score": 52,
+      "publish_at": "2026-09-28T21:00:00Z"
+    },
+    {
+      "video_file": "output_1790580352_captioned_1790580352.mp4",
+      "title": "[FULL STORY] I was the one who offered a scammer a job—here’s what happened next.",
+      "subreddit": "offmychest",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "J4DnI8qztyg",
+      "url": "https://youtu.be/J4DnI8qztyg",
+      "posted_at": "2026-09-28T07:26:50Z",
+      "hook_score": 26,
+      "publish_at": "2026-09-28T15:00:00Z"
+    },
+    {
+      "video_file": "output_1790403932_captioned_1790403932.mp4",
+      "title": "[FULL STORY] My flight crew vanished mid‑air—was it sabotage, betrayal, or a hidden trap?",
+      "subreddit": "MaliciousCompliance",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122115796119447442",
+      "url": "https://www.facebook.com/reel/1563986821599019",
+      "posted_at": "2026-09-26T06:27:51Z",
+      "hook_score": 39,
+      "publish_at": "2026-09-26T15:00:00Z"
+    },
+    {
+      "video_file": "output_1790503746_captioned_1790503746.mp4",
+      "title": "[FULL STORY] I hacked my coworker’s solitaire, and it crashed—now I’m the villain.",
+      "subreddit": "pettyrevenge",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "VDQb7h38qgA",
+      "url": "https://youtu.be/VDQb7h38qgA",
+      "posted_at": "2026-09-27T10:09:56Z",
+      "hook_score": 26,
+      "publish_at": "2026-09-28T03:00:00Z"
+    },
+    {
+      "video_file": "output_1790335552_captioned_1790335552.mp4",
+      "title": "[FULL STORY] He was “the old guy” who stole commissions—then he vanished. What happened next?",
+      "subreddit": "MaliciousCompliance",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "1743369306898160",
+      "url": "https://www.facebook.com/1272041649331476/videos/1743369306898160",
+      "posted_at": "2026-09-25T11:29:38Z",
+      "hook_score": 40,
+      "publish_at": "2026-09-26T03:00:00Z"
+    },
+    {
+      "video_file": "output_1790329592_captioned_1790329592.mp4",
+      "title": "[FULL STORY] \"Real ID? I said yes. The airport turned my trip into a nightmare.\"",
+      "subreddit": "tifu",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122115553815447442",
+      "url": "https://www.facebook.com/reel/2386093188887289",
+      "posted_at": "2026-09-25T09:48:51Z",
+      "hook_score": 26,
+      "publish_at": "2026-09-25T23:00:00Z"
+    },
+    {
+      "video_file": "output_1790325183_captioned_1790325183.mp4",
+      "title": "[FULL STORY] My ex stole my 401k, I’m about to expose a hidden revenge plan.",
+      "subreddit": "ProRevenge",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "1745000503380581",
+      "url": "https://www.facebook.com/1272041649331476/videos/1745000503380581",
+      "posted_at": "2026-09-25T08:37:48Z",
+      "hook_score": 52,
+      "publish_at": "2026-09-25T21:00:00Z"
+    },
+    {
+      "video_file": "output_1790500187_captioned_1790500187.mp4",
+      "title": "[FULL STORY] Dogs got the freedom I never did—until the day the owner tried to cage them.",
+      "subreddit": "unpopularopinion",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "WXmPsp0GTuE",
+      "url": "https://youtu.be/WXmPsp0GTuE",
+      "posted_at": "2026-09-27T09:10:42Z",
+      "hook_score": 47,
+      "publish_at": "2026-09-27T23:00:00Z"
+    },
+    {
+      "video_file": "output_1790495310_captioned_1790495310.mp4",
+      "title": "[FULL STORY] My boss banned coaching. I started returning incomplete forms—then something happened.",
+      "subreddit": "MaliciousCompliance",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "a3T8H_VYkvc",
+      "url": "https://youtu.be/a3T8H_VYkvc",
+      "posted_at": "2026-09-27T07:49:27Z",
+      "hook_score": 52,
+      "publish_at": "2026-09-27T21:00:00Z"
+    },
+    {
+      "video_file": "output_1790492165_captioned_1790492165.mp4",
+      "title": "[FULL STORY] I watched the Odyssey remake… they ruined the hero, exposed the gods.",
+      "subreddit": "offmychest",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "vnhWMbZ2MkI",
+      "url": "https://youtu.be/vnhWMbZ2MkI",
+      "posted_at": "2026-09-27T06:56:56Z",
+      "hook_score": 26,
+      "publish_at": "2026-09-27T15:00:00Z"
+    },
+    {
+      "video_file": "output_1790317681_captioned_1790317681.mp4",
+      "title": "[FULL STORY] I needed one cart, but the grumpy owner turned trip into chaos.",
+      "subreddit": "MaliciousCompliance",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122115514587447442",
+      "url": "https://www.facebook.com/reel/1745082569942863",
+      "posted_at": "2026-09-25T06:30:31Z",
+      "hook_score": 26,
+      "publish_at": "2026-09-25T15:00:00Z"
+    },
+    {
+      "video_file": "output_1790423112_captioned_1790423112.mp4",
+      "title": "[FULL STORY] They banned phones, then demanded a WhatsApp photo—my boss just got caught.",
+      "subreddit": "MaliciousCompliance",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "f1301lUJmw0",
+      "url": "https://youtu.be/f1301lUJmw0",
+      "posted_at": "2026-09-26T11:46:11Z",
+      "hook_score": 65,
+      "publish_at": "2026-09-27T03:00:00Z"
+    },
+    {
+      "video_file": "output_1790245071_captioned_1790245071.mp4",
+      "title": "[FULL STORY] I quietly unscrewed bulbs daily, then their reaction shocked me…",
+      "subreddit": "pettyrevenge",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "1834827560839355",
+      "url": "https://www.facebook.com/1272041649331476/videos/1834827560839355",
+      "posted_at": "2026-09-24T10:22:45Z",
+      "hook_score": 26,
+      "publish_at": "2026-09-25T03:00:00Z"
+    },
+    {
+      "video_file": "output_1790419400_captioned_1790419400.mp4",
+      "title": "[FULL STORY] \"Airlines' hidden rules pushed me to the brink—watch what triggered the chaos.\"",
+      "subreddit": "unpopularopinion",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "k2KFloGTIQA",
+      "url": "https://youtu.be/k2KFloGTIQA",
+      "posted_at": "2026-09-26T10:44:28Z",
+      "hook_score": 26,
+      "publish_at": "2026-09-26T23:00:00Z"
+    },
+    {
+      "video_file": "output_1790238893_captioned_1790238893.mp4",
+      "title": "[FULL STORY] “New kid’s uncle stole our games… and the next day he sent us a fake letter that left us all stunned.”",
+      "subreddit": "ProRevenge",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122115018471447442",
+      "url": "https://www.facebook.com/reel/1400995188245638",
+      "posted_at": "2026-09-24T08:37:37Z",
+      "hook_score": 21,
+      "publish_at": "2026-09-24T23:00:00Z"
+    },
+    {
+      "video_file": "output_1790412293_captioned_1790412293.mp4",
+      "title": "[FULL STORY] My robot baby exploded on the bus—watch the chaos that followed.",
+      "subreddit": "tifu",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "A32VGuW0D5k",
+      "url": "https://youtu.be/A32VGuW0D5k",
+      "posted_at": "2026-09-26T08:46:06Z",
+      "hook_score": 13,
+      "publish_at": "2026-09-26T21:00:00Z"
+    },
+    {
+      "video_file": "output_1790234285_captioned_1790234285.mp4",
+      "title": "[FULL STORY] Everyone assumed I’d always drive—until I finally said no and they gas‑pedaled.",
+      "subreddit": "EntitledPeople",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122114999355447442",
+      "url": "https://www.facebook.com/reel/28052717167762258",
+      "posted_at": "2026-09-24T07:19:09Z",
+      "hook_score": 26,
+      "publish_at": "2026-09-24T21:00:00Z"
+    },
+    {
+      "video_file": "output_1790230696_captioned_1790230696.mp4",
+      "title": "[FULL STORY] I begged theaters for intermissions—my request got brutally rejected.",
+      "subreddit": "unpopularopinion",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122114984745447442",
+      "url": "https://www.facebook.com/reel/1222603310086601",
+      "posted_at": "2026-09-24T06:19:46Z",
+      "hook_score": 26,
+      "publish_at": "2026-09-24T15:00:00Z"
+    },
+    {
+      "video_file": "output_1790162255_captioned_1790162255.mp4",
+      "title": "[FULL STORY] BIL removed me, my sister exposed, and my world is ruined.\n\nAbstract?\n\nSure! Here's a concise, abstract hook that follows the guidelines:\n\n\"Mom betrayed me—BIL vanished, my sister exposed, and my life shattered.\"",
+      "subreddit": "AITAH",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "984517197991399",
+      "url": "https://www.facebook.com/1272041649331476/videos/984517197991399",
+      "posted_at": "2026-09-23T11:22:20Z",
+      "hook_score": 47,
+      "publish_at": "2026-09-24T03:00:00Z"
+    },
+    {
+      "video_file": "output_1790403932_captioned_1790403932.mp4",
+      "title": "[FULL STORY] My flight crew vanished mid‑air—was it sabotage, betrayal, or a hidden trap?",
+      "subreddit": "MaliciousCompliance",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "IBAT4-gUdNw",
+      "url": "https://youtu.be/IBAT4-gUdNw",
+      "posted_at": "2026-09-26T06:26:30Z",
+      "hook_score": 39,
+      "publish_at": "2026-09-26T15:00:00Z"
+    },
+    {
+      "video_file": "output_1790335552_captioned_1790335552.mp4",
+      "title": "[FULL STORY] He was “the old guy” who stole commissions—then he vanished. What happened next?",
+      "subreddit": "MaliciousCompliance",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "HTSoONr0ezo",
+      "url": "https://youtu.be/HTSoONr0ezo",
+      "posted_at": "2026-09-25T11:26:51Z",
+      "hook_score": 40,
+      "publish_at": "2026-09-26T03:00:00Z"
+    },
+    {
+      "video_file": "output_1790329592_captioned_1790329592.mp4",
+      "title": "[FULL STORY] \"Real ID? I said yes. The airport turned my trip into a nightmare.\"",
+      "subreddit": "tifu",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "gjzMcpcpE6w",
+      "url": "https://youtu.be/gjzMcpcpE6w",
+      "posted_at": "2026-09-25T09:47:23Z",
+      "hook_score": 26,
+      "publish_at": "2026-09-25T23:00:00Z"
+    },
+    {
+      "video_file": "output_1790153961_captioned_1790153961.mp4",
+      "title": "[FULL STORY] I thought eBay was safe—then the postal inspectors exposed my nightmare.",
+      "subreddit": "ProRevenge",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122114689659447442",
+      "url": "https://www.facebook.com/reel/945386668089831",
+      "posted_at": "2026-09-23T09:00:46Z",
+      "hook_score": 39,
+      "publish_at": "2026-09-23T23:00:00Z"
+    },
+    {
+      "video_file": "output_1790150196_captioned_1790150196.mp4",
+      "title": "[FULL STORY] I poured baby shampoo into my eyes—now I feel like napalm.",
+      "subreddit": "tifu",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122114675277447442",
+      "url": "https://www.facebook.com/reel/910569611903222",
+      "posted_at": "2026-09-23T07:58:14Z",
+      "hook_score": 13,
+      "publish_at": "2026-09-23T21:00:00Z"
+    },
+    {
+      "video_file": "output_1790146366_captioned_1790146366.mp4",
+      "title": "[FULL STORY] I staged a bombastic revenge, and the bully’s reaction stunned everyone.",
+      "subreddit": "ProRevenge",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "2010968186235322",
+      "url": "https://www.facebook.com/1272041649331476/videos/2010968186235322",
+      "posted_at": "2026-09-23T06:56:32Z",
+      "hook_score": 13,
+      "publish_at": "2026-09-23T15:00:00Z"
+    },
+    {
+      "video_file": "output_1790325183_captioned_1790325183.mp4",
+      "title": "[FULL STORY] My ex stole my 401k, I’m about to expose a hidden revenge plan.",
+      "subreddit": "ProRevenge",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "88j186-tY2Y",
+      "url": "https://youtu.be/88j186-tY2Y",
+      "posted_at": "2026-09-25T08:34:12Z",
+      "hook_score": 52,
+      "publish_at": "2026-09-25T21:00:00Z"
+    },
+    {
+      "video_file": "output_1790317681_captioned_1790317681.mp4",
+      "title": "[FULL STORY] I needed one cart, but the grumpy owner turned trip into chaos.",
+      "subreddit": "MaliciousCompliance",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "aIoCaBvUwbk",
+      "url": "https://youtu.be/aIoCaBvUwbk",
+      "posted_at": "2026-09-25T06:28:56Z",
+      "hook_score": 26,
+      "publish_at": "2026-09-25T15:00:00Z"
+    },
+    {
+      "video_file": "output_1790245071_captioned_1790245071.mp4",
+      "title": "[FULL STORY] I quietly unscrewed bulbs daily, then their reaction shocked me…",
+      "subreddit": "pettyrevenge",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "XvHEVgCvYj4",
+      "url": "https://youtu.be/XvHEVgCvYj4",
+      "posted_at": "2026-09-24T10:19:58Z",
+      "hook_score": 26,
+      "publish_at": "2026-09-25T03:00:00Z"
+    },
+    {
+      "video_file": "output_1790075687_captioned_1790075687.mp4",
+      "title": "[FULL STORY] My screen job shattered when math mistake exposed a deadly chemical secret.",
+      "subreddit": "MaliciousCompliance",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "1813619063171428",
+      "url": "https://www.facebook.com/1272041649331476/videos/1813619063171428",
+      "posted_at": "2026-09-22T11:17:48Z",
+      "hook_score": 26,
+      "publish_at": "2026-09-23T03:00:00Z"
+    },
+    {
+      "video_file": "output_1790238893_captioned_1790238893.mp4",
+      "title": "[FULL STORY] “New kid’s uncle stole our games… and the next day he sent us a fake letter that left us all stunned.”",
+      "subreddit": "ProRevenge",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "D4dmkWIcANE",
+      "url": "https://youtu.be/D4dmkWIcANE",
+      "posted_at": "2026-09-24T08:35:51Z",
+      "hook_score": 21,
+      "publish_at": "2026-09-24T23:00:00Z"
+    },
+    {
+      "video_file": "output_1790064367_captioned_1790064367.mp4",
+      "title": "[FULL STORY] I couldn't give him cash—he exploded, demanding a manager, and everything changed.",
+      "subreddit": "TalesFromRetail",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122114237001447442",
+      "url": "https://www.facebook.com/reel/1401569875436300",
+      "posted_at": "2026-09-22T08:08:10Z",
+      "hook_score": 13,
+      "publish_at": "2026-09-22T21:00:00Z"
+    },
+    {
+      "video_file": "output_1790060202_captioned_1790060202.mp4",
+      "title": "[FULL STORY] I refused my sister’s ticket, dog emergency ruined my savings—what next?",
+      "subreddit": "AITAH",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "1521166840031656",
+      "url": "https://www.facebook.com/1272041649331476/videos/1521166840031656",
+      "posted_at": "2026-09-22T07:00:03Z",
+      "hook_score": 65,
+      "publish_at": "2026-09-22T15:00:00Z"
+    },
+    {
+      "video_file": "output_1789986179_captioned_1789986179.mp4",
+      "title": "[FULL STORY] \"Will Ferrell’s man‑child routine ruined every movie—this is why I’m done watching.\"",
+      "subreddit": "unpopularopinion",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122113957785447442",
+      "url": "https://www.facebook.com/reel/1424202596305620",
+      "posted_at": "2026-09-21T10:25:42Z",
+      "hook_score": 39,
+      "publish_at": "2026-09-22T03:00:00Z"
+    },
+    {
+      "video_file": "output_1790234285_captioned_1790234285.mp4",
+      "title": "[FULL STORY] Everyone assumed I’d always drive—until I finally said no and they gas‑pedaled.",
+      "subreddit": "EntitledPeople",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "C49sje-U2r4",
+      "url": "https://youtu.be/C49sje-U2r4",
+      "posted_at": "2026-09-24T07:18:52Z",
+      "hook_score": 26,
+      "publish_at": "2026-09-24T21:00:00Z"
+    },
+    {
+      "video_file": "output_1790230696_captioned_1790230696.mp4",
+      "title": "[FULL STORY] I begged theaters for intermissions—my request got brutally rejected.",
+      "subreddit": "unpopularopinion",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "nxjQncQDffQ",
+      "url": "https://youtu.be/nxjQncQDffQ",
+      "posted_at": "2026-09-24T06:19:25Z",
+      "hook_score": 26,
+      "publish_at": "2026-09-24T15:00:00Z"
+    },
+    {
+      "video_file": "output_1790162255_captioned_1790162255.mp4",
+      "title": "[FULL STORY] BIL removed me, my sister exposed, and my world is ruined.\n\nAbstract?\n\nSure! Here's a concise, abstract hook that follows the guidelines:\n\n\"Mom betrayed me—BIL vanished, my sister exposed, and my life shattered.\"",
+      "subreddit": "AITAH",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "ZjsoLhWWvDg",
+      "url": "https://youtu.be/ZjsoLhWWvDg",
+      "posted_at": "2026-09-23T11:18:48Z",
+      "hook_score": 47,
+      "publish_at": "2026-09-24T03:00:00Z"
+    },
+    {
+      "video_file": "output_1789981496_captioned_1789981496.mp4",
+      "title": "[FULL STORY] My 8‑year‑old revenge: I stole my mom’s money and turned it on her.",
+      "subreddit": "pettyrevenge",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122113940379447442",
+      "url": "https://www.facebook.com/reel/1846162140085231",
+      "posted_at": "2026-09-21T09:07:44Z",
+      "hook_score": 65,
+      "publish_at": "2026-09-21T23:00:00Z"
+    },
+    {
+      "video_file": "output_1790153961_captioned_1790153961.mp4",
+      "title": "[FULL STORY] I thought eBay was safe—then the postal inspectors exposed my nightmare.",
+      "subreddit": "ProRevenge",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "yIROdwlx-9E",
+      "url": "https://youtu.be/yIROdwlx-9E",
+      "posted_at": "2026-09-23T09:00:31Z",
+      "hook_score": 39,
+      "publish_at": "2026-09-23T23:00:00Z"
+    },
+    {
+      "video_file": "output_1789976879_captioned_1789976879.mp4",
+      "title": "[FULL STORY] My sister’s boyfriend is a man‑baby—so I used her towel to wipe the sink.",
+      "subreddit": "pettyrevenge",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122113925493447442",
+      "url": "https://www.facebook.com/reel/1572875337655307",
+      "posted_at": "2026-09-21T07:50:10Z",
+      "hook_score": 39,
+      "publish_at": "2026-09-21T21:00:00Z"
+    },
+    {
+      "video_file": "output_1789972515_captioned_1789972515.mp4",
+      "title": "[FULL STORY] I helped him find the item, he exploded—my world turned upside down.",
+      "subreddit": "TalesFromRetail",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122113908807447442",
+      "url": "https://www.facebook.com/reel/1560099748663015",
+      "posted_at": "2026-09-21T06:36:49Z",
+      "hook_score": 13,
+      "publish_at": "2026-09-21T15:00:00Z"
+    },
+    {
+      "video_file": "output_1789900835_captioned_1789900835.mp4",
+      "title": "[FULL STORY] My boss demanded instant help—my compliance turned the hospital into chaos.",
+      "subreddit": "MaliciousCompliance",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122113645695447442",
+      "url": "https://www.facebook.com/reel/1075531658354626",
+      "posted_at": "2026-09-20T10:42:58Z",
+      "hook_score": 52,
+      "publish_at": "2026-09-21T03:00:00Z"
+    },
+    {
+      "video_file": "output_1790150196_captioned_1790150196.mp4",
+      "title": "[FULL STORY] I poured baby shampoo into my eyes—now I feel like napalm.",
+      "subreddit": "tifu",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "E6b_Dhk8AmU",
+      "url": "https://youtu.be/E6b_Dhk8AmU",
+      "posted_at": "2026-09-23T07:57:50Z",
+      "hook_score": 13,
+      "publish_at": "2026-09-23T21:00:00Z"
+    },
+    {
+      "video_file": "output_1790146366_captioned_1790146366.mp4",
+      "title": "[FULL STORY] I staged a bombastic revenge, and the bully’s reaction stunned everyone.",
+      "subreddit": "ProRevenge",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "ob6ZtVStqDI",
+      "url": "https://youtu.be/ob6ZtVStqDI",
+      "posted_at": "2026-09-23T06:53:47Z",
+      "hook_score": 13,
+      "publish_at": "2026-09-23T15:00:00Z"
+    },
+    {
+      "video_file": "output_1790075687_captioned_1790075687.mp4",
+      "title": "[FULL STORY] My screen job shattered when math mistake exposed a deadly chemical secret.",
+      "subreddit": "MaliciousCompliance",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "WgJtlaiJ7HE",
+      "url": "https://youtu.be/WgJtlaiJ7HE",
+      "posted_at": "2026-09-22T11:15:51Z",
+      "hook_score": 26,
+      "publish_at": "2026-09-23T03:00:00Z"
+    },
+    {
+      "video_file": "output_1790064367_captioned_1790064367.mp4",
+      "title": "[FULL STORY] I couldn't give him cash—he exploded, demanding a manager, and everything changed.",
+      "subreddit": "TalesFromRetail",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "8nv2Pl_-Aoo",
+      "url": "https://youtu.be/8nv2Pl_-Aoo",
+      "posted_at": "2026-09-22T08:06:59Z",
+      "hook_score": 13,
+      "publish_at": "2026-09-22T21:00:00Z",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "duration_sec": 125.0,
-      "stats_at": "2026-09-19T08:11:24Z"
+      "duration_sec": 54.0,
+      "stats_at": "2026-09-22T08:41:56Z"
     },
     {
-      "video_file": "output_1789725824_captioned_1789725824.mp4",
-      "title": "[FULL STORY] My ex‑boss ruined Jacob’s legacy—now I’m exposing his cruel betrayal.",
-      "subreddit": "pettyrevenge",
-      "platform": "facebook",
+      "video_file": "output_1790060202_captioned_1790060202.mp4",
+      "title": "[FULL STORY] I refused my sister’s ticket, dog emergency ruined my savings—what next?",
+      "subreddit": "AITAH",
+      "platform": "youtube",
       "status": "posted",
-      "video_id": "2468103493999084",
-      "url": "https://www.facebook.com/1272041649331476/videos/2468103493999084",
-      "posted_at": "2026-09-18T10:06:37Z",
-      "hook_score": 39,
-      "publish_at": "2026-09-19T03:00:00Z"
+      "video_id": "GWEssN18gnU",
+      "url": "https://youtu.be/GWEssN18gnU",
+      "posted_at": "2026-09-22T06:57:45Z",
+      "hook_score": 65,
+      "publish_at": "2026-09-22T15:00:00Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_sec": 122.0,
+      "stats_at": "2026-09-22T08:41:56Z"
     },
     {
-      "video_file": "output_1789725824_captioned_1789725824.mp4",
-      "title": "[FULL STORY] My ex‑boss ruined Jacob’s legacy—now I’m exposing his cruel betrayal.",
+      "video_file": "output_1789986179_captioned_1789986179.mp4",
+      "title": "[FULL STORY] \"Will Ferrell’s man‑child routine ruined every movie—this is why I’m done watching.\"",
+      "subreddit": "unpopularopinion",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "kfzB7CKvIm8",
+      "url": "https://youtu.be/kfzB7CKvIm8",
+      "posted_at": "2026-09-21T10:24:08Z",
+      "hook_score": 39,
+      "publish_at": "2026-09-22T03:00:00Z",
+      "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "duration_sec": 59.0,
+      "stats_at": "2026-09-22T08:41:56Z"
+    },
+    {
+      "video_file": "output_1789981496_captioned_1789981496.mp4",
+      "title": "[FULL STORY] My 8‑year‑old revenge: I stole my mom’s money and turned it on her.",
       "subreddit": "pettyrevenge",
       "platform": "youtube",
       "status": "posted",
-      "video_id": "oAqsEWA1fls",
-      "url": "https://youtu.be/oAqsEWA1fls",
-      "posted_at": "2026-09-18T10:04:44Z",
-      "hook_score": 39,
-      "publish_at": "2026-09-19T03:00:00Z",
+      "video_id": "yX-5h4isU0A",
+      "url": "https://youtu.be/yX-5h4isU0A",
+      "posted_at": "2026-09-21T09:06:16Z",
+      "hook_score": 65,
+      "publish_at": "2026-09-21T23:00:00Z",
       "views": 2,
-      "likes": 0,
+      "likes": 1,
       "comments": 0,
-      "duration_sec": 93.0,
-      "stats_at": "2026-09-19T08:11:24Z"
-    },
-    {
-      "video_file": "output_1789716188_captioned_1789716188.mp4",
-      "title": "[FULL STORY] I finally stopped yelling at reckless drivers—then they did something I never saw coming.",
-      "subreddit": "pettyrevenge",
-      "platform": "facebook",
-      "status": "posted",
-      "video_id": "122112821781447442",
-      "url": "https://www.facebook.com/reel/1575419683869909",
-      "posted_at": "2026-09-18T07:24:22Z",
-      "hook_score": 26,
-      "publish_at": "2026-09-18T21:00:00Z"
-    },
-    {
-      "video_file": "output_1789716188_captioned_1789716188.mp4",
-      "title": "[FULL STORY] I finally stopped yelling at reckless drivers—then they did something I never saw coming.",
-      "subreddit": "pettyrevenge",
-      "platform": "youtube",
-      "status": "posted",
-      "video_id": "qZiPqxzPBa8",
-      "url": "https://youtu.be/qZiPqxzPBa8",
-      "posted_at": "2026-09-18T07:23:58Z",
-      "hook_score": 26,
-      "publish_at": "2026-09-18T21:00:00Z",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration_sec": 42.0,
-      "stats_at": "2026-09-19T08:11:24Z"
+      "duration_sec": 74.0,
+      "stats_at": "2026-09-22T08:41:56Z"
     }
   ]
 }

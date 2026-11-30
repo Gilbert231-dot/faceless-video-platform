@@ -21,10 +21,64 @@ FAST_MODE = False  # Set to False for production quality
 DEBUG_MODE = os.getenv("DEBUG_MODE", "False").lower() in ("true", "1", "yes")
 
 # Voice speed (used in video_compile and tasks). 1.06 was the calm baseline;
-# 1.08 at the first "tiny bit" request; 1.12 now at the user's "a bit" bump.
+# 1.08 at the first "tiny bit" request; 1.15 rendered 284 wpm and was judged too
+# rushed by ear. 1.10 is the settle point: measured on the shipped audio it lands
+# at ~250 wpm, the rate RANT_SHAPE_SPEC.md already writes to.
 # Captions are timed to this exact value (whisper timestamps are divided by
 # it) so they stay in sync no matter the value.
-VOICE_SPEED = 1.15
+#
+# Env-overridable (VOICE_SPEED=1.25) so one audition render can try a different
+# read WITHOUT editing this file - the value has to reach the renderer, the
+# footage planning and the caption timing, and the environment is the one place
+# all three read from.
+VOICE_SPEED = float(os.getenv("VOICE_SPEED", "1.10"))
+
+# ===========================
+# WHICH FOOTAGE CODECS RENDER DIRECTLY (one source of truth)
+# ===========================
+# The renderer can either decode the source straight into the final encode, or
+# "stage" it first: re-encode the footage to 4K H.264 with `veryfast`, then
+# encode THAT. Staging costs a whole extra lossy generation.
+#
+# VP9 and AV1 used to be staged, on the theory that 4K decode was too
+# expensive on a 2-core runner. Measured at 4K60, every step on the same CPU
+# and limited to 4 threads, normalised to 6s of footage:
+#
+#     decode VP9 ...............  6.0s   (1.17x realtime)
+#     decode AV1 (dav1d) ....... 18.3s   (3.06x realtime)
+#     the veryfast 4K x264 that staging pays  39.6s   (6.60x realtime)
+#
+# Staging therefore costs ~5.6x more time than decoding VP9 and ~2.2x more than
+# decoding AV1 — plus a whole extra lossy generation. The exclusion was paying a
+# permanent quality loss to buy a slowdown. It also hit nearly every file,
+# because YouTube serves 4K gameplay as VP9, which is what these sources are.
+#
+# AV1's margin is the thinner of the two, so it was measured too rather than
+# assumed: it still wins. Sources are VP9 in practice, so AV1 is the rarer arm.
+#
+# FOOTAGE_FORCE_STAGED_CODECS=vp9,av1 restores the old behaviour for a codec
+# (useful as a rollback without touching code).
+DIRECT_RENDER_CODECS = {"h264", "hevc", "vp9", "av1"}
+FORCE_STAGED_CODECS = {c.strip().lower()
+                       for c in os.getenv("FOOTAGE_FORCE_STAGED_CODECS", "").split(",")
+                       if c.strip()}
+
+
+def codec_needs_staging(codec):
+    """True when this source codec should be normalized to H.264 before use.
+
+    An empty/unknown codec is NOT staged. That mirrors the rule this replaces
+    (`c and c not in safe_codecs`), where a failed probe has always gone direct,
+    so behaviour is unchanged for every source we cannot identify. A codec we
+    have never measured takes the safe route and is staged.
+    """
+    c = (codec or "").strip().lower()
+    if not c:
+        return False
+    if c in FORCE_STAGED_CODECS:
+        return True
+    return c not in DIRECT_RENDER_CODECS
+
 
 # ===========================
 # NARRATOR PAUSE COMPRESSION
@@ -59,7 +113,11 @@ PAUSE_THRESHOLD = 0.01      # |sample| below this (of full scale) counts as sile
 # and limits the peaks together), then measured and corrected to the target.
 # Set VOICE_LEVEL_NORMALIZE=False to fall back to gain-only behaviour.
 VOICE_LEVEL_NORMALIZE = os.getenv("VOICE_LEVEL_NORMALIZE", "True").lower() in ("true", "1", "yes")
-VOICE_LUFS_TARGET = float(os.getenv("VOICE_LUFS_TARGET", "-20.0"))  # integrated loudness
+# -16 rather than -20: the narration was the quiet element of the mix (music sits
+# 13-14 dB under it at MUSIC_VOLUME 0.20), and YouTube plays back at ~-14 LUFS
+# regardless, so the old target only made the voice feel distant. Peaks are still
+# limited by VOICE_TP_MAX below, so raising the target cannot clip.
+VOICE_LUFS_TARGET = float(os.getenv("VOICE_LUFS_TARGET", "-16.0"))  # integrated loudness
 VOICE_TP_MAX = float(os.getenv("VOICE_TP_MAX", "-1.5"))            # max true peak (dBFS)
 VOICE_LRA_TARGET = float(os.getenv("VOICE_LRA_TARGET", "11"))      # loudness range
 # Extra offset for the female narrator, ON TOP of the target. 0.0 = identical
@@ -152,6 +210,95 @@ PEXELS_API_KEY = os.getenv('PEXELS_API_KEY')
 REDDIT_CLIENT_ID = os.getenv('REDDIT_CLIENT_ID')
 REDDIT_CLIENT_SECRET = os.getenv('REDDIT_CLIENT_SECRET')
 REDDIT_USER_AGENT = "python:faceless-video-generator:v1.0 (by u/Gilbert_Poet4518)"
+
+# --- Dynamic Paths (Works in Codespace, GitHub Actions, and locally) ---
+# ===========================
+# AUTOMATION PAUSE SWITCH
+# ===========================
+# The CI workflow has its own pause-check job; this is the same switch for the
+# code paths that run OUTSIDE the workflow (a local run, a Celery worker), so a
+# paused repo cannot quietly render through a side door. It is ON when either a
+# file named AUTOMATION_PAUSED sits next to this file, or env AUTOMATION_PAUSED
+# is truthy. env AUTOMATION_PAUSED=0/false resumes even with the file present.
+REPO_ROOT = os.path.dirname(os.path.abspath(__file__))
+AUTOMATION_PAUSED_FILE = os.path.join(REPO_ROOT, "AUTOMATION_PAUSED")
+
+_env_pause = os.getenv("AUTOMATION_PAUSED")
+if _env_pause is not None:
+    AUTOMATION_PAUSED = _env_pause.strip().lower() in ("1", "true", "yes", "on")
+    AUTOMATION_PAUSE_SOURCE = "the AUTOMATION_PAUSED environment variable"
+else:
+    AUTOMATION_PAUSED = os.path.exists(AUTOMATION_PAUSED_FILE)
+    AUTOMATION_PAUSE_SOURCE = f"the file {AUTOMATION_PAUSED_FILE}"
+
+
+class AutomationPaused(RuntimeError):
+    """Raised when video generation is attempted with the pause switch on."""
+
+
+def automation_pause_reason() -> str:
+    """A one-line, actionable explanation of why generation is paused."""
+    if _env_pause is not None and AUTOMATION_PAUSED:
+        resume = "Unset AUTOMATION_PAUSED (or set it to false) to resume."
+    else:
+        resume = ("Delete the AUTOMATION_PAUSED file (or set AUTOMATION_PAUSED=false) "
+                  "to resume.")
+    return (f"Automation is PAUSED ({AUTOMATION_PAUSE_SOURCE} is in place) - "
+            f"no video is generated and no story is consumed. {resume}")
+
+
+def require_automation_active() -> None:
+    """Raise AutomationPaused if the kill switch is on. Call before spending."""
+    if AUTOMATION_PAUSED:
+        raise AutomationPaused(automation_pause_reason())
+
+
+if AUTOMATION_PAUSED:
+    print("\u23f8\ufe0f " + automation_pause_reason())
+
+# ===========================
+# TEXT TO SPEECH ENGINE
+# ===========================
+# "chatterbox" is the free local engine (MIT licence, code AND weights): no account,
+# no key, no per-character bill, and it clones a voice from a short reference clip.
+# "elevenlabs" is the paid API the pipeline used before; kept as a switch so a voice
+# can still be auditioned there, but nothing needs it and an unset ELEVENLABS_API_KEY
+# no longer stops a run.
+TTS_ENGINE = os.getenv("TTS_ENGINE", "chatterbox").strip().lower()
+
+# cpu everywhere; "cuda" if a GPU is present (GitHub's runner has none).
+TTS_DEVICE = os.getenv("TTS_DEVICE", "cpu").strip().lower()
+
+# turbo = the small fast model (recommended on CPU); standard = the original one,
+# noticeably fuller at roughly 2-3x the render time.
+#
+# The two voice slots no longer share a model. A six-sample audition (same paragraph,
+# same pace, only the voice source changing) picked the STANDARD model for the male
+# clone - it is the one that stopped sounding like a machine - while the female slot
+# runs in the model's own turbo voice, which is where it sounded best. TTS_MODEL
+# stays as the fallback for a slot that is not given one.
+TTS_MODEL = os.getenv("TTS_MODEL", "turbo").strip().lower()
+TTS_MODEL_MALE = os.getenv("TTS_MODEL_MALE", "standard").strip().lower()
+TTS_MODEL_FEMALE = os.getenv("TTS_MODEL_FEMALE", "turbo").strip().lower()
+
+# Reference clips the local engine clones: 10-20 s of continuous speech each, in
+# assets/voices/. Absolute by default (built from REPO_ROOT, not the cwd) so a step
+# that changes directory cannot silently lose the voice and fall back to the model's
+# own. Missing files are not fatal - the engine says so and speaks in its default.
+TTS_REF_MALE = os.getenv("TTS_REF_MALE", os.path.join(REPO_ROOT, "assets", "voices", "male.wav"))
+# "none" (the default now) means DO NOT CLONE: the engine speaks in its own voice.
+# That is the female slot on purpose - its own voice measured 216 Hz and was the
+# clearest female sample in the audition, better than the old reference did. Set a
+# path here to go back to cloning a female clip.
+TTS_REF_FEMALE = os.getenv("TTS_REF_FEMALE", "none").strip()
+
+# Chunk size for the local engine. The model truncates its input at its token limit,
+# so a whole narration is spoken in pieces and joined; ~200 characters keeps each
+# piece well inside that window and inside one breath.
+TTS_CHUNK_CHARS = int(os.getenv("TTS_CHUNK_CHARS", "200"))
+
+# Quality of the mp3 the local engine hands downstream (ffmpeg -q:a scale, 2 = ~190k).
+TTS_MP3_QUALITY = os.getenv("TTS_MP3_QUALITY", "2")
 
 # --- Dynamic Paths (Works in Codespace, GitHub Actions, and locally) ---
 PROJECT_ROOT = os.getcwd()  # Current working directory
