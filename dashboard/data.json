@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T13:52:56Z",
+  "generated_at": "2026-11-30T14:07:14Z",
   "total_stories": 367,
   "unused_stories": 156,
   "used_stories": 211,
@@ -728,14 +728,16 @@
   "youtube": {
     "privacy": "public",
     "slots": [
+      "12:00",
+      "18:00",
       "03:00",
       "23:00",
       "21:00",
-      "15:00",
-      "12:00",
-      "18:00"
+      "15:00"
     ],
     "next_publish_utc": [
+      "2026-11-30T18:00:00Z",
+      "2026-12-01T12:00:00Z",
       "2026-12-01T03:00:00Z",
       "2026-12-02T03:00:00Z",
       "2026-11-30T23:00:00Z",
@@ -952,18 +954,6 @@
       "publish_at": "2026-12-01T03:00:00Z"
     },
     {
-      "video_file": "output_1796046588_captioned_1796046588.mp4",
-      "title": "[FULL STORY] I stood my ground, but that empty‑handed woman stunned everyone…",
-      "subreddit": "AITAH",
-      "platform": "youtube",
-      "status": "posted",
-      "video_id": "u4eyrDFLbzM",
-      "url": "https://youtu.be/u4eyrDFLbzM",
-      "posted_at": "2026-11-30T13:50:41Z",
-      "hook_score": 26,
-      "publish_at": "2026-12-01T03:00:00Z"
-    },
-    {
       "video_file": "output_1796040740_captioned_1796040740.mp4",
       "title": "[FULL STORY] My mom exposed our secret pregnancy, and I felt utterly betrayed.",
       "subreddit": "AITAH",
@@ -1060,18 +1050,6 @@
       "publish_at": "2026-11-29T03:00:00Z"
     },
     {
-      "video_file": "output_1796040740_captioned_1796040740.mp4",
-      "title": "[FULL STORY] My mom exposed our secret pregnancy, and I felt utterly betrayed.",
-      "subreddit": "AITAH",
-      "platform": "youtube",
-      "status": "posted",
-      "video_id": "rmJGUmvMKRY",
-      "url": "https://youtu.be/rmJGUmvMKRY",
-      "posted_at": "2026-11-30T12:13:22Z",
-      "hook_score": 39,
-      "publish_at": "2026-11-30T23:00:00Z"
-    },
-    {
       "video_file": "output_1795868565_captioned_1795868565.mp4",
       "title": "[FULL STORY] He threatened to punch me over a burger discount—this shocked everyone.",
       "subreddit": "TalesFromRetail",
@@ -1082,6 +1060,30 @@
       "posted_at": "2026-11-28T12:24:13Z",
       "hook_score": 26,
       "publish_at": "2026-11-28T23:00:00Z"
+    },
+    {
+      "video_file": "output_1796046588_captioned_1796046588.mp4",
+      "title": "[FULL STORY] I stood my ground, but that empty‑handed woman stunned everyone…",
+      "subreddit": "AITAH",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "u4eyrDFLbzM",
+      "url": "https://youtu.be/u4eyrDFLbzM",
+      "posted_at": "2026-11-30T13:50:41Z",
+      "hook_score": 26,
+      "publish_at": "2026-12-01T03:00:00Z"
+    },
+    {
+      "video_file": "output_1796040740_captioned_1796040740.mp4",
+      "title": "[FULL STORY] My mom exposed our secret pregnancy, and I felt utterly betrayed.",
+      "subreddit": "AITAH",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "rmJGUmvMKRY",
+      "url": "https://youtu.be/rmJGUmvMKRY",
+      "posted_at": "2026-11-30T12:13:22Z",
+      "hook_score": 39,
+      "publish_at": "2026-11-30T23:00:00Z"
     },
     {
       "video_file": "output_1796035935_captioned_1796035935.mp4",
