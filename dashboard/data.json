@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-01T19:36:41Z",
+  "generated_at": "2026-12-01T20:51:13Z",
   "total_stories": 367,
-  "unused_stories": 154,
-  "used_stories": 213,
+  "unused_stories": 153,
+  "used_stories": 214,
   "low_bank": false,
   "threshold": 100,
-  "days_of_stories": 77,
-  "runway_date": "2027-02-16",
+  "days_of_stories": 76,
+  "runway_date": "2027-02-15",
   "videos_per_day": 2,
   "oldest_added_at": null,
   "newest_added_at": null,
@@ -68,8 +68,8 @@
     },
     {
       "name": "TalesFromRetail",
-      "total": 6,
-      "unused": 6
+      "total": 5,
+      "unused": 5
     },
     {
       "name": "MaliciousCompliance",
@@ -80,6 +80,11 @@
       "name": "pettyrevenge",
       "total": 2,
       "unused": 1
+    },
+    {
+      "name": "TalesFromRetail",
+      "total": 6,
+      "unused": 6
     },
     {
       "name": "AITAH",
@@ -733,19 +738,21 @@
     }
   ],
   "schedule": {
-    "next_index": 243
+    "next_index": 244
   },
   "youtube": {
     "privacy": "public",
     "slots": [
+      "23:00",
       "21:00",
       "15:00",
       "12:00",
       "18:00",
-      "03:00",
-      "23:00"
+      "03:00"
     ],
     "next_publish_utc": [
+      "2026-12-01T23:00:00Z",
+      "2026-12-02T23:00:00Z",
       "2026-12-01T21:00:00Z",
       "2026-12-02T21:00:00Z",
       "2026-12-02T15:00:00Z",
@@ -755,7 +762,6 @@
       "2026-12-01T03:00:00Z",
       "2026-12-02T03:00:00Z",
       "2026-11-30T23:00:00Z",
-      "2026-12-01T23:00:00Z",
       "2026-11-30T21:00:00Z",
       "2026-11-30T15:00:00Z",
       "2026-12-01T15:00:00Z",
@@ -955,6 +961,30 @@
   },
   "videos": [
     {
+      "video_file": "output_1796158198_captioned_1796158198.mp4",
+      "title": "[FULL STORY] I handed the key, then uncovered a shocking secret inside employee bathroom.",
+      "subreddit": "TalesFromRetail",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122139606111447442",
+      "url": "https://www.facebook.com/reel/2129965714548817",
+      "posted_at": "2026-12-01T20:51:13Z",
+      "hook_score": 39,
+      "publish_at": "2026-12-01T23:00:00Z"
+    },
+    {
+      "video_file": "output_1796158198_captioned_1796158198.mp4",
+      "title": "[FULL STORY] I handed the key, then uncovered a shocking secret inside employee bathroom.",
+      "subreddit": "TalesFromRetail",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "3lYRXk4KE3A",
+      "url": "https://youtu.be/3lYRXk4KE3A",
+      "posted_at": "2026-12-01T20:50:57Z",
+      "hook_score": 39,
+      "publish_at": "2026-12-01T23:00:00Z"
+    },
+    {
       "video_file": "output_1796153585_captioned_1796153585.mp4",
       "title": "[FULL STORY] I hid my dog’s bowls. Dad’s new girlfriend is spying—my world’s collapsing.",
       "subreddit": "AITAH",
@@ -963,18 +993,6 @@
       "video_id": "1665902178279685",
       "url": "https://www.facebook.com/1272041649331476/videos/1665902178279685",
       "posted_at": "2026-12-01T19:36:41Z",
-      "hook_score": 13,
-      "publish_at": "2026-12-01T21:00:00Z"
-    },
-    {
-      "video_file": "output_1796153585_captioned_1796153585.mp4",
-      "title": "[FULL STORY] I hid my dog’s bowls. Dad’s new girlfriend is spying—my world’s collapsing.",
-      "subreddit": "AITAH",
-      "platform": "youtube",
-      "status": "posted",
-      "video_id": "sP2AjTCj7Gw",
-      "url": "https://youtu.be/sP2AjTCj7Gw",
-      "posted_at": "2026-12-01T19:34:20Z",
       "hook_score": 13,
       "publish_at": "2026-12-01T21:00:00Z"
     },
@@ -1061,6 +1079,18 @@
       "posted_at": "2026-11-29T11:50:26Z",
       "hook_score": 26,
       "publish_at": "2026-11-29T23:00:00Z"
+    },
+    {
+      "video_file": "output_1796153585_captioned_1796153585.mp4",
+      "title": "[FULL STORY] I hid my dog’s bowls. Dad’s new girlfriend is spying—my world’s collapsing.",
+      "subreddit": "AITAH",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "sP2AjTCj7Gw",
+      "url": "https://youtu.be/sP2AjTCj7Gw",
+      "posted_at": "2026-12-01T19:34:20Z",
+      "hook_score": 13,
+      "publish_at": "2026-12-01T21:00:00Z"
     },
     {
       "video_file": "output_1795949692_captioned_1795949692.mp4",
