@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-01T22:04:25Z",
+  "generated_at": "2026-12-02T23:27:13Z",
   "total_stories": 367,
-  "unused_stories": 152,
-  "used_stories": 215,
+  "unused_stories": 151,
+  "used_stories": 216,
   "low_bank": false,
   "threshold": 100,
-  "days_of_stories": 76,
+  "days_of_stories": 75,
   "runway_date": "2027-02-15",
   "videos_per_day": 2,
   "oldest_added_at": null,
@@ -47,13 +47,13 @@
       "unused": 12
     },
     {
-      "name": "unpopularopinion",
-      "total": 12,
-      "unused": 10
-    },
-    {
       "name": "EntitledPeople",
       "total": 9,
+      "unused": 9
+    },
+    {
+      "name": "unpopularopinion",
+      "total": 11,
       "unused": 9
     },
     {
@@ -80,6 +80,11 @@
       "name": "pettyrevenge",
       "total": 2,
       "unused": 1
+    },
+    {
+      "name": "unpopularopinion",
+      "total": 12,
+      "unused": 10
     },
     {
       "name": "AmItheAsshole",
@@ -743,19 +748,21 @@
     }
   ],
   "schedule": {
-    "next_index": 245
+    "next_index": 246
   },
   "youtube": {
     "privacy": "public",
     "slots": [
+      "15:00",
       "03:00",
       "12:00",
       "18:00",
       "23:00",
-      "21:00",
-      "15:00"
+      "21:00"
     ],
     "next_publish_utc": [
+      "2026-12-03T15:00:00Z",
+      "2026-12-04T15:00:00Z",
       "2026-12-02T03:00:00Z",
       "2026-12-03T03:00:00Z",
       "2026-12-02T12:00:00Z",
@@ -765,7 +772,6 @@
       "2026-12-01T21:00:00Z",
       "2026-12-02T21:00:00Z",
       "2026-12-02T15:00:00Z",
-      "2026-12-03T15:00:00Z",
       "2026-11-30T18:00:00Z",
       "2026-12-01T12:00:00Z",
       "2026-12-01T03:00:00Z",
@@ -969,6 +975,30 @@
   },
   "videos": [
     {
+      "video_file": "output_1796253889_captioned_1796253889.mp4",
+      "title": "[FULL STORY] I caught my group photo’s silly moment—what happened next stunned us all.",
+      "subreddit": "unpopularopinion",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122139878463447442",
+      "url": "https://www.facebook.com/reel/2324777931427348",
+      "posted_at": "2026-12-02T23:27:13Z",
+      "hook_score": 39,
+      "publish_at": "2026-12-03T15:00:00Z"
+    },
+    {
+      "video_file": "output_1796253889_captioned_1796253889.mp4",
+      "title": "[FULL STORY] I caught my group photo’s silly moment—what happened next stunned us all.",
+      "subreddit": "unpopularopinion",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "C99TEAzAycE",
+      "url": "https://youtu.be/C99TEAzAycE",
+      "posted_at": "2026-12-02T23:25:56Z",
+      "hook_score": 39,
+      "publish_at": "2026-12-03T15:00:00Z"
+    },
+    {
       "video_file": "output_1796162545_captioned_1796162545.mp4",
       "title": "[FULL STORY] My mom’s surgery made me feel betrayed—why I’d refuse the car ride.",
       "subreddit": "AmItheAsshole",
@@ -977,18 +1007,6 @@
       "video_id": "122139612609447442",
       "url": "https://www.facebook.com/reel/1174072588494733",
       "posted_at": "2026-12-01T22:04:24Z",
-      "hook_score": 65,
-      "publish_at": "2026-12-02T03:00:00Z"
-    },
-    {
-      "video_file": "output_1796162545_captioned_1796162545.mp4",
-      "title": "[FULL STORY] My mom’s surgery made me feel betrayed—why I’d refuse the car ride.",
-      "subreddit": "AmItheAsshole",
-      "platform": "youtube",
-      "status": "posted",
-      "video_id": "vjC0DbDWVT8",
-      "url": "https://youtu.be/vjC0DbDWVT8",
-      "posted_at": "2026-12-01T22:03:26Z",
       "hook_score": 65,
       "publish_at": "2026-12-02T03:00:00Z"
     },
@@ -1075,6 +1093,18 @@
       "posted_at": "2026-11-30T09:56:05Z",
       "hook_score": 26,
       "publish_at": "2026-11-30T15:00:00Z"
+    },
+    {
+      "video_file": "output_1796162545_captioned_1796162545.mp4",
+      "title": "[FULL STORY] My mom’s surgery made me feel betrayed—why I’d refuse the car ride.",
+      "subreddit": "AmItheAsshole",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "vjC0DbDWVT8",
+      "url": "https://youtu.be/vjC0DbDWVT8",
+      "posted_at": "2026-12-01T22:03:26Z",
+      "hook_score": 65,
+      "publish_at": "2026-12-02T03:00:00Z"
     },
     {
       "video_file": "output_1795957136_captioned_1795957136.mp4",
