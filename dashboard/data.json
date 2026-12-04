@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T03:14:22Z",
+  "generated_at": "2026-12-04T04:38:51Z",
   "total_stories": 367,
   "unused_stories": 147,
   "used_stories": 220,
@@ -27,12 +27,12 @@
       "unused": 16
     },
     {
-      "name": "relationship_advice",
+      "name": "offmychest",
       "total": 14,
       "unused": 14
     },
     {
-      "name": "offmychest",
+      "name": "relationship_advice",
       "total": 14,
       "unused": 14
     },
@@ -72,13 +72,13 @@
       "unused": 5
     },
     {
-      "name": "MaliciousCompliance",
-      "total": 1,
+      "name": "pettyrevenge",
+      "total": 2,
       "unused": 1
     },
     {
-      "name": "pettyrevenge",
-      "total": 2,
+      "name": "MaliciousCompliance",
+      "total": 1,
       "unused": 1
     },
     {
@@ -773,14 +773,16 @@
   "youtube": {
     "privacy": "public",
     "slots": [
+      "12:00",
+      "18:00",
       "15:00",
       "03:00",
       "23:00",
-      "12:00",
-      "18:00",
       "21:00"
     ],
     "next_publish_utc": [
+      "2026-12-04T12:00:00Z",
+      "2026-12-04T18:00:00Z",
       "2026-12-04T15:00:00Z",
       "2026-12-05T15:00:00Z",
       "2026-12-04T03:00:00Z",
@@ -1016,18 +1018,6 @@
       "publish_at": "2026-12-04T15:00:00Z"
     },
     {
-      "video_file": "output_1796353849_captioned_1796353849.mp4",
-      "title": "[FULL STORY] My wife’s phone ruined our life—she’s stuck in a digital nightmare.",
-      "subreddit": "relationship_advice",
-      "platform": "youtube",
-      "status": "posted",
-      "video_id": "86NjN1tKFsM",
-      "url": "https://youtu.be/86NjN1tKFsM",
-      "posted_at": "2026-12-04T03:11:59Z",
-      "hook_score": 39,
-      "publish_at": "2026-12-04T15:00:00Z"
-    },
-    {
       "video_file": "output_1796273492_captioned_1796273492.mp4",
       "title": "[FULL STORY] My shift turned nightmare when dead batteries ruined a family's entire night.",
       "subreddit": "TalesFromTheFrontDesk",
@@ -1124,18 +1114,6 @@
       "publish_at": "2026-12-02T15:00:00Z"
     },
     {
-      "video_file": "output_1796273492_captioned_1796273492.mp4",
-      "title": "[FULL STORY] My shift turned nightmare when dead batteries ruined a family's entire night.",
-      "subreddit": "TalesFromTheFrontDesk",
-      "platform": "youtube",
-      "status": "posted",
-      "video_id": "xK7s1yyAB20",
-      "url": "https://youtu.be/xK7s1yyAB20",
-      "posted_at": "2026-12-03T04:52:25Z",
-      "hook_score": 26,
-      "publish_at": "2026-12-04T03:00:00Z"
-    },
-    {
       "video_file": "output_1796046588_captioned_1796046588.mp4",
       "title": "[FULL STORY] I stood my ground, but that empty‑handed woman stunned everyone…",
       "subreddit": "AITAH",
@@ -1146,6 +1124,30 @@
       "posted_at": "2026-11-30T13:52:55Z",
       "hook_score": 26,
       "publish_at": "2026-12-01T03:00:00Z"
+    },
+    {
+      "video_file": "output_1796353849_captioned_1796353849.mp4",
+      "title": "[FULL STORY] My wife’s phone ruined our life—she’s stuck in a digital nightmare.",
+      "subreddit": "relationship_advice",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "86NjN1tKFsM",
+      "url": "https://youtu.be/86NjN1tKFsM",
+      "posted_at": "2026-12-04T03:11:59Z",
+      "hook_score": 39,
+      "publish_at": "2026-12-04T15:00:00Z"
+    },
+    {
+      "video_file": "output_1796273492_captioned_1796273492.mp4",
+      "title": "[FULL STORY] My shift turned nightmare when dead batteries ruined a family's entire night.",
+      "subreddit": "TalesFromTheFrontDesk",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "xK7s1yyAB20",
+      "url": "https://youtu.be/xK7s1yyAB20",
+      "posted_at": "2026-12-03T04:52:25Z",
+      "hook_score": 26,
+      "publish_at": "2026-12-04T03:00:00Z"
     },
     {
       "video_file": "output_1796267006_captioned_1796267006.mp4",
