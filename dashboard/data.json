@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-04T05:01:33Z",
+  "generated_at": "2026-12-04T06:30:42Z",
   "total_stories": 367,
-  "unused_stories": 146,
-  "used_stories": 221,
+  "unused_stories": 145,
+  "used_stories": 222,
   "low_bank": false,
   "threshold": 100,
-  "days_of_stories": 73,
-  "runway_date": "2027-02-15",
+  "days_of_stories": 72,
+  "runway_date": "2027-02-14",
   "videos_per_day": 2,
   "oldest_added_at": null,
   "newest_added_at": null,
@@ -68,8 +68,8 @@
     },
     {
       "name": "TalesFromRetail",
-      "total": 5,
-      "unused": 5
+      "total": 4,
+      "unused": 4
     },
     {
       "name": "MaliciousCompliance",
@@ -80,6 +80,11 @@
       "name": "pettyrevenge",
       "total": 2,
       "unused": 1
+    },
+    {
+      "name": "TalesFromRetail",
+      "total": 5,
+      "unused": 5
     },
     {
       "name": "relationship_advice",
@@ -773,19 +778,21 @@
     }
   ],
   "schedule": {
-    "next_index": 251
+    "next_index": 252
   },
   "youtube": {
     "privacy": "public",
     "slots": [
+      "23:00",
       "21:00",
       "12:00",
       "18:00",
       "15:00",
-      "03:00",
-      "23:00"
+      "03:00"
     ],
     "next_publish_utc": [
+      "2026-12-04T23:00:00Z",
+      "2026-12-05T23:00:00Z",
       "2026-12-04T21:00:00Z",
       "2026-12-05T21:00:00Z",
       "2026-12-04T12:00:00Z",
@@ -795,7 +802,6 @@
       "2026-12-04T03:00:00Z",
       "2026-12-05T03:00:00Z",
       "2026-12-03T23:00:00Z",
-      "2026-12-04T23:00:00Z",
       "2026-12-03T12:00:00Z",
       "2026-12-03T18:00:00Z",
       "2026-12-03T21:00:00Z",
@@ -1012,6 +1018,30 @@
   },
   "videos": [
     {
+      "video_file": "output_1796365756_captioned_1796365756.mp4",
+      "title": "[FULL STORY] My vendor turned into a mastermind—now my store’s hidden chaos revealed.",
+      "subreddit": "TalesFromRetail",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122140503015447442",
+      "url": "https://www.facebook.com/reel/1194441929732937",
+      "posted_at": "2026-12-04T06:30:42Z",
+      "hook_score": 13,
+      "publish_at": "2026-12-04T23:00:00Z"
+    },
+    {
+      "video_file": "output_1796365756_captioned_1796365756.mp4",
+      "title": "[FULL STORY] My vendor turned into a mastermind—now my store’s hidden chaos revealed.",
+      "subreddit": "TalesFromRetail",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "OmF8aZju3YA",
+      "url": "https://youtu.be/OmF8aZju3YA",
+      "posted_at": "2026-12-04T06:30:17Z",
+      "hook_score": 13,
+      "publish_at": "2026-12-04T23:00:00Z"
+    },
+    {
       "video_file": "output_1796360298_captioned_1796360298.mp4",
       "title": "[FULL STORY] My husband rejected daycare, trusting free in‑law care—now I'm betrayed.",
       "subreddit": "relationship_advice",
@@ -1020,18 +1050,6 @@
       "video_id": "1110538022036428",
       "url": "https://www.facebook.com/1272041649331476/videos/1110538022036428",
       "posted_at": "2026-12-04T05:01:33Z",
-      "hook_score": 39,
-      "publish_at": "2026-12-04T21:00:00Z"
-    },
-    {
-      "video_file": "output_1796360298_captioned_1796360298.mp4",
-      "title": "[FULL STORY] My husband rejected daycare, trusting free in‑law care—now I'm betrayed.",
-      "subreddit": "relationship_advice",
-      "platform": "youtube",
-      "status": "posted",
-      "video_id": "UNLPXxWU2t8",
-      "url": "https://youtu.be/UNLPXxWU2t8",
-      "posted_at": "2026-12-04T04:59:19Z",
       "hook_score": 39,
       "publish_at": "2026-12-04T21:00:00Z"
     },
@@ -1118,6 +1136,18 @@
       "posted_at": "2026-12-01T20:51:13Z",
       "hook_score": 39,
       "publish_at": "2026-12-01T23:00:00Z"
+    },
+    {
+      "video_file": "output_1796360298_captioned_1796360298.mp4",
+      "title": "[FULL STORY] My husband rejected daycare, trusting free in‑law care—now I'm betrayed.",
+      "subreddit": "relationship_advice",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "UNLPXxWU2t8",
+      "url": "https://youtu.be/UNLPXxWU2t8",
+      "posted_at": "2026-12-04T04:59:19Z",
+      "hook_score": 39,
+      "publish_at": "2026-12-04T21:00:00Z"
     },
     {
       "video_file": "output_1796153585_captioned_1796153585.mp4",
