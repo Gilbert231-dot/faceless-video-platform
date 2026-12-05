@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:04:05Z",
+  "generated_at": "2026-12-05T12:21:14Z",
   "total_stories": 367,
   "unused_stories": 142,
   "used_stories": 225,
@@ -798,14 +798,16 @@
   "youtube": {
     "privacy": "public",
     "slots": [
+      "12:00",
+      "18:00",
       "21:00",
       "15:00",
       "03:00",
-      "23:00",
-      "12:00",
-      "18:00"
+      "23:00"
     ],
     "next_publish_utc": [
+      "2026-12-05T18:00:00Z",
+      "2026-12-06T12:00:00Z",
       "2026-12-05T21:00:00Z",
       "2026-12-06T21:00:00Z",
       "2026-12-05T15:00:00Z",
@@ -1048,18 +1050,6 @@
       "publish_at": "2026-12-05T21:00:00Z"
     },
     {
-      "video_file": "output_1796472172_captioned_1796472172.mp4",
-      "title": "[FULL STORY] I chose her over my parents—now they’ve exposed my darkest secret.",
-      "subreddit": "relationship_advice",
-      "platform": "youtube",
-      "status": "posted",
-      "video_id": "XmYOlQYjixI",
-      "url": "https://youtu.be/XmYOlQYjixI",
-      "posted_at": "2026-12-05T12:03:41Z",
-      "hook_score": 39,
-      "publish_at": "2026-12-05T21:00:00Z"
-    },
-    {
       "video_file": "output_1796467226_captioned_1796467226.mp4",
       "title": "[FULL STORY] I waited in the lobby… and they handed me a bombshell.",
       "subreddit": "TalesFromTheFrontDesk",
@@ -1156,18 +1146,6 @@
       "publish_at": "2026-12-03T21:00:00Z"
     },
     {
-      "video_file": "output_1796467226_captioned_1796467226.mp4",
-      "title": "[FULL STORY] I waited in the lobby… and they handed me a bombshell.",
-      "subreddit": "TalesFromTheFrontDesk",
-      "platform": "youtube",
-      "status": "posted",
-      "video_id": "YXkBuHJGG3s",
-      "url": "https://youtu.be/YXkBuHJGG3s",
-      "posted_at": "2026-12-05T10:41:54Z",
-      "hook_score": 13,
-      "publish_at": "2026-12-05T15:00:00Z"
-    },
-    {
       "video_file": "output_1796253889_captioned_1796253889.mp4",
       "title": "[FULL STORY] I caught my group photo’s silly moment—what happened next stunned us all.",
       "subreddit": "unpopularopinion",
@@ -1178,6 +1156,30 @@
       "posted_at": "2026-12-02T23:27:13Z",
       "hook_score": 39,
       "publish_at": "2026-12-03T15:00:00Z"
+    },
+    {
+      "video_file": "output_1796472172_captioned_1796472172.mp4",
+      "title": "[FULL STORY] I chose her over my parents—now they’ve exposed my darkest secret.",
+      "subreddit": "relationship_advice",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "XmYOlQYjixI",
+      "url": "https://youtu.be/XmYOlQYjixI",
+      "posted_at": "2026-12-05T12:03:41Z",
+      "hook_score": 39,
+      "publish_at": "2026-12-05T21:00:00Z"
+    },
+    {
+      "video_file": "output_1796467226_captioned_1796467226.mp4",
+      "title": "[FULL STORY] I waited in the lobby… and they handed me a bombshell.",
+      "subreddit": "TalesFromTheFrontDesk",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "YXkBuHJGG3s",
+      "url": "https://youtu.be/YXkBuHJGG3s",
+      "posted_at": "2026-12-05T10:41:54Z",
+      "hook_score": 13,
+      "publish_at": "2026-12-05T15:00:00Z"
     },
     {
       "video_file": "output_1796370828_captioned_1796370828.mp4",
