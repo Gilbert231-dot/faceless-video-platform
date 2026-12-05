@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-05T10:45:54Z",
+  "generated_at": "2026-12-05T12:04:05Z",
   "total_stories": 367,
-  "unused_stories": 143,
-  "used_stories": 224,
+  "unused_stories": 142,
+  "used_stories": 225,
   "low_bank": false,
   "threshold": 100,
   "days_of_stories": 71,
@@ -32,12 +32,12 @@
       "unused": 14
     },
     {
-      "name": "relationship_advice",
-      "total": 13,
-      "unused": 13
+      "name": "tifu",
+      "total": 12,
+      "unused": 12
     },
     {
-      "name": "tifu",
+      "name": "relationship_advice",
       "total": 12,
       "unused": 12
     },
@@ -80,6 +80,11 @@
       "name": "pettyrevenge",
       "total": 2,
       "unused": 1
+    },
+    {
+      "name": "relationship_advice",
+      "total": 13,
+      "unused": 13
     },
     {
       "name": "TalesFromTheFrontDesk",
@@ -788,19 +793,21 @@
     }
   ],
   "schedule": {
-    "next_index": 254
+    "next_index": 255
   },
   "youtube": {
     "privacy": "public",
     "slots": [
+      "21:00",
       "15:00",
       "03:00",
       "23:00",
-      "21:00",
       "12:00",
       "18:00"
     ],
     "next_publish_utc": [
+      "2026-12-05T21:00:00Z",
+      "2026-12-06T21:00:00Z",
       "2026-12-05T15:00:00Z",
       "2026-12-06T15:00:00Z",
       "2026-12-05T03:00:00Z",
@@ -808,7 +815,6 @@
       "2026-12-04T23:00:00Z",
       "2026-12-05T23:00:00Z",
       "2026-12-04T21:00:00Z",
-      "2026-12-05T21:00:00Z",
       "2026-12-04T12:00:00Z",
       "2026-12-04T18:00:00Z",
       "2026-12-04T15:00:00Z",
@@ -1030,6 +1036,30 @@
   },
   "videos": [
     {
+      "video_file": "output_1796472172_captioned_1796472172.mp4",
+      "title": "[FULL STORY] I chose her over my parents—now they’ve exposed my darkest secret.",
+      "subreddit": "relationship_advice",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122141085357447442",
+      "url": "https://www.facebook.com/reel/1500888741939391",
+      "posted_at": "2026-12-05T12:04:05Z",
+      "hook_score": 39,
+      "publish_at": "2026-12-05T21:00:00Z"
+    },
+    {
+      "video_file": "output_1796472172_captioned_1796472172.mp4",
+      "title": "[FULL STORY] I chose her over my parents—now they’ve exposed my darkest secret.",
+      "subreddit": "relationship_advice",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "XmYOlQYjixI",
+      "url": "https://youtu.be/XmYOlQYjixI",
+      "posted_at": "2026-12-05T12:03:41Z",
+      "hook_score": 39,
+      "publish_at": "2026-12-05T21:00:00Z"
+    },
+    {
       "video_file": "output_1796467226_captioned_1796467226.mp4",
       "title": "[FULL STORY] I waited in the lobby… and they handed me a bombshell.",
       "subreddit": "TalesFromTheFrontDesk",
@@ -1038,18 +1068,6 @@
       "video_id": "1094251647002327",
       "url": "https://www.facebook.com/1272041649331476/videos/1094251647002327",
       "posted_at": "2026-12-05T10:45:54Z",
-      "hook_score": 13,
-      "publish_at": "2026-12-05T15:00:00Z"
-    },
-    {
-      "video_file": "output_1796467226_captioned_1796467226.mp4",
-      "title": "[FULL STORY] I waited in the lobby… and they handed me a bombshell.",
-      "subreddit": "TalesFromTheFrontDesk",
-      "platform": "youtube",
-      "status": "posted",
-      "video_id": "YXkBuHJGG3s",
-      "url": "https://youtu.be/YXkBuHJGG3s",
-      "posted_at": "2026-12-05T10:41:54Z",
       "hook_score": 13,
       "publish_at": "2026-12-05T15:00:00Z"
     },
@@ -1136,6 +1154,18 @@
       "posted_at": "2026-12-03T01:21:39Z",
       "hook_score": 13,
       "publish_at": "2026-12-03T21:00:00Z"
+    },
+    {
+      "video_file": "output_1796467226_captioned_1796467226.mp4",
+      "title": "[FULL STORY] I waited in the lobby… and they handed me a bombshell.",
+      "subreddit": "TalesFromTheFrontDesk",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "YXkBuHJGG3s",
+      "url": "https://youtu.be/YXkBuHJGG3s",
+      "posted_at": "2026-12-05T10:41:54Z",
+      "hook_score": 13,
+      "publish_at": "2026-12-05T15:00:00Z"
     },
     {
       "video_file": "output_1796253889_captioned_1796253889.mp4",
