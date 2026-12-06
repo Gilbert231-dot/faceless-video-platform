@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-06T12:18:34Z",
+  "generated_at": "2026-12-06T12:37:59Z",
   "total_stories": 367,
-  "unused_stories": 138,
-  "used_stories": 229,
+  "unused_stories": 137,
+  "used_stories": 230,
   "low_bank": false,
   "threshold": 100,
-  "days_of_stories": 69,
-  "runway_date": "2027-02-13",
+  "days_of_stories": 68,
+  "runway_date": "2027-02-12",
   "videos_per_day": 2,
   "oldest_added_at": null,
   "newest_added_at": null,
@@ -52,17 +52,17 @@
       "unused": 9
     },
     {
-      "name": "EntitledPeople",
-      "total": 7,
-      "unused": 7
-    },
-    {
-      "name": "TalesFromTheFrontDesk",
+      "name": "AITAH",
       "total": 6,
       "unused": 6
     },
     {
-      "name": "AITAH",
+      "name": "EntitledPeople",
+      "total": 6,
+      "unused": 6
+    },
+    {
+      "name": "TalesFromTheFrontDesk",
       "total": 6,
       "unused": 6
     },
@@ -75,6 +75,11 @@
       "name": "pettyrevenge",
       "total": 1,
       "unused": 0
+    },
+    {
+      "name": "EntitledPeople",
+      "total": 7,
+      "unused": 7
     },
     {
       "name": "AmItheAsshole",
@@ -808,19 +813,21 @@
     }
   ],
   "schedule": {
-    "next_index": 259
+    "next_index": 260
   },
   "youtube": {
     "privacy": "public",
     "slots": [
+      "23:00",
       "12:00",
       "18:00",
       "21:00",
       "15:00",
-      "03:00",
-      "23:00"
+      "03:00"
     ],
     "next_publish_utc": [
+      "2026-12-06T23:00:00Z",
+      "2026-12-07T23:00:00Z",
       "2026-12-06T18:00:00Z",
       "2026-12-07T12:00:00Z",
       "2026-12-06T21:00:00Z",
@@ -830,7 +837,6 @@
       "2026-12-06T03:00:00Z",
       "2026-12-07T03:00:00Z",
       "2026-12-05T23:00:00Z",
-      "2026-12-06T23:00:00Z",
       "2026-12-05T18:00:00Z",
       "2026-12-06T12:00:00Z",
       "2026-12-05T21:00:00Z",
@@ -1058,6 +1064,30 @@
     ]
   },
   "videos": [
+    {
+      "video_file": "output_1796560508_captioned_1796560508.mp4",
+      "title": "[FULL STORY] Broke my heart, then she tried to *rebuild*—and I never knew what she really wanted.",
+      "subreddit": "EntitledPeople",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "1105105965893844",
+      "url": "https://www.facebook.com/1272041649331476/videos/1105105965893844",
+      "posted_at": "2026-12-06T12:37:59Z",
+      "hook_score": 47,
+      "publish_at": "2026-12-06T23:00:00Z"
+    },
+    {
+      "video_file": "output_1796560508_captioned_1796560508.mp4",
+      "title": "[FULL STORY] Broke my heart, then she tried to *rebuild*—and I never knew what she really wanted.",
+      "subreddit": "EntitledPeople",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "7Aqw5GVVPpI",
+      "url": "https://youtu.be/7Aqw5GVVPpI",
+      "posted_at": "2026-12-06T12:36:03Z",
+      "hook_score": 47,
+      "publish_at": "2026-12-06T23:00:00Z"
+    },
     {
       "video_file": "output_1796553898_captioned_1796553898.mp4",
       "title": "[FULL STORY] I gave my other granddaughter a gift on the birthday—she freaked out.",
