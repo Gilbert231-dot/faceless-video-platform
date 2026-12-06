@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-06T09:17:45Z",
+  "generated_at": "2026-12-06T10:47:20Z",
   "total_stories": 367,
-  "unused_stories": 139,
-  "used_stories": 228,
+  "unused_stories": 138,
+  "used_stories": 229,
   "low_bank": false,
   "threshold": 100,
   "days_of_stories": 69,
@@ -43,8 +43,8 @@
     },
     {
       "name": "AmItheAsshole",
-      "total": 12,
-      "unused": 12
+      "total": 11,
+      "unused": 11
     },
     {
       "name": "unpopularopinion",
@@ -75,6 +75,11 @@
       "name": "pettyrevenge",
       "total": 1,
       "unused": 0
+    },
+    {
+      "name": "AmItheAsshole",
+      "total": 12,
+      "unused": 12
     },
     {
       "name": "EntitledPeople",
@@ -803,19 +808,21 @@
     }
   ],
   "schedule": {
-    "next_index": 258
+    "next_index": 259
   },
   "youtube": {
     "privacy": "public",
     "slots": [
+      "21:00",
       "15:00",
       "03:00",
       "23:00",
       "12:00",
-      "18:00",
-      "21:00"
+      "18:00"
     ],
     "next_publish_utc": [
+      "2026-12-06T21:00:00Z",
+      "2026-12-07T21:00:00Z",
       "2026-12-06T15:00:00Z",
       "2026-12-07T15:00:00Z",
       "2026-12-06T03:00:00Z",
@@ -825,7 +832,6 @@
       "2026-12-05T18:00:00Z",
       "2026-12-06T12:00:00Z",
       "2026-12-05T21:00:00Z",
-      "2026-12-06T21:00:00Z",
       "2026-12-05T15:00:00Z",
       "2026-12-05T03:00:00Z",
       "2026-12-04T23:00:00Z",
@@ -1051,6 +1057,30 @@
   },
   "videos": [
     {
+      "video_file": "output_1796553898_captioned_1796553898.mp4",
+      "title": "[FULL STORY] I gave my other granddaughter a gift on the birthday—she freaked out.",
+      "subreddit": "AmItheAsshole",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "1795122728249996",
+      "url": "https://www.facebook.com/1272041649331476/videos/1795122728249996",
+      "posted_at": "2026-12-06T10:47:20Z",
+      "hook_score": 13,
+      "publish_at": "2026-12-06T21:00:00Z"
+    },
+    {
+      "video_file": "output_1796553898_captioned_1796553898.mp4",
+      "title": "[FULL STORY] I gave my other granddaughter a gift on the birthday—she freaked out.",
+      "subreddit": "AmItheAsshole",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "3AcPdLl28ro",
+      "url": "https://youtu.be/3AcPdLl28ro",
+      "posted_at": "2026-12-06T10:45:53Z",
+      "hook_score": 13,
+      "publish_at": "2026-12-06T21:00:00Z"
+    },
+    {
       "video_file": "output_1796548592_captioned_1796548592.mp4",
       "title": "[FULL STORY] I asked her off the hood—what she did next stunned everyone.",
       "subreddit": "EntitledPeople",
@@ -1059,18 +1089,6 @@
       "video_id": "122141249919447442",
       "url": "https://www.facebook.com/reel/1705236211188144",
       "posted_at": "2026-12-06T09:17:45Z",
-      "hook_score": 13,
-      "publish_at": "2026-12-06T15:00:00Z"
-    },
-    {
-      "video_file": "output_1796548592_captioned_1796548592.mp4",
-      "title": "[FULL STORY] I asked her off the hood—what she did next stunned everyone.",
-      "subreddit": "EntitledPeople",
-      "platform": "youtube",
-      "status": "posted",
-      "video_id": "7vTLd1_Cf0k",
-      "url": "https://youtu.be/7vTLd1_Cf0k",
-      "posted_at": "2026-12-06T09:17:25Z",
       "hook_score": 13,
       "publish_at": "2026-12-06T15:00:00Z"
     },
@@ -1157,6 +1175,18 @@
       "posted_at": "2026-12-04T05:01:33Z",
       "hook_score": 39,
       "publish_at": "2026-12-04T21:00:00Z"
+    },
+    {
+      "video_file": "output_1796548592_captioned_1796548592.mp4",
+      "title": "[FULL STORY] I asked her off the hood—what she did next stunned everyone.",
+      "subreddit": "EntitledPeople",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "7vTLd1_Cf0k",
+      "url": "https://youtu.be/7vTLd1_Cf0k",
+      "posted_at": "2026-12-06T09:17:25Z",
+      "hook_score": 13,
+      "publish_at": "2026-12-06T15:00:00Z"
     },
     {
       "video_file": "output_1796353849_captioned_1796353849.mp4",
