@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T10:47:20Z",
+  "generated_at": "2026-12-06T12:18:34Z",
   "total_stories": 367,
   "unused_stories": 138,
   "used_stories": 229,
@@ -57,12 +57,12 @@
       "unused": 7
     },
     {
-      "name": "AITAH",
+      "name": "TalesFromTheFrontDesk",
       "total": 6,
       "unused": 6
     },
     {
-      "name": "TalesFromTheFrontDesk",
+      "name": "AITAH",
       "total": 6,
       "unused": 6
     },
@@ -813,14 +813,16 @@
   "youtube": {
     "privacy": "public",
     "slots": [
+      "12:00",
+      "18:00",
       "21:00",
       "15:00",
       "03:00",
-      "23:00",
-      "12:00",
-      "18:00"
+      "23:00"
     ],
     "next_publish_utc": [
+      "2026-12-06T18:00:00Z",
+      "2026-12-07T12:00:00Z",
       "2026-12-06T21:00:00Z",
       "2026-12-07T21:00:00Z",
       "2026-12-06T15:00:00Z",
@@ -1069,18 +1071,6 @@
       "publish_at": "2026-12-06T21:00:00Z"
     },
     {
-      "video_file": "output_1796553898_captioned_1796553898.mp4",
-      "title": "[FULL STORY] I gave my other granddaughter a gift on the birthday—she freaked out.",
-      "subreddit": "AmItheAsshole",
-      "platform": "youtube",
-      "status": "posted",
-      "video_id": "3AcPdLl28ro",
-      "url": "https://youtu.be/3AcPdLl28ro",
-      "posted_at": "2026-12-06T10:45:53Z",
-      "hook_score": 13,
-      "publish_at": "2026-12-06T21:00:00Z"
-    },
-    {
       "video_file": "output_1796548592_captioned_1796548592.mp4",
       "title": "[FULL STORY] I asked her off the hood—what she did next stunned everyone.",
       "subreddit": "EntitledPeople",
@@ -1177,18 +1167,6 @@
       "publish_at": "2026-12-04T21:00:00Z"
     },
     {
-      "video_file": "output_1796548592_captioned_1796548592.mp4",
-      "title": "[FULL STORY] I asked her off the hood—what she did next stunned everyone.",
-      "subreddit": "EntitledPeople",
-      "platform": "youtube",
-      "status": "posted",
-      "video_id": "7vTLd1_Cf0k",
-      "url": "https://youtu.be/7vTLd1_Cf0k",
-      "posted_at": "2026-12-06T09:17:25Z",
-      "hook_score": 13,
-      "publish_at": "2026-12-06T15:00:00Z"
-    },
-    {
       "video_file": "output_1796353849_captioned_1796353849.mp4",
       "title": "[FULL STORY] My wife’s phone ruined our life—she’s stuck in a digital nightmare.",
       "subreddit": "relationship_advice",
@@ -1199,6 +1177,30 @@
       "posted_at": "2026-12-04T03:14:22Z",
       "hook_score": 39,
       "publish_at": "2026-12-04T15:00:00Z"
+    },
+    {
+      "video_file": "output_1796553898_captioned_1796553898.mp4",
+      "title": "[FULL STORY] I gave my other granddaughter a gift on the birthday—she freaked out.",
+      "subreddit": "AmItheAsshole",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "3AcPdLl28ro",
+      "url": "https://youtu.be/3AcPdLl28ro",
+      "posted_at": "2026-12-06T10:45:53Z",
+      "hook_score": 13,
+      "publish_at": "2026-12-06T21:00:00Z"
+    },
+    {
+      "video_file": "output_1796548592_captioned_1796548592.mp4",
+      "title": "[FULL STORY] I asked her off the hood—what she did next stunned everyone.",
+      "subreddit": "EntitledPeople",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "7vTLd1_Cf0k",
+      "url": "https://youtu.be/7vTLd1_Cf0k",
+      "posted_at": "2026-12-06T09:17:25Z",
+      "hook_score": 13,
+      "publish_at": "2026-12-06T15:00:00Z"
     },
     {
       "video_file": "output_1796481730_captioned_1796481730.mp4",
