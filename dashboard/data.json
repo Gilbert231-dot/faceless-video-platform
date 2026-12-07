@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T13:07:43Z",
+  "generated_at": "2026-12-07T13:56:09Z",
   "total_stories": 367,
   "unused_stories": 134,
   "used_stories": 233,
@@ -833,14 +833,16 @@
   "youtube": {
     "privacy": "public",
     "slots": [
+      "12:00",
+      "18:00",
       "21:00",
       "15:00",
       "03:00",
-      "23:00",
-      "12:00",
-      "18:00"
+      "23:00"
     ],
     "next_publish_utc": [
+      "2026-12-07T18:00:00Z",
+      "2026-12-08T12:00:00Z",
       "2026-12-07T21:00:00Z",
       "2026-12-08T21:00:00Z",
       "2026-12-07T15:00:00Z",
@@ -1095,18 +1097,6 @@
       "publish_at": "2026-12-07T21:00:00Z"
     },
     {
-      "video_file": "output_1796648682_captioned_1796648682.mp4",
-      "title": "[FULL STORY] \"She told his mom—then discovered the videos that turned their love into a nightmare.\"",
-      "subreddit": "AITAH",
-      "platform": "youtube",
-      "status": "posted",
-      "video_id": "fcl_wS8ikN8",
-      "url": "https://youtu.be/fcl_wS8ikN8",
-      "posted_at": "2026-12-07T13:05:37Z",
-      "hook_score": 1,
-      "publish_at": "2026-12-07T21:00:00Z"
-    },
-    {
       "video_file": "output_1796642710_captioned_1796642710.mp4",
       "title": "[FULL STORY] I finally told her, and her reply shattered everything I thought I knew.",
       "subreddit": "TrueOffMyChest",
@@ -1203,18 +1193,6 @@
       "publish_at": "2026-12-05T21:00:00Z"
     },
     {
-      "video_file": "output_1796642710_captioned_1796642710.mp4",
-      "title": "[FULL STORY] I finally told her, and her reply shattered everything I thought I knew.",
-      "subreddit": "TrueOffMyChest",
-      "platform": "youtube",
-      "status": "posted",
-      "video_id": "MEBedTmJpzM",
-      "url": "https://youtu.be/MEBedTmJpzM",
-      "posted_at": "2026-12-07T11:26:22Z",
-      "hook_score": 26,
-      "publish_at": "2026-12-07T15:00:00Z"
-    },
-    {
       "video_file": "output_1796467226_captioned_1796467226.mp4",
       "title": "[FULL STORY] I waited in the lobby… and they handed me a bombshell.",
       "subreddit": "TalesFromTheFrontDesk",
@@ -1225,6 +1203,30 @@
       "posted_at": "2026-12-05T10:45:54Z",
       "hook_score": 13,
       "publish_at": "2026-12-05T15:00:00Z"
+    },
+    {
+      "video_file": "output_1796648682_captioned_1796648682.mp4",
+      "title": "[FULL STORY] \"She told his mom—then discovered the videos that turned their love into a nightmare.\"",
+      "subreddit": "AITAH",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "fcl_wS8ikN8",
+      "url": "https://youtu.be/fcl_wS8ikN8",
+      "posted_at": "2026-12-07T13:05:37Z",
+      "hook_score": 1,
+      "publish_at": "2026-12-07T21:00:00Z"
+    },
+    {
+      "video_file": "output_1796642710_captioned_1796642710.mp4",
+      "title": "[FULL STORY] I finally told her, and her reply shattered everything I thought I knew.",
+      "subreddit": "TrueOffMyChest",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "MEBedTmJpzM",
+      "url": "https://youtu.be/MEBedTmJpzM",
+      "posted_at": "2026-12-07T11:26:22Z",
+      "hook_score": 26,
+      "publish_at": "2026-12-07T15:00:00Z"
     },
     {
       "video_file": "output_1796567363_captioned_1796567363.mp4",
