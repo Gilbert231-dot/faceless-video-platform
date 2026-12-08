@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-08T14:43:51Z",
+  "generated_at": "2026-12-08T14:55:27Z",
   "total_stories": 367,
-  "unused_stories": 130,
-  "used_stories": 237,
+  "unused_stories": 129,
+  "used_stories": 238,
   "low_bank": false,
   "threshold": 100,
-  "days_of_stories": 65,
-  "runway_date": "2027-02-11",
+  "days_of_stories": 64,
+  "runway_date": "2027-02-10",
   "videos_per_day": 2,
   "oldest_added_at": null,
   "newest_added_at": null,
@@ -52,17 +52,17 @@
       "unused": 9
     },
     {
-      "name": "EntitledPeople",
-      "total": 6,
-      "unused": 6
-    },
-    {
       "name": "TalesFromTheFrontDesk",
       "total": 6,
       "unused": 6
     },
     {
       "name": "AITAH",
+      "total": 5,
+      "unused": 5
+    },
+    {
+      "name": "EntitledPeople",
       "total": 5,
       "unused": 5
     },
@@ -75,6 +75,11 @@
       "name": "pettyrevenge",
       "total": 1,
       "unused": 0
+    },
+    {
+      "name": "EntitledPeople",
+      "total": 6,
+      "unused": 6
     },
     {
       "name": "tifu",
@@ -848,19 +853,21 @@
     }
   ],
   "schedule": {
-    "next_index": 267
+    "next_index": 268
   },
   "youtube": {
     "privacy": "public",
     "slots": [
+      "23:00",
       "12:00",
       "18:00",
       "21:00",
       "15:00",
-      "03:00",
-      "23:00"
+      "03:00"
     ],
     "next_publish_utc": [
+      "2026-12-08T23:00:00Z",
+      "2026-12-09T23:00:00Z",
       "2026-12-08T18:00:00Z",
       "2026-12-09T12:00:00Z",
       "2026-12-08T21:00:00Z",
@@ -870,7 +877,6 @@
       "2026-12-08T03:00:00Z",
       "2026-12-09T03:00:00Z",
       "2026-12-07T23:00:00Z",
-      "2026-12-08T23:00:00Z",
       "2026-12-07T18:00:00Z",
       "2026-12-08T12:00:00Z",
       "2026-12-07T21:00:00Z",
@@ -1110,6 +1116,30 @@
     ]
   },
   "videos": [
+    {
+      "video_file": "output_1796741651_captioned_1796741651.mp4",
+      "title": "[FULL STORY] When the granddaughter turned silent, I discovered a secret husband never knew.",
+      "subreddit": "EntitledPeople",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122141683737447442",
+      "url": "https://www.facebook.com/reel/1200711905853427",
+      "posted_at": "2026-12-08T14:55:27Z",
+      "hook_score": 26,
+      "publish_at": "2026-12-08T23:00:00Z"
+    },
+    {
+      "video_file": "output_1796741651_captioned_1796741651.mp4",
+      "title": "[FULL STORY] When the granddaughter turned silent, I discovered a secret husband never knew.",
+      "subreddit": "EntitledPeople",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "ch2KMUI_-cY",
+      "url": "https://youtu.be/ch2KMUI_-cY",
+      "posted_at": "2026-12-08T14:55:05Z",
+      "hook_score": 26,
+      "publish_at": "2026-12-08T23:00:00Z"
+    },
     {
       "video_file": "output_1796737249_captioned_1796737249.mp4",
       "title": "[FULL STORY] I ran my dehumidifier nonstop and my electric bill exploded—find out why.",
