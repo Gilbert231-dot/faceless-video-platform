@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:42:03Z",
+  "generated_at": "2026-12-08T14:43:51Z",
   "total_stories": 367,
   "unused_stories": 130,
   "used_stories": 237,
@@ -853,14 +853,16 @@
   "youtube": {
     "privacy": "public",
     "slots": [
+      "12:00",
+      "18:00",
       "21:00",
       "15:00",
       "03:00",
-      "23:00",
-      "12:00",
-      "18:00"
+      "23:00"
     ],
     "next_publish_utc": [
+      "2026-12-08T18:00:00Z",
+      "2026-12-09T12:00:00Z",
       "2026-12-08T21:00:00Z",
       "2026-12-09T21:00:00Z",
       "2026-12-08T15:00:00Z",
@@ -1121,18 +1123,6 @@
       "publish_at": "2026-12-08T21:00:00Z"
     },
     {
-      "video_file": "output_1796737249_captioned_1796737249.mp4",
-      "title": "[FULL STORY] I ran my dehumidifier nonstop and my electric bill exploded—find out why.",
-      "subreddit": "tifu",
-      "platform": "youtube",
-      "status": "posted",
-      "video_id": "_zXr_zXq1L4",
-      "url": "https://youtu.be/_zXr_zXq1L4",
-      "posted_at": "2026-12-08T13:41:38Z",
-      "hook_score": 13,
-      "publish_at": "2026-12-08T21:00:00Z"
-    },
-    {
       "video_file": "output_1796733194_captioned_1796733194.mp4",
       "title": "[FULL STORY] I saw the future unravel—now I’m terrified the world will collapse.",
       "subreddit": "offmychest",
@@ -1229,18 +1219,6 @@
       "publish_at": "2026-12-06T21:00:00Z"
     },
     {
-      "video_file": "output_1796733194_captioned_1796733194.mp4",
-      "title": "[FULL STORY] I saw the future unravel—now I’m terrified the world will collapse.",
-      "subreddit": "offmychest",
-      "platform": "youtube",
-      "status": "posted",
-      "video_id": "hta8UPAEWdo",
-      "url": "https://youtu.be/hta8UPAEWdo",
-      "posted_at": "2026-12-08T12:34:11Z",
-      "hook_score": 13,
-      "publish_at": "2026-12-08T15:00:00Z"
-    },
-    {
       "video_file": "output_1796548592_captioned_1796548592.mp4",
       "title": "[FULL STORY] I asked her off the hood—what she did next stunned everyone.",
       "subreddit": "EntitledPeople",
@@ -1251,6 +1229,30 @@
       "posted_at": "2026-12-06T09:17:45Z",
       "hook_score": 13,
       "publish_at": "2026-12-06T15:00:00Z"
+    },
+    {
+      "video_file": "output_1796737249_captioned_1796737249.mp4",
+      "title": "[FULL STORY] I ran my dehumidifier nonstop and my electric bill exploded—find out why.",
+      "subreddit": "tifu",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "_zXr_zXq1L4",
+      "url": "https://youtu.be/_zXr_zXq1L4",
+      "posted_at": "2026-12-08T13:41:38Z",
+      "hook_score": 13,
+      "publish_at": "2026-12-08T21:00:00Z"
+    },
+    {
+      "video_file": "output_1796733194_captioned_1796733194.mp4",
+      "title": "[FULL STORY] I saw the future unravel—now I’m terrified the world will collapse.",
+      "subreddit": "offmychest",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "hta8UPAEWdo",
+      "url": "https://youtu.be/hta8UPAEWdo",
+      "posted_at": "2026-12-08T12:34:11Z",
+      "hook_score": 13,
+      "publish_at": "2026-12-08T15:00:00Z"
     },
     {
       "video_file": "output_1796663132_captioned_1796663132.mp4",
