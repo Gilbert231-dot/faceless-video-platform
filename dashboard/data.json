@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-08T12:35:32Z",
+  "generated_at": "2026-12-08T13:42:03Z",
   "total_stories": 367,
-  "unused_stories": 131,
-  "used_stories": 236,
+  "unused_stories": 130,
+  "used_stories": 237,
   "low_bank": false,
   "threshold": 100,
   "days_of_stories": 65,
@@ -32,14 +32,14 @@
       "unused": 13
     },
     {
-      "name": "tifu",
+      "name": "relationship_advice",
       "total": 12,
       "unused": 12
     },
     {
-      "name": "relationship_advice",
-      "total": 12,
-      "unused": 12
+      "name": "tifu",
+      "total": 11,
+      "unused": 11
     },
     {
       "name": "AmItheAsshole",
@@ -75,6 +75,11 @@
       "name": "pettyrevenge",
       "total": 1,
       "unused": 0
+    },
+    {
+      "name": "tifu",
+      "total": 12,
+      "unused": 12
     },
     {
       "name": "offmychest",
@@ -843,19 +848,21 @@
     }
   ],
   "schedule": {
-    "next_index": 266
+    "next_index": 267
   },
   "youtube": {
     "privacy": "public",
     "slots": [
+      "21:00",
       "15:00",
       "03:00",
       "23:00",
       "12:00",
-      "18:00",
-      "21:00"
+      "18:00"
     ],
     "next_publish_utc": [
+      "2026-12-08T21:00:00Z",
+      "2026-12-09T21:00:00Z",
       "2026-12-08T15:00:00Z",
       "2026-12-09T15:00:00Z",
       "2026-12-08T03:00:00Z",
@@ -865,7 +872,6 @@
       "2026-12-07T18:00:00Z",
       "2026-12-08T12:00:00Z",
       "2026-12-07T21:00:00Z",
-      "2026-12-08T21:00:00Z",
       "2026-12-07T15:00:00Z",
       "2026-12-07T03:00:00Z",
       "2026-12-06T23:00:00Z",
@@ -1103,6 +1109,30 @@
   },
   "videos": [
     {
+      "video_file": "output_1796737249_captioned_1796737249.mp4",
+      "title": "[FULL STORY] I ran my dehumidifier nonstop and my electric bill exploded—find out why.",
+      "subreddit": "tifu",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122141671851447442",
+      "url": "https://www.facebook.com/reel/1168583939199700",
+      "posted_at": "2026-12-08T13:42:03Z",
+      "hook_score": 13,
+      "publish_at": "2026-12-08T21:00:00Z"
+    },
+    {
+      "video_file": "output_1796737249_captioned_1796737249.mp4",
+      "title": "[FULL STORY] I ran my dehumidifier nonstop and my electric bill exploded—find out why.",
+      "subreddit": "tifu",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "_zXr_zXq1L4",
+      "url": "https://youtu.be/_zXr_zXq1L4",
+      "posted_at": "2026-12-08T13:41:38Z",
+      "hook_score": 13,
+      "publish_at": "2026-12-08T21:00:00Z"
+    },
+    {
       "video_file": "output_1796733194_captioned_1796733194.mp4",
       "title": "[FULL STORY] I saw the future unravel—now I’m terrified the world will collapse.",
       "subreddit": "offmychest",
@@ -1111,18 +1141,6 @@
       "video_id": "122141589645447442",
       "url": "https://www.facebook.com/reel/2263328067935479",
       "posted_at": "2026-12-08T12:35:32Z",
-      "hook_score": 13,
-      "publish_at": "2026-12-08T15:00:00Z"
-    },
-    {
-      "video_file": "output_1796733194_captioned_1796733194.mp4",
-      "title": "[FULL STORY] I saw the future unravel—now I’m terrified the world will collapse.",
-      "subreddit": "offmychest",
-      "platform": "youtube",
-      "status": "posted",
-      "video_id": "hta8UPAEWdo",
-      "url": "https://youtu.be/hta8UPAEWdo",
-      "posted_at": "2026-12-08T12:34:11Z",
       "hook_score": 13,
       "publish_at": "2026-12-08T15:00:00Z"
     },
@@ -1209,6 +1227,18 @@
       "posted_at": "2026-12-06T10:47:20Z",
       "hook_score": 13,
       "publish_at": "2026-12-06T21:00:00Z"
+    },
+    {
+      "video_file": "output_1796733194_captioned_1796733194.mp4",
+      "title": "[FULL STORY] I saw the future unravel—now I’m terrified the world will collapse.",
+      "subreddit": "offmychest",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "hta8UPAEWdo",
+      "url": "https://youtu.be/hta8UPAEWdo",
+      "posted_at": "2026-12-08T12:34:11Z",
+      "hook_score": 13,
+      "publish_at": "2026-12-08T15:00:00Z"
     },
     {
       "video_file": "output_1796548592_captioned_1796548592.mp4",
