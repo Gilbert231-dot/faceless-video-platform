@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T16:53:01Z",
+  "generated_at": "2026-12-09T17:07:20Z",
   "total_stories": 367,
   "unused_stories": 125,
   "used_stories": 242,
@@ -878,14 +878,16 @@
   "youtube": {
     "privacy": "public",
     "slots": [
+      "12:00",
+      "18:00",
       "03:00",
       "23:00",
       "21:00",
-      "15:00",
-      "12:00",
-      "18:00"
+      "15:00"
     ],
     "next_publish_utc": [
+      "2026-12-10T12:00:00Z",
+      "2026-12-10T18:00:00Z",
       "2026-12-10T03:00:00Z",
       "2026-12-11T03:00:00Z",
       "2026-12-09T23:00:00Z",
@@ -1154,18 +1156,6 @@
       "publish_at": "2026-12-10T03:00:00Z"
     },
     {
-      "video_file": "output_1796835037_captioned_1796835037.mp4",
-      "title": "[FULL STORY] \"His one cruel comment shattered me—now I’m trapped in a nightmare I can’t escape.\"",
-      "subreddit": "relationship_advice",
-      "platform": "youtube",
-      "status": "posted",
-      "video_id": "rZoI5sPN7uc",
-      "url": "https://youtu.be/rZoI5sPN7uc",
-      "posted_at": "2026-12-09T16:51:29Z",
-      "hook_score": 13,
-      "publish_at": "2026-12-10T03:00:00Z"
-    },
-    {
       "video_file": "output_1796830286_captioned_1796830286.mp4",
       "title": "[FULL STORY] I forged my own signature—now I’m on the brink of getting caught.",
       "subreddit": "confession",
@@ -1262,18 +1252,6 @@
       "publish_at": "2026-12-07T23:00:00Z"
     },
     {
-      "video_file": "output_1796830286_captioned_1796830286.mp4",
-      "title": "[FULL STORY] I forged my own signature—now I’m on the brink of getting caught.",
-      "subreddit": "confession",
-      "platform": "youtube",
-      "status": "posted",
-      "video_id": "CJU_x4F07Bk",
-      "url": "https://youtu.be/CJU_x4F07Bk",
-      "posted_at": "2026-12-09T15:32:18Z",
-      "hook_score": 26,
-      "publish_at": "2026-12-09T23:00:00Z"
-    },
-    {
       "video_file": "output_1796648682_captioned_1796648682.mp4",
       "title": "[FULL STORY] \"She told his mom—then discovered the videos that turned their love into a nightmare.\"",
       "subreddit": "AITAH",
@@ -1284,6 +1262,30 @@
       "posted_at": "2026-12-07T13:07:43Z",
       "hook_score": 1,
       "publish_at": "2026-12-07T21:00:00Z"
+    },
+    {
+      "video_file": "output_1796835037_captioned_1796835037.mp4",
+      "title": "[FULL STORY] \"His one cruel comment shattered me—now I’m trapped in a nightmare I can’t escape.\"",
+      "subreddit": "relationship_advice",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "rZoI5sPN7uc",
+      "url": "https://youtu.be/rZoI5sPN7uc",
+      "posted_at": "2026-12-09T16:51:29Z",
+      "hook_score": 13,
+      "publish_at": "2026-12-10T03:00:00Z"
+    },
+    {
+      "video_file": "output_1796830286_captioned_1796830286.mp4",
+      "title": "[FULL STORY] I forged my own signature—now I’m on the brink of getting caught.",
+      "subreddit": "confession",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "CJU_x4F07Bk",
+      "url": "https://youtu.be/CJU_x4F07Bk",
+      "posted_at": "2026-12-09T15:32:18Z",
+      "hook_score": 26,
+      "publish_at": "2026-12-09T23:00:00Z"
     },
     {
       "video_file": "output_1796827013_captioned_1796827013.mp4",
