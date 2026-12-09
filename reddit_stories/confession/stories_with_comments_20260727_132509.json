@@ -33,17 +33,6 @@
     "quality_score": 12.5
   },
   {
-    "id": "1v6476f",
-    "title": "I forged the signatures for the majority of my community service hours",
-    "story": "In high school, every student must complete 40 hours of community service. \n\nI went to two 3 hour sessions at the food bank, sorting and assembling bags of food. It was pretty chill, chatted with the other volunteers. Also the gaps in the bathroom stalls were way too big, saw a guy taking a dump, but that’s irrelevant. \n\nAnyway, after the second session I noticed it was the same signature on my record sheet. From there I just copied the signature and turned it in after the amount of time I would have spent at the food bank. \n\nI got away with 85% of the required community service to graduate high school. ",
-    "score": 88,
-    "author": "ChainsawSoundingFart",
-    "comments": 31,
-    "subreddit": "confession",
-    "url": "https://reddit.com/r/confession/comments/1v6476f/i_forged_the_signatures_for_the_majority_of_my/",
-    "quality_score": 12.4
-  },
-  {
     "id": "1v0im4m",
     "title": "Community Updates",
     "story": "**Greetings everyone!**\n\nAs many of you are aware, our community has become overrun with posts that clearly violate our rules. We try our best to remove non-confessions as they come in, but many slip through the cracks. On top of that, our AutoModerator rules have become overly broad and often remove valid posts that should be allowed. The end result has been a steady decline in the overall quality of posts, and we want to fix that.\n\n# Confession Classifier\n\nTo get things under control, we are implementing a new system to accurately determine which posts are valid confessions and which are not. To do this, we are deploying a new tool called [Confession Classifier](https://developers.reddit.com/apps/confessor-mod/), built specifically for this community.\n\nStarting today, every new post will be reviewed by the classifier, and AutoModerator will no longer handle post removals. Because this app is designed to understand context better than standard keyword filters, we expect far fewer valid confessions removed by mistake and a sharp decrease in posts that don't belong here.\n\n# How it works\n\nEach new post is read by an AI model (Google's Gemini), which decides whether it's a valid confession under our rules. Posts that clearly aren't confessions are removed; everything else stays up. You can read exactly what data is used and how it's handled in the [privacy policy](https://www.reddit.com/r/confession/wiki/confession-classifier/privacy-policy).\n\nThis system is brand new. We are monitoring it closely, but false positives will still happen. When the app removes a post, it leaves a comment explaining the decision. If that happens to you, you have two options:\n\n* **Edit your post:** Check the rules. If your confession can be edited to satisfy them, make the changes. The app automatically rescans posts it removed and will restore yours if the edit brings it in line.\n* **Appeal to the mods:** If you are certain your confession meets all requirements without any edits, [send us a message](https://www.reddit.com/message/compose?to=r/confession) and a human moderator will review your post and manually approve it if it belongs here.\n\nFeel free to leave a comment with any questions or feedback you may have.",
