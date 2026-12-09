@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-09T14:39:20Z",
+  "generated_at": "2026-12-09T15:32:33Z",
   "total_stories": 367,
-  "unused_stories": 127,
-  "used_stories": 240,
+  "unused_stories": 126,
+  "used_stories": 241,
   "low_bank": false,
   "threshold": 100,
   "days_of_stories": 63,
@@ -23,8 +23,8 @@
     },
     {
       "name": "confession",
-      "total": 16,
-      "unused": 16
+      "total": 15,
+      "unused": 15
     },
     {
       "name": "offmychest",
@@ -75,6 +75,11 @@
       "name": "pettyrevenge",
       "total": 1,
       "unused": 0
+    },
+    {
+      "name": "confession",
+      "total": 16,
+      "unused": 16
     },
     {
       "name": "self",
@@ -863,25 +868,26 @@
     }
   ],
   "schedule": {
-    "next_index": 270
+    "next_index": 271
   },
   "youtube": {
     "privacy": "public",
     "slots": [
+      "23:00",
       "21:00",
       "15:00",
-      "23:00",
       "12:00",
       "18:00",
       "03:00"
     ],
     "next_publish_utc": [
+      "2026-12-09T23:00:00Z",
+      "2026-12-10T23:00:00Z",
       "2026-12-09T21:00:00Z",
       "2026-12-10T21:00:00Z",
       "2026-12-09T15:00:00Z",
       "2026-12-10T15:00:00Z",
       "2026-12-08T23:00:00Z",
-      "2026-12-09T23:00:00Z",
       "2026-12-08T18:00:00Z",
       "2026-12-09T12:00:00Z",
       "2026-12-08T21:00:00Z",
@@ -1129,6 +1135,30 @@
   },
   "videos": [
     {
+      "video_file": "output_1796830286_captioned_1796830286.mp4",
+      "title": "[FULL STORY] I forged my own signature—now I’m on the brink of getting caught.",
+      "subreddit": "confession",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122141899095447442",
+      "url": "https://www.facebook.com/reel/1841841563687118",
+      "posted_at": "2026-12-09T15:32:33Z",
+      "hook_score": 26,
+      "publish_at": "2026-12-09T23:00:00Z"
+    },
+    {
+      "video_file": "output_1796830286_captioned_1796830286.mp4",
+      "title": "[FULL STORY] I forged my own signature—now I’m on the brink of getting caught.",
+      "subreddit": "confession",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "CJU_x4F07Bk",
+      "url": "https://youtu.be/CJU_x4F07Bk",
+      "posted_at": "2026-12-09T15:32:18Z",
+      "hook_score": 26,
+      "publish_at": "2026-12-09T23:00:00Z"
+    },
+    {
       "video_file": "output_1796827013_captioned_1796827013.mp4",
       "title": "[FULL STORY] My phone's been hijacked by a fake caller—can I trust anyone?",
       "subreddit": "self",
@@ -1137,18 +1167,6 @@
       "video_id": "122141888001447442",
       "url": "https://www.facebook.com/reel/29398920493098348",
       "posted_at": "2026-12-09T14:39:20Z",
-      "hook_score": 26,
-      "publish_at": "2026-12-09T21:00:00Z"
-    },
-    {
-      "video_file": "output_1796827013_captioned_1796827013.mp4",
-      "title": "[FULL STORY] My phone's been hijacked by a fake caller—can I trust anyone?",
-      "subreddit": "self",
-      "platform": "youtube",
-      "status": "posted",
-      "video_id": "BX8E7-DTlAY",
-      "url": "https://youtu.be/BX8E7-DTlAY",
-      "posted_at": "2026-12-09T14:37:53Z",
       "hook_score": 26,
       "publish_at": "2026-12-09T21:00:00Z"
     },
@@ -1235,6 +1253,18 @@
       "posted_at": "2026-12-07T13:07:43Z",
       "hook_score": 1,
       "publish_at": "2026-12-07T21:00:00Z"
+    },
+    {
+      "video_file": "output_1796827013_captioned_1796827013.mp4",
+      "title": "[FULL STORY] My phone's been hijacked by a fake caller—can I trust anyone?",
+      "subreddit": "self",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "BX8E7-DTlAY",
+      "url": "https://youtu.be/BX8E7-DTlAY",
+      "posted_at": "2026-12-09T14:37:53Z",
+      "hook_score": 26,
+      "publish_at": "2026-12-09T21:00:00Z"
     },
     {
       "video_file": "output_1796642710_captioned_1796642710.mp4",
