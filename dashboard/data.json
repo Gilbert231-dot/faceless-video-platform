@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-09T15:32:33Z",
+  "generated_at": "2026-12-09T16:53:01Z",
   "total_stories": 367,
-  "unused_stories": 126,
-  "used_stories": 241,
+  "unused_stories": 125,
+  "used_stories": 242,
   "low_bank": false,
   "threshold": 100,
-  "days_of_stories": 63,
-  "runway_date": "2027-02-10",
+  "days_of_stories": 62,
+  "runway_date": "2027-02-09",
   "videos_per_day": 2,
   "oldest_added_at": null,
   "newest_added_at": null,
@@ -32,12 +32,12 @@
       "unused": 13
     },
     {
-      "name": "relationship_advice",
-      "total": 12,
-      "unused": 12
+      "name": "tifu",
+      "total": 11,
+      "unused": 11
     },
     {
-      "name": "tifu",
+      "name": "relationship_advice",
       "total": 11,
       "unused": 11
     },
@@ -75,6 +75,11 @@
       "name": "pettyrevenge",
       "total": 1,
       "unused": 0
+    },
+    {
+      "name": "relationship_advice",
+      "total": 12,
+      "unused": 12
     },
     {
       "name": "confession",
@@ -868,19 +873,21 @@
     }
   ],
   "schedule": {
-    "next_index": 271
+    "next_index": 272
   },
   "youtube": {
     "privacy": "public",
     "slots": [
+      "03:00",
       "23:00",
       "21:00",
       "15:00",
       "12:00",
-      "18:00",
-      "03:00"
+      "18:00"
     ],
     "next_publish_utc": [
+      "2026-12-10T03:00:00Z",
+      "2026-12-11T03:00:00Z",
       "2026-12-09T23:00:00Z",
       "2026-12-10T23:00:00Z",
       "2026-12-09T21:00:00Z",
@@ -1135,6 +1142,30 @@
   },
   "videos": [
     {
+      "video_file": "output_1796835037_captioned_1796835037.mp4",
+      "title": "[FULL STORY] \"His one cruel comment shattered me—now I’m trapped in a nightmare I can’t escape.\"",
+      "subreddit": "relationship_advice",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122141908239447442",
+      "url": "https://www.facebook.com/reel/1484247620478554",
+      "posted_at": "2026-12-09T16:53:01Z",
+      "hook_score": 13,
+      "publish_at": "2026-12-10T03:00:00Z"
+    },
+    {
+      "video_file": "output_1796835037_captioned_1796835037.mp4",
+      "title": "[FULL STORY] \"His one cruel comment shattered me—now I’m trapped in a nightmare I can’t escape.\"",
+      "subreddit": "relationship_advice",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "rZoI5sPN7uc",
+      "url": "https://youtu.be/rZoI5sPN7uc",
+      "posted_at": "2026-12-09T16:51:29Z",
+      "hook_score": 13,
+      "publish_at": "2026-12-10T03:00:00Z"
+    },
+    {
       "video_file": "output_1796830286_captioned_1796830286.mp4",
       "title": "[FULL STORY] I forged my own signature—now I’m on the brink of getting caught.",
       "subreddit": "confession",
@@ -1143,18 +1174,6 @@
       "video_id": "122141899095447442",
       "url": "https://www.facebook.com/reel/1841841563687118",
       "posted_at": "2026-12-09T15:32:33Z",
-      "hook_score": 26,
-      "publish_at": "2026-12-09T23:00:00Z"
-    },
-    {
-      "video_file": "output_1796830286_captioned_1796830286.mp4",
-      "title": "[FULL STORY] I forged my own signature—now I’m on the brink of getting caught.",
-      "subreddit": "confession",
-      "platform": "youtube",
-      "status": "posted",
-      "video_id": "CJU_x4F07Bk",
-      "url": "https://youtu.be/CJU_x4F07Bk",
-      "posted_at": "2026-12-09T15:32:18Z",
       "hook_score": 26,
       "publish_at": "2026-12-09T23:00:00Z"
     },
@@ -1241,6 +1260,18 @@
       "posted_at": "2026-12-07T15:26:49Z",
       "hook_score": 26,
       "publish_at": "2026-12-07T23:00:00Z"
+    },
+    {
+      "video_file": "output_1796830286_captioned_1796830286.mp4",
+      "title": "[FULL STORY] I forged my own signature—now I’m on the brink of getting caught.",
+      "subreddit": "confession",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "CJU_x4F07Bk",
+      "url": "https://youtu.be/CJU_x4F07Bk",
+      "posted_at": "2026-12-09T15:32:18Z",
+      "hook_score": 26,
+      "publish_at": "2026-12-09T23:00:00Z"
     },
     {
       "video_file": "output_1796648682_captioned_1796648682.mp4",
