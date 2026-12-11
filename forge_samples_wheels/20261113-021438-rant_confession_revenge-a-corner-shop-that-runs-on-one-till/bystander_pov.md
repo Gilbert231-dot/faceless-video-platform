@@ -1,25 +1,29 @@
-The router went dead mid-game, switched off at the plug by Maya Ortiz, and she would not say sorry. The stream died in front of twelve hundred viewers, and Ethan lost the tip pool he had built at the deli.  
+Did you hear what Maya Ortiz did to Ethan? She switched the router off at the plug in the middle of game night, and she would not say sorry, and the livestream died in front of twelve hundred people, and Ethan lost the tip pool he had built up at the deli.
 
-We were around the kitchen table, board games out, router blinking on the shelf. Luis Navarro was already live, his camera aimed at the dice, chat buzzing with a thousand and two hundred names. I was covering the deli shift that night, half‑listening while I restocked the pastry case for the next morning. When the screen froze, Luis shouted, “Ethan, what happened?” and the room went quiet for a beat.  
+I told Luis this the next morning at the counter, and he said the clip had already been posted, so there was nothing to do but watch it go.
 
-Ethan’s face turned pale. He tried to smile, but the camera caught the tremor in his voice. “Uh, just a signal glitch,” he said. The chat exploded with jokes about his Wi‑Fi skills. I saw disappointment in his eyes, the way regulars at the deli would later glance his way, remembering the moment they’d watched him on their phones.  
+We were round the kitchen table with the board games out and the router blinking on the shelf. Luis was already live with his camera on the dice and the chat going, and I was on the deli shift that night, half listening while I restocked the pastry case for the morning. When the screen froze, Luis shouted Ethan’s name and the room went quiet for a beat.
 
-None of us stepped in to calm the crowd or defend Ethan. We just watched.  
+Ethan’s face went pale. He tried to smile and the camera caught the shake in his voice. He said it was a signal glitch. The chat filled with jokes about his wi-fi, and I saw the disappointment in his eyes, the way the regulars would look at him later with the clip still in their heads.
 
-After the stream cut, Luis kept the broadcast rolling, reading out the comments. A viewer typed, “You can’t even get that router to work.” The jokes turned into whispers about the Ortiz family’s “bad vibes.” The game was abandoned, the router still dead. Ethan’s reputation at the deli had taken a hit.  
+None of us stepped in to calm the crowd or defend him. We just watched.
 
-The next morning at eight, I opened the deli as usual and greeted Mr. Patel by name. Ethan didn’t show up for his shift. The manager had already called him in for a meeting. By ten, the tip pool that usually hit $150 a week was down to a handful of coins. Regulars who’d seen the clip started ordering elsewhere, citing “energy” and “bad luck.”  
+After the stream cut, Luis kept it rolling and read the comments out. Somebody typed that he could not even keep a router working, and the jokes turned into whispers about that family’s bad vibes. The game was abandoned and the router stayed dead. Twelve hundred people had watched it happen and not one of them was in the room.
 
-Luis posted a recap of the night on his channel. People started texting me about the footage. I answered with a shrug, “Just a router glitch,” and went back to coffee orders.  
+The next morning at eight I opened up as usual and said good morning to Mr Patel by name. Ethan did not come in for his shift. The manager had already called him in. By ten the tip pool that usually came to $150 a week was a handful of coins, and the regulars who had seen the clip were ordering somewhere else and talking about energy and bad luck.
 
-A week later, Ethan showed up at the deli, looking exhausted. He handed the manager a resignation letter, said he couldn’t work under the glare of a livestream that had turned his life upside down. He left the tip jar spilling coins onto the floor. I picked the coins up and put them back in the jar.  
+Luis posted a recap that night. People started texting me about the footage and I answered with a shrug, just a router glitch, and went back to the coffee orders.
 
-Luis kept the story alive on his channel, posting updates about the “router drama.” The comments turned into a petition to have the Ortiz family fined for creating a “public disturbance.” I knew the Ortiz family well enough to understand Maya’s desire for a smaller dinner crowd. I also saw how that desire had spiraled into a community‑wide spectacle.  
+Everyone says the family had been asking for a quieter house. They had, and I understood it, because Maya had been saying for months that she wanted a smaller crowd at dinner. I just did not see how that turned into a whole street watching.
 
-By the end of the month, the city inspector knocked on the Ortiz door, citing an unapproved device in the attic. Maya’s insurance refused to cover the $3,500 fine. The family sold their vintage dining set to pay it. The dinner table shrank, folding chairs replaced the old chairs. The block party attendance fell from sixty to twelve. The cost was visible on Ethan’s face every time he passed the deli.  
+A week later Ethan came in looking wrung out and handed the manager a resignation letter. He said he could not work under the glare of it. The tip jar went over as he left and I picked the coins up and put them back.
 
-I never talked to Ethan about the fine, never asked Luis to edit the video, never tried to intervene. I kept my shift at the deli, handed out coffee, and watched the fallout from the side. My own tip pool never recovered, the manager replaced me with a new cashier. I watched the new hire greet the regulars with a smile I couldn’t muster.  
+Luis kept the story alive. The comments turned into a petition to have that family fined for a public disturbance, and by the end of the month the city inspector was at their door over an unapproved device in the attic. The insurance refused the $3,500 and the dining set went to pay it. The block party went from sixty people to twelve. I went to the last one, stood by the grill and said nothing, which is what I do.
 
-When Ethan called me a few weeks later, his voice shaky, he said he’d taken a part‑time gig at a bakery, that he’d finally moved out of his apartment after the lien hit. He thanked me for “not making a bigger mess.” I told him I was glad he was okay, that the block was moving on. He hung up, and I stared at the empty tip jar, the only thing left from that night.  
+I never asked Luis to cut the video and I never rang Ethan about the fine. I kept my shift and handed out coffee and watched it come down on people who had nothing to do with the plug.
 
-Even now, the deli’s Wi‑Fi flickers when the router restarts. The chat on Luis’s channel still has a pinned comment about the “router incident.” The block talks about it like old arguments that never quite fade. I still carry the feeling that I could have said something, that my silence helped the drama grow. I also know I didn’t have the power to change it. The only thing that stays unsettled is the way a single plug pull can ripple through an entire community, leaving a scar that never fully heals.
+My own tip pool never came back either. The manager replaced me with a new cashier who smiles at the regulars in a way I could not manage by then.
+
+Ethan rang me a few weeks later, shaky, from a bakery job, and thanked me for not making a bigger mess. I said I was glad he was all right and that the block was moving on, and I put the phone down and looked at the empty jar.
+
+Do you think a person can pull one plug and be responsible for everything after it, or was it the rest of us who kept it going?

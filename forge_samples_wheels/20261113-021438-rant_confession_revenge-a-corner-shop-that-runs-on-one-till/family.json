@@ -12,9 +12,10 @@
   },
   "model": "openai/gpt-oss-120b",
   "povs": [
-    "villain"
+    "villain",
+    "bystander"
   ],
-  "titles": false,
+  "titles": true,
   "rhythm": true,
   "arc": true,
   "seed": null,
@@ -23,6 +24,8 @@
     "bible",
     "origin",
     "villain",
+    "bystander",
+    "titles",
     "critic"
   ],
   "done": [
@@ -196,7 +199,7 @@
       "off_premise": [],
       "corrected": true
     },
-    "resumed_at": "2026-11-20T02:27:55+00:00",
+    "resumed_at": "2026-11-20T03:15:00+00:00",
     "length_guard": {
       "applied": true,
       "before": 757,
@@ -433,14 +436,14 @@
       },
       "bystander_pov": {
         "applied": false,
-        "before": 879,
-        "after": 879,
+        "before": 852,
+        "after": 852,
         "band": [
           690,
           753
         ],
-        "minutes": "3:30",
-        "reason": "still out of contract (663 words = 2:38, band 690-753)",
+        "minutes": "3:24",
+        "reason": "still out of contract (784 words = 3:07, band 690-753)",
         "filler_added": {
           "sentences": [],
           "count": 0,
@@ -454,16 +457,16 @@
         "attempts": 2,
         "tried": [
           {
-            "words": 879,
-            "reason": "still out of contract (851 words = 3:23, band 690-753)"
+            "words": 852,
+            "reason": "still out of contract (818 words = 3:16, band 690-753)"
           },
           {
-            "words": 879,
-            "reason": "still out of contract (663 words = 2:38, band 690-753)"
+            "words": 852,
+            "reason": "still out of contract (784 words = 3:07, band 690-753)"
           }
         ],
         "short_by": 0,
-        "over_by": 126,
+        "over_by": 99,
         "in_contract": false,
         "failed": true
       }
@@ -474,25 +477,28 @@
     },
     "titles": {
       "final": {
-        "origin": "My Maya yanked the Wi‑Fi plug, so I put a mesh router in her attic.",
-        "villain": "I unplugged the Wi‑Fi router, because it was ruining the game night."
+        "origin": "Maya cut my Wi-Fi on game night, and the city fined her $3,500.",
+        "villain": "I unplugged the router because game night mattered, and I owe $3,500."
       },
       "audit": {
         "origin": {
-          "title": "My Maya yanked the Wi‑Fi plug, so I put a mesh router in her attic.",
-          "chars": 67,
-          "words": 15,
+          "title": "Maya cut my Wi-Fi on game night, and the city fined her $3,500.",
+          "chars": 63,
+          "words": 13,
           "hook_hits": [],
           "bracket_tag": "",
           "label_hit": "",
           "first_person": true,
-          "spoiler_hits": [],
+          "outcome_hits": [
+            "fined her"
+          ],
+          "ending_second": true,
           "issues": [],
           "ok": true
         },
         "villain": {
-          "title": "I unplugged the Wi‑Fi router, because it was ruining the game night.",
-          "chars": 68,
+          "title": "I unplugged the router because game night mattered, and I owe $3,500.",
+          "chars": 69,
           "words": 12,
           "hook_hits": [],
           "bracket_tag": "",
@@ -500,13 +506,27 @@
           "first_person": true,
           "admission": true,
           "excuse": true,
+          "cost": true,
           "act_open": true,
           "admission_first": true,
           "denial_hits": [],
           "issues": [],
           "ok": true
         },
-        "accounts": 2,
+        "bystander": {
+          "title": "The router died at the plug and I heard the stream cut out",
+          "chars": 58,
+          "words": 13,
+          "hook_hits": [],
+          "bracket_tag": "",
+          "label_hit": "",
+          "first_person": true,
+          "drama_hits": [],
+          "observer": true,
+          "issues": [],
+          "ok": true
+        },
+        "accounts": 3,
         "violations": 0,
         "ok": true
       },
@@ -515,7 +535,8 @@
         "violations_before": 0,
         "issues": [],
         "reason": "audit clean - no repair needed"
-      }
+      },
+      "resumed": true
     },
     "arc": {
       "sentences": 61,
@@ -621,7 +642,7 @@
       "bystander": ""
     },
     "bystander_audit": {
-      "words": 851,
+      "words": 852,
       "mech_defects": 0,
       "mech_quote_runs": 0,
       "mech_doubled_terminators": 0,
@@ -692,7 +713,7 @@
         "none of us",
         "most of us"
       ],
-      "backstory_window_words": 223,
+      "backstory_window_words": 224,
       "backstory_sentences": 0,
       "backstory_words": 0,
       "backstory_tenure": false,
@@ -716,7 +737,7 @@
       }
     },
     "villain_audit": {
-      "words": 736,
+      "words": 731,
       "mech_defects": 0,
       "mech_quote_runs": 0,
       "mech_doubled_terminators": 0,
@@ -726,7 +747,7 @@
       "machine_dates": 0,
       "machine_date_examples": [],
       "sentences": 58,
-      "avg_words_per_sentence": 12.7,
+      "avg_words_per_sentence": 12.6,
       "stock_phrase_hits": {},
       "stock_phrase_total": 0,
       "banned_terms_present": [],
@@ -740,7 +761,7 @@
       "last_sentence": "I still have the lien notice in the kitchen drawer.",
       "closing_question_repeat": false,
       "closing_question_repeat_of": "",
-      "median_words_per_sentence": 13.5,
+      "median_words_per_sentence": 13.0,
       "pct_sentences_over_hard": 1.7,
       "longest_sentence": 23,
       "restated_sentences": 0,
@@ -797,7 +818,7 @@
       "onlooker_lead": null,
       "onlooker_group_cues": 0,
       "onlooker_group_examples": [],
-      "backstory_window_words": 233,
+      "backstory_window_words": 228,
       "backstory_sentences": 0,
       "backstory_words": 0,
       "backstory_tenure": false,
@@ -859,14 +880,14 @@
         "clean": false
       },
       "villain": {
-        "words": 736,
+        "words": 731,
         "questions": 0,
         "questions_per_100": 0.0,
         "question_target_per_100": 0.52,
-        "sentence_median": 13.5,
+        "sentence_median": 13.0,
         "sentence_target": 8,
         "tense": "past",
-        "past_markers": 18,
+        "past_markers": 19,
         "present_markers": 1,
         "closing_question_required": false,
         "closing_question": false,
@@ -879,7 +900,7 @@
         "clean": false
       },
       "bystander": {
-        "words": 851,
+        "words": 852,
         "questions": 1,
         "questions_per_100": 0.12,
         "question_target_per_100": 0.52,
@@ -900,20 +921,25 @@
       }
     },
     "family_overlap": {
-      "applied": false,
-      "before": 0,
-      "after": 0,
-      "ok": true,
+      "n": 6,
       "pairs": {
-        "origin~villain_pov": 0
+        "origin~villain_pov": [],
+        "origin~bystander_pov": [],
+        "villain_pov~bystander_pov": []
       },
+      "total": 0,
+      "ok": true,
+      "runs": [],
       "longest": {
         "pair": "origin~villain_pov",
         "words": 4,
         "run": "a licensed electrician to"
       },
-      "runs": [],
-      "repaired": {}
+      "accounts": [
+        "origin",
+        "villain_pov",
+        "bystander_pov"
+      ]
     },
     "continuity": {
       "applied": true,
@@ -1000,6 +1026,16 @@
           "short_by": 0,
           "over_by": 0,
           "ok": true
+        },
+        "bystander_pov": {
+          "words": 696,
+          "band": [
+            690,
+            753
+          ],
+          "short_by": 0,
+          "over_by": 0,
+          "ok": true
         }
       },
       "ok": true,
@@ -1021,6 +1057,13 @@
           "examples": [
             "The click echoed, the room lifted, the power strip snapped loose."
           ],
+          "ok": true
+        },
+        "bystander_pov": {
+          "filler_words": 0,
+          "filler_sentences": 0,
+          "pct": 0.0,
+          "examples": [],
           "ok": true
         }
       },
@@ -1047,13 +1090,40 @@
             "I figured any tech‑savvy person would understand the need for stronger coverage."
           ],
           "ok": true
+        },
+        "bystander_pov": {
+          "sentences": 0,
+          "pct": 0.0,
+          "examples": [],
+          "ok": true
         }
       },
       "ok": true,
       "missed": [],
       "limit_pct": 15.0
     },
-    "publishable": false,
-    "publishable_blocked_by": []
+    "publishable": true,
+    "publishable_blocked_by": [],
+    "verdict_source": "forge_recheck",
+    "rechecked_at": "2026-11-25T13:17:13+00:00",
+    "onlooker_shape": {
+      "accounts": {
+        "bystander_pov": {
+          "onlookers": 2,
+          "mode": "group",
+          "lead": "Jade Kim",
+          "group_cues": 2,
+          "group_examples": [
+            "the rest of us",
+            "none of us"
+          ],
+          "needs": 2,
+          "issues": [],
+          "ok": true
+        }
+      },
+      "ok": true,
+      "missed": []
+    }
   }
 }

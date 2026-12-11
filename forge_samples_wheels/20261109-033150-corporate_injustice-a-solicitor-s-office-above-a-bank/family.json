@@ -687,36 +687,25 @@
       }
     },
     "family_overlap": {
-      "applied": true,
-      "before": 53,
-      "after": 16,
-      "ok": false,
+      "n": 6,
       "pairs": {
-        "origin~villain_pov": 0,
-        "origin~bystander_pov": 16,
-        "villain_pov~bystander_pov": 0
+        "origin~villain_pov": [],
+        "origin~bystander_pov": [],
+        "villain_pov~bystander_pov": []
       },
+      "total": 0,
+      "ok": true,
+      "runs": [],
       "longest": {
-        "pair": "origin~bystander_pov",
-        "words": 11,
-        "run": "of one hundred twelve thousand five hundred dollars on July fifteen"
+        "pair": "origin~villain_pov",
+        "words": 5,
+        "run": "under the driver's name to"
       },
-      "runs": [
-        "a missing file you altered it",
-        "delivery log shows a missing file",
-        "ethan had signed the delivery log",
-        "five hundred dollars on july fifteen",
-        "hundred twelve thousand five hundred dollars",
-        "listed the alleged delivery mix up",
-        "log shows a missing file you",
-        "logged under his name the gps"
-      ],
-      "repaired": {
-        "bystander_pov": {
-          "before": 53,
-          "after": 16
-        }
-      }
+      "accounts": [
+        "origin",
+        "villain_pov",
+        "bystander_pov"
+      ]
     },
     "continuity": {
       "applied": false,
@@ -776,20 +765,18 @@
           "ok": true
         },
         "bystander_pov": {
-          "words": 896,
+          "words": 750,
           "band": [
             690,
             753
           ],
           "short_by": 0,
-          "over_by": 143,
-          "ok": false
+          "over_by": 0,
+          "ok": true
         }
       },
-      "ok": false,
-      "missed": [
-        "bystander_pov"
-      ]
+      "ok": true,
+      "missed": []
     },
     "filler": {
       "accounts": {
@@ -838,11 +825,10 @@
           "ok": true
         },
         "bystander_pov": {
-          "sentences": 2,
-          "pct": 2.5,
+          "sentences": 1,
+          "pct": 2.2,
           "examples": [
-            "We both knew the lease renewal was the firm’s biggest revenue promise for the next quarter.",
-            "I hear the hum of the projector and think about the moment we all stayed quiet."
+            "We both knew what that lease was worth."
           ],
           "ok": true
         }
@@ -858,34 +844,51 @@
       },
       "audit": {
         "origin": {
-          "title": "I was blamed for a fabricated delivery note and fired",
-          "chars": 53,
-          "words": 10,
+          "title": "I was fired over his forged delivery note, and the board banned him.",
+          "chars": 68,
+          "words": 13,
           "hook_hits": [],
           "bracket_tag": "",
           "label_hit": "",
           "first_person": true,
-          "spoiler_hits": [],
+          "outcome_hits": [
+            "banned him"
+          ],
+          "ending_second": true,
           "issues": [],
           "ok": true
         },
         "villain": {
-          "title": "I forged the delivery log to cover my personal use of the company van",
-          "chars": 69,
-          "words": 14,
+          "title": "I forged the delivery log because rent jumped, and the board banned me.",
+          "chars": 71,
+          "words": 13,
           "hook_hits": [],
           "bracket_tag": "",
           "label_hit": "",
           "first_person": true,
           "admission": true,
           "excuse": true,
+          "cost": true,
           "act_open": true,
           "admission_first": true,
           "denial_hits": [],
           "issues": [],
           "ok": true
         },
-        "accounts": 2,
+        "bystander": {
+          "title": "Ethan shoved the forged note onto Maya's desk and we all watched",
+          "chars": 64,
+          "words": 12,
+          "hook_hits": [],
+          "bracket_tag": "",
+          "label_hit": "",
+          "first_person": true,
+          "drama_hits": [],
+          "observer": true,
+          "issues": [],
+          "ok": true
+        },
+        "accounts": 3,
         "violations": 0,
         "ok": true
       },
@@ -927,11 +930,8 @@
       ]
     },
     "overall": 8,
-    "publishable": false,
-    "publishable_blocked_by": [
-      "family_overlap",
-      "length_contract"
-    ],
+    "publishable": true,
+    "publishable_blocked_by": [],
     "bible": {
       "family_title": "Handshake to Severance: The Nephew's Fallout",
       "archetype": "Corporate injustice -> vindicated exit",
@@ -1096,6 +1096,28 @@
         "Carlos Diaz": 0,
         "Jenna Lee": 0
       }
+    },
+    "verdict_source": "forge_recheck",
+    "rechecked_at": "2026-11-25T13:17:12+00:00",
+    "onlooker_shape": {
+      "accounts": {
+        "bystander_pov": {
+          "onlookers": 2,
+          "mode": "group",
+          "lead": "Carlos Diaz",
+          "group_cues": 3,
+          "group_examples": [
+            "the rest of us",
+            "none of us",
+            "we sat"
+          ],
+          "needs": 2,
+          "issues": [],
+          "ok": true
+        }
+      },
+      "ok": true,
+      "missed": []
     }
   }
 }
