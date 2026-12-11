@@ -15,12 +15,17 @@ opening using the same key/model as script_gen.py.
 Usage:
   python hook_checker.py "My ex-MIL sent her church group after me"
   python hook_checker.py --llm "My ex-MIL sent her church group after me"
-  from hook_checker import score_opening, hook_verdict
+  from hook_checker import score_opening
 """
 
 import argparse
 import re
 import sys
+
+# The bar for "this opening is too weak to ship". One number, because two callers now
+# act on it: the daily run warns below it (after paying for the render), and the forge's
+# title gate refuses the family below it (before anything is spoken).
+WEAK_BELOW = 25
 
 # ---------------------------------------------------------------------------
 # PROVEN VIRAL OPENING PATTERNS (first ~2 seconds = roughly the first 8-12
@@ -206,7 +211,7 @@ def score_opening(opening, verbose=True):
     if score >= 50:
         label = "strong"
         advice = "Strong hook - it grabs within 2 seconds."
-    elif score >= 25:
+    elif score >= WEAK_BELOW:
         label = "ok"
         advice = "Decent hook - could hit harder. Try adding a number, an age, or a contrast (\"...until...\")."
     else:
@@ -225,15 +230,6 @@ def score_opening(opening, verbose=True):
             print(f"      - weak:   {d}")
         print(f"      → {advice}")
     return result
-
-
-def hook_verdict(score):
-    """Short label for the dashboard / metadata."""
-    if score >= 50:
-        return "strong"
-    if score >= 25:
-        return "ok"
-    return "weak"
 
 
 def llm_critique(opening):
