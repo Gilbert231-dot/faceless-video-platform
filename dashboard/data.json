@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-10T18:40:01Z",
+  "generated_at": "2026-12-11T10:42:58Z",
   "total_stories": 367,
   "unused_stories": 125,
   "used_stories": 242,
   "low_bank": false,
   "threshold": 100,
   "days_of_stories": 62,
-  "runway_date": "2027-02-10",
+  "runway_date": "2027-02-11",
   "videos_per_day": 2,
   "oldest_added_at": null,
   "newest_added_at": null,
@@ -32,7 +32,7 @@
       "unused": 13
     },
     {
-      "name": "AmItheAsshole",
+      "name": "tifu",
       "total": 11,
       "unused": 11
     },
@@ -42,7 +42,7 @@
       "unused": 11
     },
     {
-      "name": "tifu",
+      "name": "AmItheAsshole",
       "total": 11,
       "unused": 11
     },
@@ -52,7 +52,7 @@
       "unused": 9
     },
     {
-      "name": "TalesFromTheFrontDesk",
+      "name": "AITAH",
       "total": 5,
       "unused": 5
     },
@@ -62,7 +62,7 @@
       "unused": 5
     },
     {
-      "name": "AITAH",
+      "name": "TalesFromTheFrontDesk",
       "total": 5,
       "unused": 5
     },
@@ -873,19 +873,21 @@
     }
   ],
   "schedule": {
-    "next_index": 272
+    "next_index": 273
   },
   "youtube": {
     "privacy": "public",
     "slots": [
+      "15:00",
       "12:00",
       "18:00",
       "03:00",
       "23:00",
-      "21:00",
-      "15:00"
+      "21:00"
     ],
     "next_publish_utc": [
+      "2026-12-11T15:00:00Z",
+      "2026-12-12T15:00:00Z",
       "2026-12-11T12:00:00Z",
       "2026-12-11T18:00:00Z",
       "2026-12-10T12:00:00Z",
@@ -1145,6 +1147,29 @@
     ]
   },
   "videos": [
+    {
+      "video_file": "output_1796985468_captioned_1796985468.mp4",
+      "title": "[TEST] Maya cut my Wi-Fi, and the city fined her $3,500.",
+      "subreddit": "rant_confession_revenge",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "4843030192585282",
+      "url": "https://www.facebook.com/1272041649331476/videos/4843030192585282",
+      "posted_at": "2026-12-11T10:42:58Z",
+      "hook_score": 26
+    },
+    {
+      "video_file": "output_1796985468_captioned_1796985468.mp4",
+      "title": "[TEST] Maya cut my Wi-Fi, and the city fined her $3,500.",
+      "subreddit": "rant_confession_revenge",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "btb3Sax14_A",
+      "url": "https://youtu.be/btb3Sax14_A",
+      "posted_at": "2026-12-11T10:38:54Z",
+      "family": "20261113-021438-rant_confession_revenge-a-corner-shop-that-runs-on-one-till",
+      "hook_score": 26
+    },
     {
       "video_file": "output_1796835037_captioned_1796835037.mp4",
       "title": "[FULL STORY] \"His one cruel comment shattered me—now I’m trapped in a nightmare I can’t escape.\"",
