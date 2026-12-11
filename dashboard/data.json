@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T15:17:45Z",
+  "generated_at": "2026-12-11T17:45:28Z",
   "total_stories": 367,
   "unused_stories": 125,
   "used_stories": 242,
@@ -37,12 +37,12 @@
       "unused": 11
     },
     {
-      "name": "relationship_advice",
+      "name": "AmItheAsshole",
       "total": 11,
       "unused": 11
     },
     {
-      "name": "AmItheAsshole",
+      "name": "relationship_advice",
       "total": 11,
       "unused": 11
     },
@@ -52,17 +52,17 @@
       "unused": 9
     },
     {
-      "name": "AITAH",
-      "total": 5,
-      "unused": 5
-    },
-    {
       "name": "EntitledPeople",
       "total": 5,
       "unused": 5
     },
     {
       "name": "TalesFromTheFrontDesk",
+      "total": 5,
+      "unused": 5
+    },
+    {
+      "name": "AITAH",
       "total": 5,
       "unused": 5
     },
@@ -873,25 +873,26 @@
     }
   ],
   "schedule": {
-    "next_index": 275
+    "next_index": 276
   },
   "youtube": {
     "privacy": "public",
     "slots": [
+      "15:00",
       "23:00",
       "21:00",
-      "15:00",
       "12:00",
       "18:00",
       "03:00"
     ],
     "next_publish_utc": [
+      "2026-12-12T15:00:00Z",
+      "2026-12-13T15:00:00Z",
       "2026-12-11T23:00:00Z",
       "2026-12-12T23:00:00Z",
       "2026-12-11T21:00:00Z",
       "2026-12-12T21:00:00Z",
       "2026-12-11T15:00:00Z",
-      "2026-12-12T15:00:00Z",
       "2026-12-11T12:00:00Z",
       "2026-12-11T18:00:00Z",
       "2026-12-10T12:00:00Z",
@@ -1152,6 +1153,31 @@
   },
   "videos": [
     {
+      "video_file": "output_1797010888_captioned_1797010888.mp4",
+      "title": "[FULL STORY] Maya cut my Wi-Fi, and the city fined her $3,500.",
+      "subreddit": "rant_confession_revenge",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "1140352668988863",
+      "url": "https://www.facebook.com/1272041649331476/videos/1140352668988863",
+      "posted_at": "2026-12-11T17:45:28Z",
+      "hook_score": 26,
+      "publish_at": "2026-12-12T15:00:00Z"
+    },
+    {
+      "video_file": "output_1797010888_captioned_1797010888.mp4",
+      "title": "[FULL STORY] Maya cut my Wi-Fi, and the city fined her $3,500.",
+      "subreddit": "rant_confession_revenge",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "zplYtMUlEtM",
+      "url": "https://youtu.be/zplYtMUlEtM",
+      "posted_at": "2026-12-11T17:42:31Z",
+      "family": "20261113-021438-rant_confession_revenge-a-corner-shop-that-runs-on-one-till",
+      "hook_score": 26,
+      "publish_at": "2026-12-12T15:00:00Z"
+    },
+    {
       "video_file": "output_1797002058_captioned_1797002058.mp4",
       "title": "[TEST] I unplugged the router because game night mattered, and I owe $3,500.",
       "subreddit": "rant_confession_revenge",
@@ -1160,18 +1186,6 @@
       "video_id": "1535828795072690",
       "url": "https://www.facebook.com/1272041649331476/videos/1535828795072690",
       "posted_at": "2026-12-11T15:17:45Z",
-      "hook_score": 26
-    },
-    {
-      "video_file": "output_1797002058_captioned_1797002058.mp4",
-      "title": "[TEST] I unplugged the router because game night mattered, and I owe $3,500.",
-      "subreddit": "rant_confession_revenge",
-      "platform": "youtube",
-      "status": "posted",
-      "video_id": "J0Grofu7qiI",
-      "url": "https://youtu.be/J0Grofu7qiI",
-      "posted_at": "2026-12-11T15:15:12Z",
-      "family": "20261113-021438-rant_confession_revenge-a-corner-shop-that-runs-on-one-till",
       "hook_score": 26
     },
     {
@@ -1255,6 +1269,18 @@
       "posted_at": "2026-12-08T14:55:27Z",
       "hook_score": 26,
       "publish_at": "2026-12-08T23:00:00Z"
+    },
+    {
+      "video_file": "output_1797002058_captioned_1797002058.mp4",
+      "title": "[TEST] I unplugged the router because game night mattered, and I owe $3,500.",
+      "subreddit": "rant_confession_revenge",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "J0Grofu7qiI",
+      "url": "https://youtu.be/J0Grofu7qiI",
+      "posted_at": "2026-12-11T15:15:12Z",
+      "family": "20261113-021438-rant_confession_revenge-a-corner-shop-that-runs-on-one-till",
+      "hook_score": 26
     },
     {
       "video_file": "output_1796737249_captioned_1796737249.mp4",
