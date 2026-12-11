@@ -56,6 +56,20 @@ not (same pattern as `AUTOMATION_PAUSED`, `TIKTOK_ENABLED`, `YOUTUBE_PRIVACY`).
 Then: set `FORGE_MODE` to `on`, commit, push. The next scheduled batch 1 (or a manual
 `batch=1, chained=true`) starts a forged day.
 
+### Running it as a TEST day
+
+A first run should not publish, so dispatch batch 1 with `test=true` (and
+`chained=true`, so batches 2 and 3 follow). `test` sets `DEBUG_MODE=True`, which the
+pipeline already uses for this:
+
+- every upload title carries the `[TEST]` label,
+- YouTube uploads are forced **private**, and Facebook posts go out as page-admin
+  drafts,
+- no story is consumed (irrelevant here — a forged day reads no story).
+
+The chain passes `test` on to the later batches, so all three videos of the day are
+private. Batch 0 cannot be used for this: it has no account in forge mode.
+
 ## Who the title gate judges
 
 The spoken-hook bar (`hook_checker.WEAK_BELOW`, 25/100) is measured on the first twelve

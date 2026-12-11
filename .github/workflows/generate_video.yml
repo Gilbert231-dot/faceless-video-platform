@@ -37,6 +37,16 @@ on:
         required: false
         default: ''
         type: string
+      # Run the day as a TEST day. Sets DEBUG_MODE=True, which the pipeline already
+      # uses for exactly this: each title is labelled "[TEST]", no story is consumed,
+      # YouTube uploads are forced PRIVATE and Facebook posts go out as page-admin
+      # drafts. It is what a forged day needs to be seen end to end without
+      # publishing; the chain passes it on to the later batches of the same day.
+      test:
+        description: 'Internal: true = a TEST day (private uploads, [TEST] titles)'
+        required: false
+        default: 'false'
+        type: string
       # Escape hatch for a failed credential preflight: render anyway so the
       # finished video can be downloaded from the run's Artifacts and posted by
       # hand. Leave it 'false' — a normal run must never spend ElevenLabs
@@ -216,12 +226,15 @@ jobs:
           # scheduled run), which is what tells forge_mode.py to pick and record the
           # day's family instead of using one it was handed.
           echo "FORGE_FAMILY=${{ inputs.family }}" >> $GITHUB_ENV
-          # Batch 0 = test mode (stories NOT consumed)
-          if [ "$BATCH_NUM" == "0" ]; then
+          # Batch 0 = test mode (stories NOT consumed). A forged TEST day asks for the
+          # same mode from batch 1, because batch 0 has no account to render there.
+          if [ "$BATCH_NUM" == "0" ] || [ "${{ inputs.test }}" == "true" ]; then
             echo "DEBUG_MODE=True" >> $GITHUB_ENV
           else
             echo "DEBUG_MODE=False" >> $GITHUB_ENV
           fi
+          # Carried to the later batches of the same day by the chain step.
+          echo "TEST_DAY=${{ inputs.test }}" >> $GITHUB_ENV
           echo "FAST_MODE=True" >> $GITHUB_ENV
           # BACKGROUND render quality (video_compile.py): maximum quality.
           # CRF 15 is near-visually-lossless; preset=veryslow squeezes the
@@ -1090,7 +1103,8 @@ jobs:
               --ref "$REF" \
               -f batch="$NEXT_BATCH" \
               -f chained=true \
-              -f family="${FORGE_FAMILY:-}"
+              -f family="${FORGE_FAMILY:-}" \
+              -f test="${TEST_DAY:-false}"
           }
 
           # REST API fallback: returns HTTP 204 (empty body) on a successful
@@ -1101,7 +1115,7 @@ jobs:
               -H "Accept: application/vnd.github+json" \
               -H "X-GitHub-Api-Version: 2022-11-28" \
               "$API/dispatches" \
-              -d "{\"ref\":\"$REF\",\"inputs\":{\"batch\":\"$NEXT_BATCH\",\"chained\":\"true\",\"family\":\"${FORGE_FAMILY:-}\"}}"
+              -d "{\"ref\":\"$REF\",\"inputs\":{\"batch\":\"$NEXT_BATCH\",\"chained\":\"true\",\"family\":\"${FORGE_FAMILY:-}\",\"test\":\"${TEST_DAY:-false}\"}}"
           }
 
           for attempt in 1 2 3; do
