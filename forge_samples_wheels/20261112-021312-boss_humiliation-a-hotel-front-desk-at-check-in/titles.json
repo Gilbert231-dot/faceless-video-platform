@@ -1,18 +1,20 @@
 {
   "titles": {
-    "origin": "I lost overtime over his missing parcel, and the audit cleared me.",
+    "origin": "I lost my overtime over a missing parcel, then the audit cleared me.",
     "villain": "I blamed Ethan because the launch mattered, and nobody trusts me now.",
     "bystander": "At the desk I heard Jade blame Ethan for the parcel"
   },
   "audit": {
     "origin": {
-      "title": "I lost overtime over his missing parcel, and the audit cleared me.",
-      "chars": 66,
-      "words": 12,
+      "title": "I lost my overtime over a missing parcel, then the audit cleared me.",
+      "chars": 68,
+      "words": 13,
       "hook_hits": [],
       "bracket_tag": "",
       "label_hit": "",
       "first_person": true,
+      "hook_score": 26,
+      "hook_ok": true,
       "outcome_hits": [
         "cleared me"
       ],
@@ -28,6 +30,8 @@
       "bracket_tag": "",
       "label_hit": "",
       "first_person": true,
+      "hook_score": 13,
+      "hook_ok": false,
       "admission": true,
       "excuse": true,
       "cost": true,
@@ -45,6 +49,8 @@
       "bracket_tag": "",
       "label_hit": "",
       "first_person": true,
+      "hook_score": 13,
+      "hook_ok": false,
       "drama_hits": [],
       "observer": true,
       "issues": [],
@@ -52,12 +58,28 @@
     },
     "accounts": 3,
     "violations": 0,
-    "ok": true
+    "ok": true,
+    "hook": {
+      "bar": 25,
+      "ok": true,
+      "weak": [],
+      "below_bar": [
+        "villain",
+        "bystander"
+      ],
+      "gated": [
+        "origin"
+      ]
+    }
   },
   "pass": {
     "applied": false,
     "violations_before": 0,
     "issues": [],
-    "reason": "audit clean - no repair needed"
+    "reason": "audit clean - no repair needed",
+    "retitled": "2026-12-11 hand rewrite, narrator only",
+    "reasons": [
+      "narrator opener scored 13/100 when spoken"
+    ]
   }
 }

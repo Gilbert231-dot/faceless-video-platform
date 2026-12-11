@@ -29,6 +29,14 @@ on:
         required: false
         default: 'false'
         type: string
+      # Set ONLY by the previous batch's chain step. It carries the forged family
+      # batch 1 picked into batches 2 and 3, so one day cannot render two families
+      # even when the state push that records the pick is late or lost.
+      family:
+        description: 'Internal: the forged family batch 1 picked (do not set by hand)'
+        required: false
+        default: ''
+        type: string
       # Escape hatch for a failed credential preflight: render anyway so the
       # finished video can be downloaded from the run's Artifacts and posted by
       # hand. Leave it 'false' — a normal run must never spend ElevenLabs
@@ -204,6 +212,10 @@ jobs:
             BATCH_NUM="${{ inputs.batch }}"
           fi
           echo "BATCH_NUM=$BATCH_NUM" >> $GITHUB_ENV
+          # The forged family the chain carried in. Empty on batch 1 (and on a
+          # scheduled run), which is what tells forge_mode.py to pick and record the
+          # day's family instead of using one it was handed.
+          echo "FORGE_FAMILY=${{ inputs.family }}" >> $GITHUB_ENV
           # Batch 0 = test mode (stories NOT consumed)
           if [ "$BATCH_NUM" == "0" ]; then
             echo "DEBUG_MODE=True" >> $GITHUB_ENV
@@ -428,6 +440,23 @@ jobs:
       # preset veryfast instead of medium), so 2 videos fit comfortably inside
       # the 360-min job limit. If you raise the count, prefer running several
       # workflow_dispatch runs in parallel over raising count in one run.
+      # Batch 1 picks the day's family HERE - after the credential and footage stages
+      # have passed, so a run that cannot post never marks a family used - and before
+      # anything renders, so the name is known in time to hand it down the chain.
+      # forge_mode.py prints exactly one line, FORGE_FAMILY=<name>, made for
+      # $GITHUB_ENV; the readable detail goes to stderr. A step that cannot name the
+      # family fails the run: a day with no family must not start three renders it
+      # would have to throw away.
+      - name: Choose the day's forged family
+        run: |
+          if [ "$FORGE_MODE" != "on" ]; then
+            echo "ℹ️ Forge mode off - the Reddit story path picks its own story."
+            exit 0
+          fi
+          CHOSEN=$(python forge_mode.py --choose --batch "$BATCH_NUM")
+          echo "$CHOSEN" >> $GITHUB_ENV
+          echo "🧬 Family for this batch: ${CHOSEN#FORGE_FAMILY=}"
+
       - name: "Generate videos (${{ env.BATCH_NAME || 'Manual' }})"
         id: generate
         run: |
@@ -937,6 +966,7 @@ jobs:
             test_used_ids.json \
             clip_state.json \
             clip_quality.json \
+            forge_days.json \
             tiktok_schedule_state.json \
             youtube_schedule_state.json \
             video_history.json \
@@ -1059,7 +1089,8 @@ jobs:
               --repo "$GITHUB_REPOSITORY" \
               --ref "$REF" \
               -f batch="$NEXT_BATCH" \
-              -f chained=true
+              -f chained=true \
+              -f family="${FORGE_FAMILY:-}"
           }
 
           # REST API fallback: returns HTTP 204 (empty body) on a successful
@@ -1070,7 +1101,7 @@ jobs:
               -H "Accept: application/vnd.github+json" \
               -H "X-GitHub-Api-Version: 2022-11-28" \
               "$API/dispatches" \
-              -d "{\"ref\":\"$REF\",\"inputs\":{\"batch\":\"$NEXT_BATCH\",\"chained\":\"true\"}}"
+              -d "{\"ref\":\"$REF\",\"inputs\":{\"batch\":\"$NEXT_BATCH\",\"chained\":\"true\",\"family\":\"${FORGE_FAMILY:-}\"}}"
           }
 
           for attempt in 1 2 3; do

@@ -2891,13 +2891,20 @@ def measure_commentary(texts: dict, accounts=("origin",)) -> dict:
     return out
 
 
-def publish_blockers(manifest: dict) -> list:
+def publish_blockers(manifest: dict, account: str | None = None) -> list:
     """The measured verdicts that outrank the critic, in a fixed order.
 
     `publishable` used to be whatever the model critic said, plus three local checks.
     A failing TITLE was measured and then ignored - the first family shipped a
     blocker list of [] next to `titles.audit.villain.ok: false`. Everything that has
     been measured belongs here, so the flag cannot disagree with the report above it.
+
+    `account` scopes the spoken-hook blocker to the account a render actually speaks
+    ("origin", "villain_pov", "bystander_pov"). A day is three videos, and a flat
+    opener on one account's title must not refuse another's. Without it, the
+    family-level verdict holds every gated account (`_TITLE_HOOK_ACCOUNTS`, the
+    narrator only - see there for why); the shape rules stay family-wide either way,
+    because those are about the set, not a render.
     """
     blockers: list = []
     if (manifest.get("family_overlap") or {}).get("ok") is False:
@@ -2911,12 +2918,28 @@ def publish_blockers(manifest: dict) -> list:
     _co = manifest.get("commentary") or {}
     if _co.get("accounts") and not _co.get("ok"):
         blockers.append("commentary")
+    _on = manifest.get("onlooker_shape") or {}
+    if _on.get("accounts") and not _on.get("ok"):
+        blockers.append("onlooker_shape")
     _ct = manifest.get("continuity") or {}
     if _ct.get("accounts") and not _ct.get("ok"):
         blockers.append("continuity")
     _ta = (manifest.get("titles") or {}).get("audit") or {}
     if _ta and _ta.get("ok") is False:
         blockers.append("titles")
+    # A title can meet every rule above and still open weakly read aloud, so the spoken
+    # hook is its own blocker: the family is refused before a render is paid for, not
+    # after the pipeline's own hook check warns in a log nobody reads.
+    _hk = _ta.get("hook") or {}
+    if _hk:
+        if account is None:
+            _hook_blocked = _hk.get("ok") is False
+        else:
+            _key = _RENDER_TITLE_KEY.get(account, account)
+            _hook_blocked = (_key in _TITLE_HOOK_ACCOUNTS
+                             and (_ta.get(_key) or {}).get("hook_ok") is False)
+        if _hook_blocked:
+            blockers.append("title_hook")
     return blockers
 
 
@@ -3611,10 +3634,43 @@ _TITLE_OBSERVER_RE = re.compile(
 
 _TITLE_ACCOUNTS = ("origin", "villain", "bystander")
 
+# The accounts whose spoken title is held to the hook bar: the narrator, which is batch
+# 1. Every account's opener is still SCORED and recorded; only the narrator's can refuse
+# a render.
+#
+# Both other accounts are out because the scorer is built for the victim's register. Its
+# strong signals are "someone did something to ME", "my landlord / my ex", "sent her
+# church group after me" - a confession cannot earn them without turning into a victim's
+# line. Measured on the nine committed families, the villain's titles score 13/100 on
+# that bar for doing their job ("I put Baxter down because I was broke, and I lost my
+# licence"), and 7 of 9 would be refused for a defect of the scorer, not of the title: a
+# gate that refuses good work is not a gate. The onlooker is out for the same reason -
+# its rules ban exactly the outrage the scorer rewards.
+#
+# The villain is not left unchecked. Its title's own duty - the deed named first as an
+# act, then the excuse, then what it cost - is measured by _title_shape_issues and stays
+# a `titles` blocker for every render; the onlooker's shape rules do the same for its
+# line.
+_TITLE_HOOK_ACCOUNTS = ("origin",)
+
+# A render names its account by file ("villain_pov"); titles.json names it by POV.
+_RENDER_TITLE_KEY = {"villain_pov": "villain", "bystander_pov": "bystander"}
+
 
 def _title_clean(s: str) -> str:
     """One collapsed line, without the quotes a model likes to wrap a title in."""
     return " ".join((s or "").split()).strip(" \"'\u201c\u201d\u2018\u2019")
+
+
+def spoken_opener(title: str, body: str = "") -> str:
+    """The first ~12 words a render speaks: the title, then the account's own prose.
+
+    tasks.py speaks `"{title}. {script}"` and hook_checker scores its first twelve
+    words, so a title is only part of the opener. Measured the same way here, or the
+    gate would refuse a title the pipeline's own check would pass.
+    """
+    from hook_checker import _opening_of
+    return _opening_of("%s. %s" % (title, body) if body else title)
 
 
 def title_texts(raw) -> dict:
@@ -3923,7 +3979,7 @@ def _title_truth_lines(truth: dict | None) -> list:
 
 def _titles_audited(titles: dict, texts: dict, bible: dict | None) -> dict:
     """The shape audit plus the truth audit, as one verdict on this family."""
-    audit = title_audit(titles)
+    audit = title_audit(titles, texts)
     truth = title_truth_issues(titles, texts, bible)
     if truth:
         audit["truth"] = truth
@@ -3933,19 +3989,44 @@ def _titles_audited(titles: dict, texts: dict, bible: dict | None) -> dict:
     return audit
 
 
-def title_audit(titles: dict) -> dict:
-    """Score the three titles against their three duties.
+def title_audit(titles: dict, texts: dict | None = None) -> dict:
+    """Score the three titles against their three duties, and score them as spoken.
 
     Every rule here is one a listener would notice, and every one is counted rather
     than advised, because the writer scores its own work generously.
+
+    The title is also the first ~2 seconds the viewer HEARS, so each one is scored
+    by the pipeline's own hook checker - on `spoken_opener(title, prose)`, the same
+    first twelve words tasks.py scores - and reported under `hook`, apart from
+    `violations`: the first family satisfied every rule and still opened at 13/100.
+    `publish_blockers()` refuses such a render, so the mismatch is caught before it is
+    paid for rather than in its log.
+
+    `texts` is optional because the shape audit is about the titles on their own.
+    Without the prose only the title is scored, which is what every pre-existing
+    caller and test means by "the title's hook".
     """
+    from hook_checker import WEAK_BELOW, score_opening
+
     out: dict = {}
     violations = 0
+    hook_weak: list = []
     for account in _TITLE_ACCOUNTS:
         if account not in titles:
             continue
         title = titles[account]
         issues, facts = _title_shape_issues(title, account)
+        # Scored as it is spoken: title, then the account's first words. The onlooker's
+        # score is recorded for the record, but only the gated accounts can block.
+        hook = score_opening(spoken_opener(title, (texts or {}).get(account) or ""),
+                             verbose=False)
+        facts["hook_score"] = hook["score"]
+        facts["hook_ok"] = hook["score"] >= WEAK_BELOW
+        if account in _TITLE_HOOK_ACCOUNTS and not facts["hook_ok"]:
+            hook_weak.append("%s (%d/100)" % (account, hook["score"]))
+            # Kept for the repair call: the hits it already has are what a rewrite must
+            # not throw away, the flags are what to remove.
+            facts["hook_hits"] = {"strong": hook["strong"], "weak": hook["weak"]}
         if account == "origin":
             # Record what matched, not which pattern matched: the stored record then
             # shows the phrase that proved the ending ("banned him"), which is what
@@ -4039,6 +4120,14 @@ def title_audit(titles: dict) -> dict:
     out["accounts"] = len([a for a in _TITLE_ACCOUNTS if a in out])
     out["violations"] = violations
     out["ok"] = violations == 0
+    # Kept out of `violations`: a weak opener is a different measurement, and the shape
+    # rules (and every test that counts them) keep meaning what they always meant.
+    # `below_bar` records every account whose opener scored under the bar, including
+    # the ones that are never gated, so a record never reads as "nothing was low".
+    out["hook"] = {"bar": WEAK_BELOW, "ok": not hook_weak, "weak": hook_weak,
+                   "below_bar": [a for a in _TITLE_ACCOUNTS
+                                 if a in out and out[a].get("hook_ok") is False],
+                   "gated": [a for a in _TITLE_HOOK_ACCOUNTS if a in out]}
     return out
 
 
@@ -4061,9 +4150,45 @@ def title_shortfall(a: dict) -> int:
     return int(a.get("violations") or 0)
 
 
+def title_hook_shortfall(a: dict) -> int:
+    """How many gated openers (narrator, villain) are too flat to ship. 0 lands."""
+    return len((a.get("hook") or {}).get("weak") or [])
+
+
+def title_hook_issues(a: dict) -> list:
+    """The flat openers as edits, with the score and what the checker saw.
+
+    Same shape as title_issues(), so one repair call can fix the rules and the openers
+    together: a title can meet every rule and still spend its first two seconds on a
+    state of affairs nobody stops for. The bar is read from the audit itself, which
+    records it, so this file never has to know the pipeline's number.
+    """
+    named = {"origin": "the narrator's title", "villain": "the title of the person who "
+             "did it", "bystander": "the onlooker's title"}
+    bar = (a.get("hook") or {}).get("bar")
+    issues = []
+    for account in _TITLE_HOOK_ACCOUNTS:
+        facts = a.get(account) or {}
+        score = facts.get("hook_score")
+        if bar is None or score is None or score >= bar:
+            continue
+        # The finding only. How to fix it is in title_repair_prompts, once, because
+        # three titles with the same fault would otherwise repeat it three times.
+        line = "%s opens flat when it is spoken (%d/100)." % (named[account], score)
+        _hits = facts.get("hook_hits") or {}
+        if _hits.get("strong"):
+            line += " It earns points only for: %s." % "; ".join(_hits["strong"])
+        if _hits.get("weak"):
+            line += " It is flagged for: %s." % "; ".join(_hits["weak"])
+        issues.append(line)
+    return issues
+
+
 def title_prompts(texts: dict, style_card: dict | None,
                   onlookers: int = 0,
                   arch: dict | None = None) -> tuple[str, str]:
+    from hook_checker import WEAK_BELOW
+
     labels = {"origin": "THE NARRATOR'S ACCOUNT",
               "villain": "THE ACCOUNT OF THE PERSON WHO DID IT",
               "bystander": "THE ACCOUNT OF THE ONE WHO WATCHED"}
@@ -4122,6 +4247,11 @@ THE TITLE IS SPOKEN FIRST, so it is the opening line of the video:
 - ONE sentence, repeated in your head before you commit to it. Under {TITLE_MAX_CHARS} \
 characters and under {TITLE_MAX_WORDS} words.
 - First person, the way the account itself speaks.
+- The first words are the hook: every title here is scored as a spoken opener and \
+one under {WEAK_BELOW}/100 is refused. Open on the concrete wrong itself - the person \
+who did it and what they did, with the number, the price or the age where there is \
+one - never on a state of affairs, a feeling about it, or the paperwork that \
+followed. The duty below still decides what comes last.
 - A plain statement of what happened. No question marks, no exclamation marks, no \
 commands, no second person, no comparisons, no hype. In the title this overrides \
 the narration's rhetorical-question habit: a question is not a summary, and a \
@@ -4151,7 +4281,11 @@ def title_repair_prompts(titles: dict, issues: list) -> tuple[str, str]:
               "words, built only from facts already in the accounts - you invent no event, "
               "name or number, and an ending you add has to be one the accounts "
               "already state. You never add a comparison or a question. "
-              "You never label which account a title belongs to.")
+              "You never label which account a title belongs to. When a problem "
+              "says a title opens flat as a spoken line, rewrite its opening words so "
+              "the concrete wrong - who did it and what they did, with the number, the "
+              "price or the name - lands first, keep whatever the title already earns, "
+              "and keep every duty the line already met.")
     lines = []
     for account, title in titles.items():
         if account in _TITLE_ACCOUNTS:
@@ -4172,6 +4306,10 @@ def title_pass(gen, texts: dict, style_card: dict | None = None,
                bible: dict | None = None) -> tuple[dict, dict, dict]:
     """Write the titles and correct them once against the audit.
 
+    The pass corrects the rules and the spoken opener in the same call: a title that
+    meets every rule and still opens flat is bought one rewrite, and the rewrite is
+    kept only if it improves on the draft.
+
     Returns (titles, audit, info). A rejected rewrite keeps the first draft rather
     than the attempted fix, same contract as the other repair passes here.
     """
@@ -4186,12 +4324,15 @@ def title_pass(gen, texts: dict, style_card: dict | None = None,
             "reason": "title call failed: %s" % type(exc).__name__}
     titles = title_texts(raw)
     audit = _titles_audited(titles, texts, bible)
+    hook_issues = title_hook_issues(audit)
     info: dict = {"applied": False, "violations_before": title_shortfall(audit),
-                  "issues": title_issues(audit) + _title_truth_lines(audit.get("truth"))}
+                  "hook_before": title_hook_shortfall(audit),
+                  "issues": title_issues(audit) + _title_truth_lines(audit.get("truth"))
+                            + hook_issues}
     if not titles:
         info["reason"] = "no usable titles in the reply"
         return titles, audit, info
-    if info["violations_before"] == 0:
+    if info["violations_before"] == 0 and not hook_issues:
         info["reason"] = "audit clean - no repair needed"
         return titles, audit, info
 
@@ -4204,17 +4345,26 @@ def title_pass(gen, texts: dict, style_card: dict | None = None,
     fixed = {k: v for k, v in fixed.items() if k in titles}
     after = _titles_audited(fixed, texts, bible)
     n_after = title_shortfall(after)
+    h_after = title_hook_shortfall(after)
     info["violations_after"] = n_after
+    info["hook_after"] = h_after
     if len(fixed) < len(titles):
         info["reason"] = "rewrite dropped an account"
-    elif n_after >= info["violations_before"]:
-        info["reason"] = ("rewrite did not reduce the problems (%d -> %d)"
-                          % (info["violations_before"], n_after))
+    elif (n_after, h_after) >= (info["violations_before"], info["hook_before"]):
+        # Rules first, openers second: the rewrite is kept when it starts fewer titles
+        # on the rules, or holds them and lands more openers. Nothing else is a gain.
+        info["reason"] = ("rewrite did not improve on the first draft "
+                          "(problems %d -> %d, flat openers %d -> %d)"
+                          % (info["violations_before"], n_after,
+                             info["hook_before"], h_after))
     else:
-        info.update({"applied": True, "fixed": info["violations_before"] - n_after})
+        info.update({"applied": True,
+                     "fixed": info["violations_before"] - n_after,
+                     "hook_fixed": max(0, info["hook_before"] - h_after)})
         if verbose:
-            print("      \U0001f9f9 titles repair: problems %d -> %d"
-                  % (info["violations_before"], n_after))
+            print("      \U0001f9f9 titles repair: problems %d -> %d, flat openers "
+                  "%d -> %d" % (info["violations_before"], n_after,
+                                info["hook_before"], h_after))
         return fixed, after, info
     if verbose:
         print("      \u21bb title repair rejected (%s) - keeping the first draft"
@@ -4575,6 +4725,35 @@ def onlooker_shape_issues(a: dict) -> list:
                 % (a["onlooker_group_cues"],
                    "; ".join(a.get("onlooker_group_examples") or []))]
     return []
+
+
+def measure_onlooker_shape(texts: dict, scene: dict | None,
+                           accounts=("bystander_pov",)) -> dict:
+    """Whether the onlooker account speaks for the roster the bible gave it.
+
+    The peer of measure_length_contract() for the one account whose rules depend on
+    the casting: `onlooker_shape_issues()` says what is wrong, this says whether it is
+    wrong on the text that ships, in the same {accounts, ok, missed} shape the other
+    measured verdicts use. The run reports the cue count as a note; a note is not a
+    gate, and a group account with one cue is the wrong voice however many words it has.
+    """
+    out: dict = {"accounts": {}, "ok": True, "missed": []}
+    for acct in accounts:
+        body = (texts.get(acct) or "").strip()
+        if not body:
+            continue
+        a = onlooker_shape_stats(body, scene)
+        issues = onlooker_shape_issues(a)
+        out["accounts"][acct] = {
+            "onlookers": a["onlookers"], "mode": a["onlooker_mode"],
+            "lead": a["onlooker_lead"],
+            "group_cues": a["onlooker_group_cues"],
+            "group_examples": a["onlooker_group_examples"],
+            "needs": ONLOOKER_GROUP_MIN_CUES,
+            "issues": issues, "ok": not issues}
+    out["missed"] = [a for a, v in out["accounts"].items() if not v["ok"]]
+    out["ok"] = not out["missed"]
+    return out
 
 
 # ---------------------------------------------------------------------------
@@ -8985,6 +9164,72 @@ def _length_guard_once(gen, text: str, tag: str = "origin",
     return text, info
 
 
+def trim_to_band(text: str, lo: int, hi: int) -> tuple:
+    """Cut whole sentences until an over-length account is inside its band.
+
+    The deterministic half of the length guard. On the wheels run the onlooker was
+    drafted at 896 words and the two attempts came back at 891 and 866 - each was
+    rejected for still being over the ceiling, the original 896 was kept, and the
+    family could never be publishable however many times it was run. Asking a model to
+    cut 143 words is a request; this is what makes the ceiling a rule.
+
+    What it will not cut: the opening sentence (the hook), the last sentence (the
+    landing, which on these accounts is the closing question), or a sentence holding
+    the only copy of a number, price, time or name. A cut is taken only when the
+    account still carries every fact it had and still sits inside the band, so the
+    fallback can never leave a family worse off than keeping the draft.
+    """
+    words = len((text or "").split())
+    info: dict = {"applied": False, "before": words, "after": words,
+                  "cut_sentences": [], "cut_words": 0}
+    if not (text or "").strip() or words <= hi:
+        info["reason"] = "nothing to cut"
+        return text, info
+    wanted = protected_tokens(text)
+    blocks = [[s for s in split_sentences(p) if s.strip()]
+              for p in re.split(r"\n\s*\n", text.strip()) if p.strip()]
+    pos = [(pi, si) for pi, sents in enumerate(blocks) for si in range(len(sents))]
+    if len(pos) < 3:
+        info["reason"] = "too few sentences to cut safely"
+        return text, info
+    keep = {p: True for p in pos}
+
+    def _build() -> str:
+        parts = [" ".join(blocks[pi][si] for si in range(len(blocks[pi]))
+                          if keep[(pi, si)]) for pi in range(len(blocks))]
+        return "\n\n".join(p for p in parts if p)
+
+    total = words
+    # Opinion restates what just happened and the longest line buys the most words per
+    # cut, so commentary goes first and then the longest sentence that is only itself.
+    order = [p for p in pos if p not in (pos[0], pos[-1])]
+    order.sort(key=lambda p: (0 if commentary_sentence(blocks[p[0]][p[1]]) else 1,
+                              -len(blocks[p[0]][p[1]].split())))
+    for p in order:
+        if total <= hi:
+            break
+        sentence = blocks[p[0]][p[1]]
+        n = len(sentence.split())
+        if n < 5:
+            continue                     # a short line is this niche's rhythm, not fat
+        if total - n < lo:
+            continue                     # this cut alone would break the floor
+        keep[p] = False
+        if wanted <= protected_tokens(_build()):
+            total -= n
+            continue
+        keep[p] = True                   # the only place that fact appears
+    rebuilt = _build().strip()
+    after = len(rebuilt.split())
+    if after >= words or not (lo <= after <= hi):
+        info["reason"] = ("no sentence can be cut without dropping a fact, or the "
+                          "remaining ones leave the band")
+        return text, info
+    info.update({"applied": True, "after": after, "cut_words": words - after,
+                 "cut_sentences": [blocks[p[0]][p[1]] for p in pos if not keep[p]]})
+    return rebuilt, info
+
+
 def length_guard(gen, text: str, tag: str = "origin",
                  verbose: bool = True,
                  arch: dict | None = None, attempts: int = 2) -> tuple[str, dict]:
@@ -9039,6 +9284,21 @@ def length_guard(gen, text: str, tag: str = "origin",
                     "Attempt %d of %d." % (info.get("reason"), attempt + 1, attempts))
 
     words = len((out or "").split())
+    if words > hi:
+        # The ceiling is the one direction a model can decline twice: 891 and then 866
+        # on a 896-word onlooker, both rejected, both discarded, and the guard shipped
+        # the 896 out of contract. A sentence-level cut cannot invent or lose a fact, so
+        # it finishes the job here and the run report stops calling a missed band a note.
+        out, _tinfo = trim_to_band(out, lo, hi)
+        info["trimmed"] = _tinfo
+        if _tinfo.get("applied"):
+            words = int(_tinfo["after"])
+            info["applied"] = True
+            if verbose:
+                print("      \u2702\ufe0f %s length guard: cut %d words in %d sentence(s) "
+                      "to %d (%s of narration, band %s-%s)"
+                      % (tag, _tinfo["cut_words"], len(_tinfo["cut_sentences"]), words,
+                         minutes_label(words), minutes_label(lo), minutes_label(hi)))
     info["after"] = words
     info["short_by"] = max(0, lo - words)
     info["over_by"] = max(0, words - hi)
@@ -11918,6 +12178,23 @@ def selftest() -> int:
     check("length: a long draft is trimmed back into range",
           _info4["applied"] and _out4 == _good, str(_info4))
 
+    # The ceiling failure from the wheels run: an account at 896 words, two replies that
+    # each cut a little and stayed over, so both were thrown away and the 896 was kept.
+    _fat = ("I watched it happen from the doorway. "
+            + " ".join(["The same thing happened at the counter again."] * 100)
+            + " The man at the till counted $4,200 twice. Was that fair to her?")
+    _lo5, _hi5 = word_band("t")
+    check("length: the over-band fixture really is over the ceiling",
+          len(_fat.split()) > _hi5, f"{len(_fat.split())} words")
+    _g5 = _LenStub(" ".join(_fat.split()[:-9]))      # a cut, and still over
+    _out5, _info5 = length_guard(_g5, _fat, "t", verbose=False)
+    check("length: an account still over the ceiling is cut into it, not kept over",
+          _lo5 <= len(_out5.split()) <= _hi5 and _info5["trimmed"]["applied"],
+          str(_info5))
+    check("length: the cut keeps the landing, the figure and the opening",
+          _out5.rstrip().endswith("her?") and "$4,200" in _out5.split()
+          and _out5.split()[:6] == _fat.split()[:6], _out5[-80:])
+
     # the prompt the origin gets must state the same contract the guard enforces
     _origin_sys, _ = origin_prompts(_arch, _bible, _card)
     check("length: origin prompt states the contract it is held to",
@@ -13550,10 +13827,33 @@ def selftest() -> int:
                             "length_contract": {"accounts": {"x": {}}, "ok": False},
                             "filler": {"accounts": {"x": {}}, "ok": False},
                             "commentary": {"accounts": {"x": {}}, "ok": False},
+                            "onlooker_shape": {"accounts": {"x": {}}, "ok": False},
                             "continuity": {"accounts": {"x": {}}, "ok": False},
                             "titles": {"audit": {"ok": False}}})
           == ["family_overlap", "length_contract", "filler", "commentary",
-              "continuity", "titles"])
+              "onlooker_shape", "continuity", "titles"])
+
+    # The onlooker's voice is gated on the bible's casting rather than left as a note
+    # in the run report: a group account with one plural is wrong however it measures.
+    _grp = measure_onlooker_shape({"bystander_pov": "I watched it happen. We saw it all."},
+                                  {"onlookers": 3, "lead": "Ada"})
+    _solo = measure_onlooker_shape({"bystander_pov": "I watched it happen from the door."},
+                                   {"onlookers": 1, "lead": "Ada"})
+    _enough = measure_onlooker_shape(
+        {"bystander_pov": "We saw it. The rest of us said nothing. The rest of us left."},
+        {"onlookers": 3})
+    _absent = measure_onlooker_shape({"origin": "I watched it happen."}, {})
+    check("onlooker: a group account short of its cues is refused, not noted",
+          not _grp["ok"] and _grp["missed"] == ["bystander_pov"]
+          and publish_blockers({"onlooker_shape": _grp}) == ["onlooker_shape"], str(_grp))
+    check("onlooker: a solo account has no cues to pay and is clean",
+          _solo["ok"] and _solo["accounts"]["bystander_pov"]["mode"] == "solo", str(_solo))
+    check("onlooker: two distinct cues are enough for a group account",
+          _enough["ok"]
+          and _enough["accounts"]["bystander_pov"]["group_cues"] >= ONLOOKER_GROUP_MIN_CUES,
+          str(_enough))
+    check("onlooker: a family with no onlooker account is not blocked for it",
+          _absent["ok"] and publish_blockers({"onlooker_shape": _absent}) == [], str(_absent))
 
     # sentence openers must never become "facts a rewrite may not drop"
     _pt = protected_tokens("And it rained all night. But the leak stayed. And nobody "
@@ -14523,7 +14823,10 @@ def selftest() -> int:
               manifest["overall"] == 8.5, str(manifest.get("overall")))
         check("manifest withholds publishable from a family outside its contract",
               manifest["publishable"] is False
-              and manifest.get("publishable_blocked_by") == ["length_contract"]
+              # The stub's canned titles are not written to land a hook, so the spoken
+              # opener is measured weak as well - both real failures are named, in order.
+              and manifest.get("publishable_blocked_by") == ["length_contract",
+                                                             "title_hook"]
               and manifest.get("publishable_withheld") is True,
               str(manifest.get("publishable_blocked_by")))
         check("arc: a family whose locator reply is unusable still records the check",
@@ -14537,7 +14840,8 @@ def selftest() -> int:
         # optional "origin:length" call. Filtered rather than pinned, or this fixture
         # breaks every time the contract changes.
         _stages = [t for t in stub.seen_tags if not str(t).endswith(":length")
-                   and not str(t).endswith(":continuity")]
+                   and not str(t).endswith(":continuity")
+                   and not str(t).endswith(":repair")]
         # The arc locator is part of a family run now. The stub's reply to it is prose,
         # so it is recorded as unusable and no arc:repair call follows - which is also
         # the behaviour that keeps a bad locator from costing a family its draft.
@@ -14547,6 +14851,8 @@ def selftest() -> int:
               str(stub.seen_tags))
         check("the titles are written beside the stories",
               (out / "titles.json").exists())
+        check("a family whose titles open flat is sent back once for a rewrite",
+              stub.seen_tags.count("titles:repair") == 1, str(stub.seen_tags))
         check("the manifest records the titles",
               bool(((manifest.get("titles") or {}).get("final") or {}).get("origin")),
               str(manifest.get("titles")))
@@ -14558,7 +14864,8 @@ def selftest() -> int:
               not (Path(tmp) / "villain-only" / "bystander_pov.md").exists())
         check("povs filter still ran 5 stages",
               len([t for t in stub2.seen_tags if not str(t).endswith(":length")
-                   and not str(t).endswith(":continuity")]) == 5,
+                   and not str(t).endswith(":continuity")
+                   and not str(t).endswith(":repair")]) == 5,
               str(stub2.seen_tags))
         _no_t = _StubGenerator("clean text. no stock here.")
         run_family(_no_t, "boss_humiliation", Path(tmp) / "no-titles",
@@ -14976,6 +15283,20 @@ def selftest() -> int:
     check("titles: a clean set has a zero shortfall", title_shortfall(_t_ok) == 0)
     check("titles: the narrator's title is scored for first person",
           _t_ok["origin"]["first_person"] is True)
+    # The spoken opener is measured apart from the rules: a title can pass every one of
+    # them and still open weakly when it is read aloud, which is what shipped first.
+    _t_flat_hook = title_audit({"origin": "I lost overtime over his missing parcel, "
+                                         "and the audit cleared me."})
+    check("titles: a weak spoken opener is measured, not passed",
+          _t_flat_hook["ok"] is True and _t_flat_hook["hook"]["ok"] is False
+          and _t_flat_hook["origin"]["hook_score"] < 25, str(_t_flat_hook["hook"]))
+    check("titles: a weak spoken opener is its own blocker",
+          publish_blockers({"titles": {"audit": _t_flat_hook}}) == ["title_hook"],
+          str(publish_blockers({"titles": {"audit": _t_flat_hook}})))
+    _t_loud_hook = title_audit({"origin": "My landlord tried to evict me over a plant"})
+    check("titles: an opening that lands passes the hook check",
+          _t_loud_hook["hook"]["ok"] is True
+          and _t_loud_hook["origin"]["hook_score"] >= 25, str(_t_loud_hook["hook"]))
     _t_noend = title_audit({**_t_good,
                             "origin": "I paid the rent for years and my landlord ignored it"})
     check("titles: a title that names no ending is sent back",
@@ -15199,6 +15520,8 @@ def selftest() -> int:
     _t_words = title_prompts({"origin": "a", "villain": "b", "bystander": "c"}, None)[0]
     check("titles: the writer is told to name how it ended",
           "the vindication in plain words" in _t_words)
+    check("titles: the writer is told the title is scored as a spoken opener",
+          "scored as a spoken opener" in _t_words)
     check("titles: the villain title leads with the admission",
           "admission comes first and the excuse second" in _t_words)
     check("titles: and is told to close on what it cost them",
@@ -15219,9 +15542,95 @@ def selftest() -> int:
           len(_t_stub_titles) == 3 and title_audit(_t_stub_titles)["ok"],
           str(_t_stub_titles) + " " + str(title_issues(title_audit(_t_stub_titles))))
     _t_tt, _t_ta, _t_ti = title_pass(_t_stub, _t_good, None, verbose=False)
-    check("titles: a clean set needs no repair call",
+    check("titles: a flat opener buys a repair call, and an identical rewrite is refused",
           len(_t_tt) == 3 and _t_ti["applied"] is False
-          and _t_ti["violations_before"] == 0, str(_t_ti))
+          and _t_ti["violations_before"] == 0
+          and "titles:repair" in _t_stub.seen_tags, str(_t_ti))
+    check("titles: a landing opener is not sent to the repair call",
+          title_hook_issues(_t_loud_hook) == [], str(title_hook_issues(_t_loud_hook)))
+
+    # The opener is scored as the render speaks it: the title, then the account's own
+    # first words. Measured on the title alone, a short flat title is refused even when
+    # the line it opens into would pass - the false failure this fixes.
+    _t_short = "At the desk I said nothing"
+    _t_short_title = title_audit({"origin": _t_short})
+    _t_short_spoken = title_audit(
+        {"origin": _t_short},
+        {"origin": "My boss screamed at the clerk and told me to stay quiet."})
+    check("titles: the spoken opener is the title, then the account's first words",
+          spoken_opener(_t_short, "My boss screamed").split()[2:6]
+          == ["desk", "I", "said", "nothing."],
+          spoken_opener(_t_short, "My boss screamed"))
+    check("titles: a title that only lands with its prose is measured that way",
+          _t_short_title["hook"]["ok"] is False
+          and _t_short_spoken["hook"]["ok"] is True
+          and _t_short_spoken["origin"]["hook_score"] == 39,
+          "%s / %s" % (_t_short_title["hook"], _t_short_spoken["hook"]))
+
+    # The gate is per render: a day is three videos, and a flat opener on one account
+    # must not refuse another's. The onlooker is not gated at all - its duty is the light
+    # witness line, and the hook vocabulary rewards exactly the outrage its rules ban.
+    _t_scope = title_audit({**_t_good,
+                            "villain": "I blamed Ethan because the launch mattered, "
+                                       "and nobody trusts me now.",
+                            "bystander": "At the desk I heard Jade blame Ethan for "
+                                         "the parcel"})
+    check("titles: the narrator's render passes on the narrator's opener",
+          publish_blockers({"titles": {"audit": _t_scope}}, account="origin") == [],
+          str(publish_blockers({"titles": {"audit": _t_scope}}, account="origin")))
+    # The villain is scored and recorded, never gated: the hook bar's signals are the
+    # victim's, and a confession cannot earn them honestly (see _TITLE_HOOK_ACCOUNTS).
+    # Its own title duty is a `titles` blocker, which is what still refuses a bad one.
+    check("titles: the villain's flat opener is recorded and never gated",
+          _t_scope["villain"]["hook_ok"] is False
+          and _t_scope["hook"]["gated"] == ["origin"]
+          and publish_blockers({"titles": {"audit": _t_scope}},
+                               account="villain_pov") == []
+          and publish_blockers({"titles": {"audit": _t_scope}}) == [],
+          str(_t_scope["hook"]))
+    check("titles: a low opener is named in below_bar whether gated or not",
+          _t_scope["hook"]["below_bar"] == ["villain", "bystander"],
+          str(_t_scope["hook"]))
+    check("titles: the onlooker's opener is recorded, never gated",
+          _t_scope["bystander"]["hook_ok"] is False
+          and publish_blockers({"titles": {"audit": _t_scope}},
+                               account="bystander_pov") == [],
+          str(_t_scope["hook"]))
+
+    class _HookRepairStub(_StubGenerator):
+        """A draft that meets every rule and opens at 13/100, and a repair that lands."""
+
+        def __init__(self):
+            super().__init__("x")
+            self.repair_prompt = ""
+
+        def chat(self, system, user, **kw):
+            if "headline editor" in system:
+                self.seen_tags.append(kw.get("tag", ""))
+                self.repair_prompt = user
+                return ('{"origin": {"title": "My sister stole my rent for seven years '
+                        'and the court made her repay me"}, '
+                        '"villain": {"title": "I let her cover my shifts because I was '
+                        'drowning; it cost me my job"}, "bystander": {"title": "I heard '
+                        'about it in the hallway and said nothing"}}')
+            return super().chat(system, user, **kw)
+
+    _hr = _HookRepairStub()
+    _hr_titles, _hr_audit, _hr_info = title_pass(_hr, _t_good, None, verbose=False)
+    check("titles: a clean draft with flat openers is rewritten, not shipped",
+          _hr_info.get("applied") is True and _hr_info.get("violations_before") == 0,
+          str(_hr_info))
+    check("titles: the repair is told the score and what the checker saw",
+          "opens flat when it is spoken (13/100)" in _hr.repair_prompt
+          and "first-person stake" in _hr.repair_prompt, _hr.repair_prompt[:400])
+    check("titles: the landed opener is the one kept, and counted as a gain",
+          _hr_titles["origin"] == "My sister stole my rent for seven years and the "
+                                  "court made her repay me"
+          # The narrator is the only gated account, so there is one flat opener to
+          # fix and the repair lands it. The villain's and the onlooker's openers are
+          # scored and recorded, never gated, so they are not counted here at all.
+          and _hr_info.get("hook_before") == 1 and _hr_info.get("hook_after") == 0
+          and _hr_info.get("hook_fixed") == 1, str(_hr_info))
     check("titles: a bare string per account is accepted",
           title_texts({"origin": "I paid it", "villain": {"title": "I let her"},
                        "bystander": ""}) == {"origin": "I paid it", "villain": "I let her"})
@@ -15680,7 +16089,8 @@ def selftest() -> int:
               str(_fin.seen_tags))
         check("resume: only the missing stages were bought",
               [t for t in _fin.seen_tags if not str(t).endswith(":length")
-               and not str(t).endswith(":continuity")]
+               and not str(t).endswith(":continuity")
+               and not str(t).endswith(":repair")]
               == ["villain-pov", "titles", "critique"],
               str(_fin.seen_tags))
         check("resume: the story a resume kept is not rewritten",
@@ -15689,7 +16099,8 @@ def selftest() -> int:
               family_missing(_died) == [], str(family_missing(_died)))
         check("resume: the resumed family is judged like any other",
               _man.get("publishable") is False
-              and _man.get("publishable_blocked_by") == ["length_contract"],
+              and _man.get("publishable_blocked_by") == ["length_contract",
+                                                         "title_hook"],
               str(_man.get("publishable_blocked_by")))
         check("resume: the measurements from the first run came back",
               (_man.get("origin_audit") or {}).get("stock_phrase_total", 0) >= 1,

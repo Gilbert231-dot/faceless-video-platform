@@ -1,18 +1,20 @@
 {
   "titles": {
-    "origin": "Maya cut my Wi-Fi on game night, and the city fined her $3,500.",
+    "origin": "Maya cut my Wi-Fi, and the city fined her $3,500.",
     "villain": "I unplugged the router because game night mattered, and I owe $3,500.",
     "bystander": "The router died at the plug and I heard the stream cut out"
   },
   "audit": {
     "origin": {
-      "title": "Maya cut my Wi-Fi on game night, and the city fined her $3,500.",
-      "chars": 63,
-      "words": 13,
+      "title": "Maya cut my Wi-Fi, and the city fined her $3,500.",
+      "chars": 49,
+      "words": 10,
       "hook_hits": [],
       "bracket_tag": "",
       "label_hit": "",
       "first_person": true,
+      "hook_score": 26,
+      "hook_ok": true,
       "outcome_hits": [
         "fined her"
       ],
@@ -28,6 +30,8 @@
       "bracket_tag": "",
       "label_hit": "",
       "first_person": true,
+      "hook_score": 26,
+      "hook_ok": true,
       "admission": true,
       "excuse": true,
       "cost": true,
@@ -45,6 +49,8 @@
       "bracket_tag": "",
       "label_hit": "",
       "first_person": true,
+      "hook_score": 13,
+      "hook_ok": false,
       "drama_hits": [],
       "observer": true,
       "issues": [],
@@ -52,12 +58,27 @@
     },
     "accounts": 3,
     "violations": 0,
-    "ok": true
+    "ok": true,
+    "hook": {
+      "bar": 25,
+      "ok": true,
+      "weak": [],
+      "below_bar": [
+        "bystander"
+      ],
+      "gated": [
+        "origin"
+      ]
+    }
   },
   "pass": {
     "applied": false,
     "violations_before": 0,
     "issues": [],
-    "reason": "audit clean - no repair needed"
+    "reason": "audit clean - no repair needed",
+    "retitled": "2026-12-11 hand rewrite, narrator only",
+    "reasons": [
+      "narrator opener scored 13/100 when spoken"
+    ]
   }
 }

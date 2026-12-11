@@ -228,9 +228,15 @@ def main() -> int:
         print("  titles       %s" % ("pass" if _ta.get("ok") else
                                      "FAIL: %s" % ", ".join(_bad)))
         _hk = _ta.get("hook") or {}
+        _gated = _hk.get("gated") or []
         print("  spoken hook  %s (bar %s, gated: %s)"
               % ("pass" if _hk.get("ok") else "weak: %s" % ", ".join(_hk.get("weak") or []),
-                 _hk.get("bar"), ", ".join(_hk.get("gated") or []) or "none"))
+                 _hk.get("bar"), ", ".join(_gated) or "none"))
+        # Scored for every account, but only the narrator's score can refuse a render.
+        # Shown anyway, so a low opener is never hidden by the fact that it passes.
+        _below = [a for a in (_hk.get("below_bar") or []) if a not in _gated]
+        if _below:
+            print("  ...below bar  %s - recorded, not gated" % ", ".join(_below))
     _ct = manifest.get("continuity") or {}
     print("  continuity   %s" % ("run's failure kept: %d claim(s)"
                                  % (len(_ct.get("accounts") or {}))

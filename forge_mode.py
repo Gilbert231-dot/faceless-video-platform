@@ -18,13 +18,17 @@ metadata, upload, schedule and history steps. A family is refused before a frame
 rendered if `forge_recheck` measures a blocker, so the switch cannot ship a family
 the forge itself would not publish.
 
-The family is chosen once per day and recorded in `forge_days.json`, which the
-workflow pushes with its other state files - so batches 2 and 3 render the family
-batch 1 picked, and a re-run of any batch that day reuses it instead of spending a
-second family.
+The family is chosen once per day. Batch 1 picks the newest unused family and records
+it in `forge_days.json`, which the workflow commits back with its other state files.
+Batches 2 and 3 do not depend on that commit landing first: batch 1 hands the family
+name to the next batch as the `family` workflow input (read here as `FORGE_FAMILY`), so a
+slow or failed state push cannot make one day render two families. The ledger is what
+stops a family being picked again on a later day, and a re-run of any batch that day
+reuses the recorded family instead of spending a second one.
 
     python forge_mode.py --check                 # is the switch on? exit 0 = on
-    python forge_mode.py --plan                  # what would this batch render?
+    python forge_mode.py --choose --batch 1      # print FORGE_FAMILY=<name> for the chain
+    python forge_mode.py --plan --batch 2        # what would this batch render?
     python forge_mode.py --render --batch 2      # batch 2's video (called by CI)
     python forge_mode.py --selftest              # offline checks, spends nothing
 """
@@ -103,12 +107,30 @@ def _save_ledger(path, days) -> None:
     os.replace(tmp, path)  # atomic: a killed run leaves the old ledger, not half a file
 
 
+def _folder_of(root: Path, name: str) -> Path:
+    """The family folder a bare name or a ledger-style path points at.
+
+    The chain input carries only the folder name (that is all a dispatch needs); the
+    ledger stores `<families-dir>/<name>`, which still resolves on a runner, where the
+    checkout path differs every run. Both are accepted here.
+    """
+    raw = Path(str(name).strip().rstrip("/"))
+    if raw.is_absolute():
+        return raw
+    if (root / raw.name).is_dir():
+        return root / raw.name
+    return root.parent / raw
+
+
 def resolve(batch, today=None, families_dir=None, ledger_path=None,
-            write=False) -> tuple:
+            write=False, family=None) -> tuple:
     """Which family and account this batch renders. Returns (plan, error).
 
-    One family per day: the first batch of the day picks it and records it, the rest
-    read the record. Nothing is written unless `write` is set, so --plan is free.
+    One family per day. `family` is the name batch 1 passed down the chain; when it is
+    given it wins over the ledger, because it is the family that day is already
+    rendering anything for. Without it the first batch of the day picks the newest
+    unused family and records it, and the later batches read that record. Nothing is
+    written unless `write` is set, so --plan is free.
     """
     account = ACCOUNT_OF_BATCH.get(int(batch))
     if account is None:
@@ -118,7 +140,24 @@ def resolve(batch, today=None, families_dir=None, ledger_path=None,
     today = today or datetime.now(timezone.utc).strftime("%Y-%m-%d")
     root = Path(families_dir or FAMILIES)
     days = _load_ledger(ledger_path or LEDGER)
-    chosen = next((d for d in reversed(days) if d.get("date") == today), None)
+    named = str(family or "").strip()
+
+    if named:
+        folder = _folder_of(root, named)
+        missing = [f for f in REQUIRED if not (folder / f).exists()]
+        if not folder.is_dir() or missing:
+            return None, ("FORGE_FAMILY=%s is not a usable family under %s (%s)"
+                          % (named, root, "not a folder" if not folder.is_dir()
+                             else "missing " + ", ".join(missing)))
+        chosen = {"date": today, "folder": "%s/%s" % (root.name, folder.name)}
+        if write:
+            # One record per day: a batch handed a family replaces that day's pick
+            # rather than adding a second, so the day can only ever name one family.
+            kept = [d for d in days if d.get("date") != today]
+            _save_ledger(ledger_path or LEDGER,
+                         kept + [{"date": today, "folder": chosen["folder"]}])
+    else:
+        chosen = next((d for d in reversed(days) if d.get("date") == today), None)
 
     if chosen is None:
         used = {Path(d["folder"]).name for d in days}
@@ -151,7 +190,9 @@ def render(batch) -> int:
     broll_library/ to plan over, and the desktop planner is what `forge_render.py`
     already defaults to when run by hand.
     """
-    plan, error = resolve(batch, write=True)
+    # Batch 1 passed the family down the chain; on batch 1 itself this is empty and
+    # resolve() picks the day's family and records it.
+    plan, error = resolve(batch, write=True, family=os.environ.get("FORGE_FAMILY"))
     if error:
         print("\u274c %s" % error)
         print(json.dumps({"status": "error", "error": error}))
@@ -173,6 +214,23 @@ def render(batch) -> int:
     print(json.dumps({"status": status, "family": plan["family"],
                       "account": plan["account"], "batch": plan["batch"]}))
     return 0 if rc == 0 else 1
+
+
+def choose(batch) -> int:
+    """Name the day's family for the chain, as a line the workflow can keep.
+
+    Only `FORGE_FAMILY=<name>` goes to stdout, so the step appends it straight to
+    $GITHUB_ENV; everything a person reads goes to stderr. A day that cannot name its
+    family stops here, before three renders are paid for.
+    """
+    plan, error = resolve(batch, write=True, family=os.environ.get("FORGE_FAMILY"))
+    if error:
+        sys.stderr.write("\u274c %s\n" % error)
+        return 1
+    sys.stderr.write("\U0001f9ec forge mode: batch %d -> %s of %s\n"
+                     % (plan["batch"], plan["account"], plan["family"]))
+    print("FORGE_FAMILY=%s" % plan["family"])
+    return 0
 
 
 def selftest() -> int:
@@ -260,6 +318,39 @@ def selftest() -> int:
         check("a missing folder is refused with a usable message",
               plan is None and "no unused family" in err, err)
 
+        # The chain input is the authority for batches 2 and 3: batch 1 hands its
+        # family down, and the later batch must render THAT family whether or not the
+        # state push that records it has landed yet.
+        plan, err = resolve(2, today="2026-01-09", families_dir=root, ledger_path=ledger,
+                            write=True, family="20260101-000000-alpha")
+        check("a family handed down the chain is the one that renders",
+              err is None and plan["family"] == "20260101-000000-alpha"
+              and plan["account"] == "bystander_pov", (plan, err))
+        check("...and it becomes that day's single ledger record",
+              [d["folder"] for d in _load_ledger(ledger) if d["date"] == "2026-01-09"]
+              == ["families/20260101-000000-alpha"], _load_ledger(ledger))
+        plan, err = resolve(3, today="2026-01-09", families_dir=root, ledger_path=ledger,
+                            write=True, family="20260101-000000-alpha")
+        check("...so the villain renders the same family, not a second one",
+              err is None and plan["account"] == "villain_pov"
+              and len([d for d in _load_ledger(ledger)
+                       if d["date"] == "2026-01-09"]) == 1, _load_ledger(ledger))
+
+        plan, err = resolve(2, today="2026-01-09", families_dir=root, ledger_path=ledger,
+                            write=True, family="20260104-000000-broken")
+        check("a family handed down the chain is still checked, not trusted",
+              plan is None and "missing" in err, err)
+        plan, err = resolve(2, today="2026-01-09", families_dir=root, ledger_path=ledger,
+                            write=True, family="no-such-family")
+        check("a family name that is not on disk is refused",
+              plan is None and "not a usable family" in err, err)
+
+        # A stale or mistyped input must not silently fall back to another family.
+        plan, err = resolve(2, today="2026-01-09", families_dir=root, ledger_path=ledger,
+                            write=False, family="  ")
+        check("an empty chain input falls back to the day's record",
+              err is None and plan["family"] == "20260101-000000-alpha", (plan, err))
+
     print("\n%s" % ("\u2705 all forge_mode checks passed" if not failures
                     else "\u274c %d check(s) failed: %s" % (len(failures), failures)))
     return 0 if not failures else 1
@@ -268,6 +359,8 @@ def selftest() -> int:
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--check", action="store_true", help="exit 0 when the switch is on")
+    ap.add_argument("--choose", action="store_true",
+                    help="print FORGE_FAMILY=<name> for this batch (CI, before the render)")
     ap.add_argument("--plan", action="store_true",
                     help="print what this batch would render, spend nothing")
     ap.add_argument("--render", action="store_true", help="render this batch's video")
@@ -281,17 +374,20 @@ def main(argv=None) -> int:
         mode = switch()
         print("FORGE_MODE=%s" % mode)
         return 0 if mode == "on" else 1
-    if not (args.plan or args.render):
-        ap.error("one of --check, --plan, --render or --selftest is required")
+    if not (args.choose or args.plan or args.render):
+        ap.error("one of --check, --choose, --plan, --render or --selftest is required")
     if args.batch is None:
-        ap.error("--plan and --render need --batch")
+        ap.error("--choose, --plan and --render need --batch")
 
     if switch() != "on":
         print("forge mode is off - the Reddit story path runs unchanged.")
         return 0
 
+    if args.choose:
+        return choose(args.batch)
+
     if args.plan:
-        plan, error = resolve(args.batch)
+        plan, error = resolve(args.batch, family=os.environ.get("FORGE_FAMILY"))
         if error:
             print("\u274c %s" % error)
             return 1
@@ -299,6 +395,8 @@ def main(argv=None) -> int:
         print("batch        %d" % plan["batch"])
         print("account      %s (%s.md)" % (plan["account"], plan["account"]))
         print("family       %s" % plan["family"])
+        print("chain input  %s" % (os.environ.get("FORGE_FAMILY") or "none (this batch "
+                                                                  "picks and records it)"))
         print("folder       %s" % plan["folder"])
         print("(nothing rendered, nothing spent; forge_render re-runs the gate)")
         return 0
