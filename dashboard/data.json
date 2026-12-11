@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T19:25:43Z",
+  "generated_at": "2026-12-11T19:55:19Z",
   "total_stories": 367,
   "unused_stories": 125,
   "used_stories": 242,
@@ -878,14 +878,16 @@
   "youtube": {
     "privacy": "public",
     "slots": [
+      "12:00",
+      "18:00",
       "21:00",
       "15:00",
       "23:00",
-      "12:00",
-      "18:00",
       "03:00"
     ],
     "next_publish_utc": [
+      "2026-12-12T12:00:00Z",
+      "2026-12-12T18:00:00Z",
       "2026-12-11T21:00:00Z",
       "2026-12-12T21:00:00Z",
       "2026-12-12T15:00:00Z",
@@ -1165,19 +1167,6 @@
       "publish_at": "2026-12-11T21:00:00Z"
     },
     {
-      "video_file": "output_1797016988_captioned_1797016988.mp4",
-      "title": "[FULL STORY] The router died at the plug and I heard the stream cut out",
-      "subreddit": "rant_confession_revenge",
-      "platform": "youtube",
-      "status": "posted",
-      "video_id": "L7O5sXQRTys",
-      "url": "https://youtu.be/L7O5sXQRTys",
-      "posted_at": "2026-12-11T19:24:03Z",
-      "family": "20261113-021438-rant_confession_revenge-a-corner-shop-that-runs-on-one-till",
-      "hook_score": 13,
-      "publish_at": "2026-12-11T21:00:00Z"
-    },
-    {
       "video_file": "output_1797010888_captioned_1797010888.mp4",
       "title": "[FULL STORY] Maya cut my Wi-Fi, and the city fined her $3,500.",
       "subreddit": "rant_confession_revenge",
@@ -1271,6 +1260,31 @@
       "publish_at": "2026-12-09T15:00:00Z"
     },
     {
+      "video_file": "output_1796741651_captioned_1796741651.mp4",
+      "title": "[FULL STORY] When the granddaughter turned silent, I discovered a secret husband never knew.",
+      "subreddit": "EntitledPeople",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "122141683737447442",
+      "url": "https://www.facebook.com/reel/1200711905853427",
+      "posted_at": "2026-12-08T14:55:27Z",
+      "hook_score": 26,
+      "publish_at": "2026-12-08T23:00:00Z"
+    },
+    {
+      "video_file": "output_1797016988_captioned_1797016988.mp4",
+      "title": "[FULL STORY] The router died at the plug and I heard the stream cut out",
+      "subreddit": "rant_confession_revenge",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "L7O5sXQRTys",
+      "url": "https://youtu.be/L7O5sXQRTys",
+      "posted_at": "2026-12-11T19:24:03Z",
+      "family": "20261113-021438-rant_confession_revenge-a-corner-shop-that-runs-on-one-till",
+      "hook_score": 13,
+      "publish_at": "2026-12-11T21:00:00Z"
+    },
+    {
       "video_file": "output_1797010888_captioned_1797010888.mp4",
       "title": "[FULL STORY] Maya cut my Wi-Fi, and the city fined her $3,500.",
       "subreddit": "rant_confession_revenge",
@@ -1282,18 +1296,6 @@
       "family": "20261113-021438-rant_confession_revenge-a-corner-shop-that-runs-on-one-till",
       "hook_score": 26,
       "publish_at": "2026-12-12T15:00:00Z"
-    },
-    {
-      "video_file": "output_1796741651_captioned_1796741651.mp4",
-      "title": "[FULL STORY] When the granddaughter turned silent, I discovered a secret husband never knew.",
-      "subreddit": "EntitledPeople",
-      "platform": "facebook",
-      "status": "posted",
-      "video_id": "122141683737447442",
-      "url": "https://www.facebook.com/reel/1200711905853427",
-      "posted_at": "2026-12-08T14:55:27Z",
-      "hook_score": 26,
-      "publish_at": "2026-12-08T23:00:00Z"
     },
     {
       "video_file": "output_1797002058_captioned_1797002058.mp4",
