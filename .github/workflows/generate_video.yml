@@ -184,10 +184,11 @@ jobs:
           # chatterbox (free, local) unless the repo variable says otherwise.
           echo "TTS_ENGINE=${{ vars.TTS_ENGINE || 'chatterbox' }}" >> $GITHUB_ENV
           echo "TTS_DEVICE=cpu" >> $GITHUB_ENV
-          # The settled pace: 1.10x lands the narration at ~250 wpm, the rate the
-          # forge writes to. Read by config.py, so it reaches the renderer, the
-          # footage planning and the caption timing together.
-          echo "VOICE_SPEED=1.10" >> $GITHUB_ENV
+          # The settled pace: 1.12x lands the narration at ~255 wpm (1.10 landed at
+          # ~250; the 2026-12-12 "tiny bit faster" request). Read by config.py, so
+          # it reaches the renderer, the footage planning and the caption timing
+          # together. Pauses shrink slightly through config's PAUSE_KEEP_RATIO.
+          echo "VOICE_SPEED=1.12" >> $GITHUB_ENV
           if [ "${{ vars.TTS_ENGINE || 'chatterbox' }}" = "elevenlabs" ]; then
             echo "ELEVENLABS_API_KEY=${{ secrets.ELEVENLABS_API_KEY }}" >> $GITHUB_ENV
             # Fail fast if the paid engine is selected and its key is empty —
@@ -226,15 +227,34 @@ jobs:
           # scheduled run), which is what tells forge_mode.py to pick and record the
           # day's family instead of using one it was handed.
           echo "FORGE_FAMILY=${{ inputs.family }}" >> $GITHUB_ENV
+          # TEST_DAY is a committed FILE switch, not a dispatch input. An input lives
+          # for ONE run; the daily cron carries none, so on 2026-12-11 the cron that
+          # followed the test day uploaded that day's forged family PUBLIC (title
+          # without [TEST], scheduled at 15:00). The file is what makes "we want test
+          # videos" survive every later run - cron, chained or hand-dispatched -
+          # until somebody deletes it. Same pattern as FORGE_MODE / YOUTUBE_PRIVACY.
+          TEST_FILE=$(tr -d ' \r\n' < TEST_DAY 2>/dev/null || true)
+          case "$TEST_FILE" in
+            true|TRUE|True|1|yes|on) TEST_FILE=true ;;
+            *) TEST_FILE=false ;;
+          esac
           # Batch 0 = test mode (stories NOT consumed). A forged TEST day asks for the
           # same mode from batch 1, because batch 0 has no account to render there.
-          if [ "$BATCH_NUM" == "0" ] || [ "${{ inputs.test }}" == "true" ]; then
+          if [ "$BATCH_NUM" == "0" ] || [ "${{ inputs.test }}" == "true" ] \
+             || [ "$TEST_FILE" = "true" ]; then
+            TEST_DAY_VALUE=true
             echo "DEBUG_MODE=True" >> $GITHUB_ENV
           else
+            TEST_DAY_VALUE=false
             echo "DEBUG_MODE=False" >> $GITHUB_ENV
           fi
           # Carried to the later batches of the same day by the chain step.
-          echo "TEST_DAY=${{ inputs.test }}" >> $GITHUB_ENV
+          echo "TEST_DAY=$TEST_DAY_VALUE" >> $GITHUB_ENV
+          if [ "$TEST_DAY_VALUE" = "true" ]; then
+            echo "🧪 TEST RUN: titles get [TEST], YouTube stays PRIVATE, Facebook posts drafts."
+          else
+            echo "📣 PRODUCTION RUN: uploads follow YOUTUBE_PRIVACY set to '$(tr -d ' \r\n' < YOUTUBE_PRIVACY 2>/dev/null || echo private)'."
+          fi
           echo "FAST_MODE=True" >> $GITHUB_ENV
           # BACKGROUND render quality (video_compile.py): maximum quality.
           # CRF 15 is near-visually-lossless; preset=veryslow squeezes the
@@ -759,8 +779,15 @@ jobs:
           from video_history import record_video
 
           privacy = os.environ.get("YOUTUBE_PRIVACY_VALUE", "private")
-          print(f"🔒 YouTube privacy: {privacy}")
           videos = sorted(glob.glob("output/*_captioned_*.mp4")) or sorted(glob.glob("output/*.mp4"))
+
+          # LAST GATE BEFORE THE CHANNEL: a test run must never publish, whatever
+          # the schedule step calculated or YOUTUBE_PRIVACY says. This is the
+          # belt-and-braces twin of config.DEBUG_MODE, added after a cron run
+          # uploaded a test day's video publicly on 2026-12-11.
+          if os.environ.get("DEBUG_MODE", "").lower() == "true":
+              privacy = "private"
+          print(f"🔒 YouTube privacy: {privacy}")
 
           if not videos:
               print("❌ No videos were generated — the run produced nothing.")
@@ -771,6 +798,9 @@ jobs:
           # Pad if fewer times than videos
           while len(publish_times) < len(videos):
               publish_times.append(None)
+          if os.environ.get("DEBUG_MODE", "").lower() == "true" and any(publish_times):
+              print("🔒 TEST run: dropping the publish slots - private only.")
+              publish_times = [None] * len(videos)
 
           for video, publish_at in zip(videos, publish_times):
               metadata_path = video[:-4] + "_metadata.json"

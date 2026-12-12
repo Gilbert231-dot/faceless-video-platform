@@ -15,15 +15,34 @@ FAST_MODE = False  # Set to False for production quality
 # MODE SELECTION
 # ===========================
 
-# DEBUG_MODE is now controlled by the DEBUG_MODE environment variable
-# (the generate_video.yml workflow sets it from the `test_mode` input).
-# Defaults to False (production) when run locally.
-DEBUG_MODE = os.getenv("DEBUG_MODE", "False").lower() in ("true", "1", "yes")
+def _file_flag(name):
+    """True when a switch FILE in the repo root says so. Missing file = False."""
+    try:
+        with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), name),
+                  encoding="utf-8") as f:
+            raw = f.read()
+    except OSError:
+        return False
+    return raw.strip().lower() in ("true", "1", "yes", "on")
+
+
+# TEST_DAY is a committed FILE switch, not a dispatch input. An input lives for one
+# run; the daily cron has none, so on 2026-12-11 a test day's family was rendered and
+# uploaded PUBLIC by the next cron. While the file says true, EVERY run - cron,
+# chained or hand-dispatched - is a test run. Delete the file to publish for real.
+# (Same pattern as FORGE_MODE / YOUTUBE_PRIVACY / AUTOMATION_PAUSED.)
+TEST_DAY = _file_flag("TEST_DAY")
+
+# DEBUG_MODE = a test run: [TEST] titles, no story consumed, YouTube private,
+# Facebook drafts. The environment can also set it (batch 0 does, in the workflow).
+# Either source is enough, so a run that forgets the input cannot undo a test day.
+DEBUG_MODE = TEST_DAY or os.getenv("DEBUG_MODE", "False").lower() in ("true", "1", "yes")
 
 # Voice speed (used in video_compile and tasks). 1.06 was the calm baseline;
 # 1.08 at the first "tiny bit" request; 1.15 rendered 284 wpm and was judged too
-# rushed by ear. 1.10 is the settle point: measured on the shipped audio it lands
-# at ~250 wpm, the rate RANT_SHAPE_SPEC.md already writes to.
+# rushed by ear. 1.10 was the settle point (~250 wpm, the rate RANT_SHAPE_SPEC.md
+# writes to); 1.12 on 2026-12-12 is the second "tiny bit" request - about 2%
+# faster, ~255 wpm, which stays inside the spec's tolerance.
 # Captions are timed to this exact value (whisper timestamps are divided by
 # it) so they stay in sync no matter the value.
 #
@@ -31,7 +50,7 @@ DEBUG_MODE = os.getenv("DEBUG_MODE", "False").lower() in ("true", "1", "yes")
 # read WITHOUT editing this file - the value has to reach the renderer, the
 # footage planning and the caption timing, and the environment is the one place
 # all three read from.
-VOICE_SPEED = float(os.getenv("VOICE_SPEED", "1.10"))
+VOICE_SPEED = float(os.getenv("VOICE_SPEED", "1.12"))
 
 # ===========================
 # WHICH FOOTAGE CODECS RENDER DIRECTLY (one source of truth)
@@ -93,7 +112,10 @@ def codec_needs_staging(codec):
 # silence is trimmed fully. Set PAUSE_COMPRESS=False to disable.
 PAUSE_COMPRESS = True
 PAUSE_MIN_SEC = 0.28        # only pauses longer than this are shortened
-PAUSE_KEEP_RATIO = 0.30     # a 0.8s pause -> ~0.24s kept
+# 0.30 -> 0.25 on 2026-12-12: the same "tiny bit" request as the speed-up, and it
+# is a small step (a 0.8s pause keeps 0.20s, not 0.24s). The floor below still
+# keeps every shortened pause audible as a pause.
+PAUSE_KEEP_RATIO = 0.25     # a 0.8s pause -> ~0.20s kept
 PAUSE_MIN_KEPT_SEC = 0.10   # never keep less than this
 PAUSE_THRESHOLD = 0.01      # |sample| below this (of full scale) counts as silence
 
@@ -200,9 +222,10 @@ def platform_tags(platform, subreddit=""):
 # CAPTIONS SETTINGS
 # ===========================
 
-# Set to True to add captions to videos (uses fal.ai API)
-# Set to False to skip captions (saves money)
-USE_CAPTIONS = True  # Change to False if you want to save credits
+# Set to True to add captions to videos (burned in from the local whisper track).
+# Set to False to skip captions (saves the transcription pass).
+# Env-overridable (USE_CAPTIONS=0) for auditions that need to skip the whisper pass.
+USE_CAPTIONS = os.getenv("USE_CAPTIONS", "True").lower() in ("true", "1", "yes")
 
 # --- API Keys ---
 GROQ_API_KEY = os.getenv('GROQ_API_KEY')
@@ -364,6 +387,35 @@ def require_automation_active() -> None:
 
 if AUTOMATION_PAUSED:
     print("\u23f8\ufe0f " + automation_pause_reason())
+
+# ===========================
+# TEXT TO SPEECH ENGINE
+# ===========================
+# "chatterbox" is the free local engine (MIT licence, no account, no credits, clones a
+# voice from a short reference clip). "elevenlabs" is the paid API the pipeline used
+# before; it is kept as a switch so a voice can still be auditioned there, but nothing
+# here needs it and an unset ELEVENLABS_API_KEY no longer stops a run.
+TTS_ENGINE = os.getenv("TTS_ENGINE", "chatterbox").strip().lower()
+
+# cpu everywhere; "cuda" if a GPU is present (GitHub's runner has none).
+TTS_DEVICE = os.getenv("TTS_DEVICE", "cpu").strip().lower()
+
+# turbo = the small fast model (recommended on CPU); standard = the original one.
+TTS_MODEL = os.getenv("TTS_MODEL", "turbo").strip().lower()
+
+# Reference clips the local engine clones. 10-20 seconds of clean speech each; the
+# model only reads the first 10-15 s. Missing files are not fatal - the engine speaks
+# in the voice that ships with the model and says so once.
+TTS_REF_MALE = os.getenv("TTS_REF_MALE", "assets/voices/male.wav")
+TTS_REF_FEMALE = os.getenv("TTS_REF_FEMALE", "assets/voices/female.wav")
+
+# Chunk size for the local engine. The model truncates its input at its token limit,
+# so a whole narration has to be spoken in pieces and joined; ~200 characters keeps
+# each piece well inside the window and inside one breath.
+TTS_CHUNK_CHARS = int(os.getenv("TTS_CHUNK_CHARS", "200"))
+
+# Quality of the mp3 the local engine hands downstream (ffmpeg -q:a scale, 2 ≈ 190k).
+TTS_MP3_QUALITY = os.getenv("TTS_MP3_QUALITY", "2")
 
 # --- Optional: Fallback if API keys are missing ---
 if not GROQ_API_KEY:
