@@ -58,17 +58,29 @@ Then: set `FORGE_MODE` to `on`, commit, push. The next scheduled batch 1 (or a m
 
 ### Running it as a TEST day
 
-A first run should not publish, so dispatch batch 1 with `test=true` (and
-`chained=true`, so batches 2 and 3 follow). `test` sets `DEBUG_MODE=True`, which the
-pipeline already uses for this:
+Testing is a **committed file**, `TEST_DAY` (repo root), exactly like `FORGE_MODE`:
+while it says `true`, every run is a test run. Delete the file (or set it to `false`),
+commit and push to publish for real again.
+
+Why a file and not the `test` input: an input lives for one run, so on 2026-12-11 the
+test day's three videos were uploaded private, and then the next **scheduled** run —
+no input, `FORGE_MODE` still on — rendered the same family again and uploaded it
+**public**. A file cannot be forgotten by the cron.
+
+While `TEST_DAY` is true (or a dispatch passes `test=true`):
 
 - every upload title carries the `[TEST]` label,
-- YouTube uploads are forced **private**, and Facebook posts go out as page-admin
-  drafts,
+- YouTube uploads are forced **private**, with no publish slot, and Facebook posts go
+  out as page-admin drafts,
 - no story is consumed (irrelevant here — a forged day reads no story).
 
-The chain passes `test` on to the later batches, so all three videos of the day are
-private. Batch 0 cannot be used for this: it has no account in forge mode.
+Three independent layers enforce it, so one broken layer cannot publish a test video:
+`config.DEBUG_MODE` reads the file itself, the workflow's environment step reads it,
+and the YouTube upload step forces private whenever `DEBUG_MODE` is on.
+
+To start a test day by hand, dispatch batch 1 with `test=true` and `chained=true` (the
+chain passes `test` on, and the file would do it anyway). Batch 0 cannot be used for
+this: it has no account in forge mode.
 
 ## Who the title gate judges
 
@@ -111,7 +123,8 @@ Nothing in `forge_mode.py` would change.
 ## Rolling back
 
 Set `FORGE_MODE` back to `off`, commit, push. The next batch renders a Reddit story
-again and the chain goes back to four videos; nothing else needs undoing.
+again and the chain goes back to four videos; nothing else needs undoing. Also delete
+`TEST_DAY` if it is still on, or every Reddit video will be a private `[TEST]` one.
 `forge_days.json` can stay — it is the record of which families were used, and it is
 what stops a family from being rendered twice.
 
