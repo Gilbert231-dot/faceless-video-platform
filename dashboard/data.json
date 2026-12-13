@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-12T18:40:09Z",
+  "generated_at": "2026-12-13T16:28:19Z",
   "total_stories": 367,
   "unused_stories": 125,
   "used_stories": 242,
   "low_bank": false,
   "threshold": 100,
   "days_of_stories": 62,
-  "runway_date": "2027-02-12",
+  "runway_date": "2027-02-13",
   "videos_per_day": 2,
   "oldest_added_at": null,
   "newest_added_at": null,
@@ -873,19 +873,21 @@
     }
   ],
   "schedule": {
-    "next_index": 272
+    "next_index": 273
   },
   "youtube": {
     "privacy": "public",
     "slots": [
+      "15:00",
       "12:00",
       "18:00",
       "03:00",
       "23:00",
-      "21:00",
-      "15:00"
+      "21:00"
     ],
     "next_publish_utc": [
+      "2026-12-14T15:00:00Z",
+      "2026-12-15T15:00:00Z",
       "2026-12-13T12:00:00Z",
       "2026-12-13T18:00:00Z",
       "2026-12-11T12:00:00Z",
@@ -1147,6 +1149,31 @@
     ]
   },
   "videos": [
+    {
+      "video_file": "output_1797179022_captioned_1797179022.mp4",
+      "title": "[FULL STORY] My cousin filled my rack with his washing, and he got evicted over it.",
+      "subreddit": "petty_domestic",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "1885132559307602",
+      "url": "https://www.facebook.com/1272041649331476/videos/1885132559307602",
+      "posted_at": "2026-12-13T16:28:19Z",
+      "hook_score": 39,
+      "publish_at": "2026-12-14T15:00:00Z"
+    },
+    {
+      "video_file": "output_1797179022_captioned_1797179022.mp4",
+      "title": "[FULL STORY] My cousin filled my rack with his washing, and he got evicted over it.",
+      "subreddit": "petty_domestic",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "8N6YI4jdjyM",
+      "url": "https://youtu.be/8N6YI4jdjyM",
+      "posted_at": "2026-12-13T16:24:44Z",
+      "family": "20261113-014941-petty_domestic-a-small-flat-with-a-balcony-nobody-else-uses",
+      "hook_score": 39,
+      "publish_at": "2026-12-14T15:00:00Z"
+    },
     {
       "video_file": "output_1796835037_captioned_1796835037.mp4",
       "title": "[FULL STORY] \"His one cruel comment shattered me—now I’m trapped in a nightmare I can’t escape.\"",
