@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-13T21:10:59Z",
+  "generated_at": "2026-12-14T16:41:08Z",
   "total_stories": 367,
   "unused_stories": 125,
   "used_stories": 242,
   "low_bank": false,
   "threshold": 100,
   "days_of_stories": 62,
-  "runway_date": "2027-02-13",
+  "runway_date": "2027-02-14",
   "videos_per_day": 2,
   "oldest_added_at": null,
   "newest_added_at": null,
@@ -873,19 +873,21 @@
     }
   ],
   "schedule": {
-    "next_index": 275
+    "next_index": 276
   },
   "youtube": {
     "privacy": "public",
     "slots": [
+      "15:00",
       "23:00",
       "21:00",
       "12:00",
       "18:00",
-      "15:00",
       "03:00"
     ],
     "next_publish_utc": [
+      "2026-12-15T15:00:00Z",
+      "2026-12-16T15:00:00Z",
       "2026-12-13T23:00:00Z",
       "2026-12-14T23:00:00Z",
       "2026-12-13T21:00:00Z",
@@ -893,7 +895,6 @@
       "2026-12-14T12:00:00Z",
       "2026-12-14T18:00:00Z",
       "2026-12-14T15:00:00Z",
-      "2026-12-15T15:00:00Z",
       "2026-12-13T12:00:00Z",
       "2026-12-13T18:00:00Z",
       "2026-12-11T12:00:00Z",
@@ -1156,6 +1157,31 @@
   },
   "videos": [
     {
+      "video_file": "output_1797266276_captioned_1797266276.mp4",
+      "title": "[FULL STORY] My warranty claim was refused, and the regulator made them pay.",
+      "subreddit": "bureaucratic_wall",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "30317491547851713",
+      "url": "https://www.facebook.com/1272041649331476/videos/30317491547851713",
+      "posted_at": "2026-12-14T16:41:08Z",
+      "hook_score": 26,
+      "publish_at": "2026-12-15T15:00:00Z"
+    },
+    {
+      "video_file": "output_1797266276_captioned_1797266276.mp4",
+      "title": "[FULL STORY] My warranty claim was refused, and the regulator made them pay.",
+      "subreddit": "bureaucratic_wall",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "8E6KYwMxiDo",
+      "url": "https://youtu.be/8E6KYwMxiDo",
+      "posted_at": "2026-12-14T16:38:58Z",
+      "family": "20261112-031426-bureaucratic_wall-a-builder-s-warranty-department",
+      "hook_score": 26,
+      "publish_at": "2026-12-15T15:00:00Z"
+    },
+    {
       "video_file": "output_1797196009_captioned_1797196009.mp4",
       "title": "[FULL STORY] I hogged her drying rack because rent was high, and I got evicted.",
       "subreddit": "petty_domestic",
@@ -1164,19 +1190,6 @@
       "video_id": "1795020435965495",
       "url": "https://www.facebook.com/1272041649331476/videos/1795020435965495",
       "posted_at": "2026-12-13T21:10:59Z",
-      "hook_score": 26,
-      "publish_at": "2026-12-13T23:00:00Z"
-    },
-    {
-      "video_file": "output_1797196009_captioned_1797196009.mp4",
-      "title": "[FULL STORY] I hogged her drying rack because rent was high, and I got evicted.",
-      "subreddit": "petty_domestic",
-      "platform": "youtube",
-      "status": "posted",
-      "video_id": "l89cGZSYArQ",
-      "url": "https://youtu.be/l89cGZSYArQ",
-      "posted_at": "2026-12-13T21:07:42Z",
-      "family": "20261113-014941-petty_domestic-a-small-flat-with-a-balcony-nobody-else-uses",
       "hook_score": 26,
       "publish_at": "2026-12-13T23:00:00Z"
     },
@@ -1263,6 +1276,19 @@
       "posted_at": "2026-12-08T14:55:27Z",
       "hook_score": 26,
       "publish_at": "2026-12-08T23:00:00Z"
+    },
+    {
+      "video_file": "output_1797196009_captioned_1797196009.mp4",
+      "title": "[FULL STORY] I hogged her drying rack because rent was high, and I got evicted.",
+      "subreddit": "petty_domestic",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "l89cGZSYArQ",
+      "url": "https://youtu.be/l89cGZSYArQ",
+      "posted_at": "2026-12-13T21:07:42Z",
+      "family": "20261113-014941-petty_domestic-a-small-flat-with-a-balcony-nobody-else-uses",
+      "hook_score": 26,
+      "publish_at": "2026-12-13T23:00:00Z"
     },
     {
       "video_file": "output_1796737249_captioned_1796737249.mp4",
