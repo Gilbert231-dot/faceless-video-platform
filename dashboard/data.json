@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-14T21:16:42Z",
+  "generated_at": "2026-12-15T21:44:24Z",
   "total_stories": 367,
   "unused_stories": 125,
   "used_stories": 242,
   "low_bank": false,
   "threshold": 100,
   "days_of_stories": 62,
-  "runway_date": "2027-02-14",
+  "runway_date": "2027-02-15",
   "videos_per_day": 2,
   "oldest_added_at": null,
   "newest_added_at": null,
@@ -37,12 +37,12 @@
       "unused": 11
     },
     {
-      "name": "relationship_advice",
+      "name": "AmItheAsshole",
       "total": 11,
       "unused": 11
     },
     {
-      "name": "AmItheAsshole",
+      "name": "relationship_advice",
       "total": 11,
       "unused": 11
     },
@@ -52,17 +52,17 @@
       "unused": 9
     },
     {
-      "name": "AITAH",
-      "total": 5,
-      "unused": 5
-    },
-    {
       "name": "EntitledPeople",
       "total": 5,
       "unused": 5
     },
     {
       "name": "TalesFromTheFrontDesk",
+      "total": 5,
+      "unused": 5
+    },
+    {
+      "name": "AITAH",
       "total": 5,
       "unused": 5
     },
@@ -873,19 +873,21 @@
     }
   ],
   "schedule": {
-    "next_index": 278
+    "next_index": 279
   },
   "youtube": {
     "privacy": "public",
     "slots": [
+      "15:00",
       "23:00",
       "12:00",
       "18:00",
       "21:00",
-      "15:00",
       "03:00"
     ],
     "next_publish_utc": [
+      "2026-12-16T15:00:00Z",
+      "2026-12-17T15:00:00Z",
       "2026-12-14T23:00:00Z",
       "2026-12-15T23:00:00Z",
       "2026-12-15T12:00:00Z",
@@ -893,7 +895,6 @@
       "2026-12-14T21:00:00Z",
       "2026-12-15T21:00:00Z",
       "2026-12-15T15:00:00Z",
-      "2026-12-16T15:00:00Z",
       "2026-12-13T23:00:00Z",
       "2026-12-13T21:00:00Z",
       "2026-12-14T12:00:00Z",
@@ -1161,6 +1162,31 @@
   },
   "videos": [
     {
+      "video_file": "output_1797370799_captioned_1797370799.mp4",
+      "title": "[FULL STORY] I lost my overtime over a missing parcel, then the audit cleared me.",
+      "subreddit": "boss_humiliation",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "1152112264396245",
+      "url": "https://www.facebook.com/1272041649331476/videos/1152112264396245",
+      "posted_at": "2026-12-15T21:44:24Z",
+      "hook_score": 26,
+      "publish_at": "2026-12-16T15:00:00Z"
+    },
+    {
+      "video_file": "output_1797370799_captioned_1797370799.mp4",
+      "title": "[FULL STORY] I lost my overtime over a missing parcel, then the audit cleared me.",
+      "subreddit": "boss_humiliation",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "t67PVVYMUBE",
+      "url": "https://youtu.be/t67PVVYMUBE",
+      "posted_at": "2026-12-15T21:41:23Z",
+      "family": "20261112-021312-boss_humiliation-a-hotel-front-desk-at-check-in",
+      "hook_score": 26,
+      "publish_at": "2026-12-16T15:00:00Z"
+    },
+    {
       "video_file": "output_1797282819_captioned_1797282819.mp4",
       "title": "[FULL STORY] I deleted Nina's file because of targets, and it cost me my reputation.",
       "subreddit": "bureaucratic_wall",
@@ -1169,19 +1195,6 @@
       "video_id": "4088306564799316",
       "url": "https://www.facebook.com/1272041649331476/videos/4088306564799316",
       "posted_at": "2026-12-14T21:16:42Z",
-      "hook_score": 13,
-      "publish_at": "2026-12-14T23:00:00Z"
-    },
-    {
-      "video_file": "output_1797282819_captioned_1797282819.mp4",
-      "title": "[FULL STORY] I deleted Nina's file because of targets, and it cost me my reputation.",
-      "subreddit": "bureaucratic_wall",
-      "platform": "youtube",
-      "status": "posted",
-      "video_id": "YEuGmBK1rio",
-      "url": "https://youtu.be/YEuGmBK1rio",
-      "posted_at": "2026-12-14T21:14:35Z",
-      "family": "20261112-031426-bureaucratic_wall-a-builder-s-warranty-department",
       "hook_score": 13,
       "publish_at": "2026-12-14T23:00:00Z"
     },
@@ -1268,6 +1281,19 @@
       "posted_at": "2026-12-09T15:32:33Z",
       "hook_score": 26,
       "publish_at": "2026-12-09T23:00:00Z"
+    },
+    {
+      "video_file": "output_1797282819_captioned_1797282819.mp4",
+      "title": "[FULL STORY] I deleted Nina's file because of targets, and it cost me my reputation.",
+      "subreddit": "bureaucratic_wall",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "YEuGmBK1rio",
+      "url": "https://youtu.be/YEuGmBK1rio",
+      "posted_at": "2026-12-14T21:14:35Z",
+      "family": "20261112-031426-bureaucratic_wall-a-builder-s-warranty-department",
+      "hook_score": 13,
+      "publish_at": "2026-12-14T23:00:00Z"
     },
     {
       "video_file": "output_1796827013_captioned_1796827013.mp4",
