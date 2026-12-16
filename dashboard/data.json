@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T02:26:53Z",
+  "generated_at": "2026-12-16T13:42:25Z",
   "total_stories": 367,
   "unused_stories": 125,
   "used_stories": 242,
@@ -873,27 +873,27 @@
     }
   ],
   "schedule": {
-    "next_index": 281
+    "next_index": 282
   },
   "youtube": {
     "privacy": "public",
     "slots": [
+      "15:00",
       "23:00",
       "21:00",
       "12:00",
       "18:00",
-      "15:00",
       "03:00"
     ],
     "next_publish_utc": [
+      "2026-12-16T15:00:00Z",
+      "2026-12-17T15:00:00Z",
       "2026-12-16T23:00:00Z",
       "2026-12-17T23:00:00Z",
       "2026-12-16T21:00:00Z",
       "2026-12-17T21:00:00Z",
       "2026-12-16T12:00:00Z",
       "2026-12-16T18:00:00Z",
-      "2026-12-16T15:00:00Z",
-      "2026-12-17T15:00:00Z",
       "2026-12-14T23:00:00Z",
       "2026-12-15T23:00:00Z",
       "2026-12-15T12:00:00Z",
@@ -1168,6 +1168,31 @@
   },
   "videos": [
     {
+      "video_file": "output_1797428298_captioned_1797428298.mp4",
+      "title": "[FULL STORY] I lost my overtime over a missing parcel, then the audit cleared me.",
+      "subreddit": "boss_humiliation",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "1803142530786103",
+      "url": "https://www.facebook.com/1272041649331476/videos/1803142530786103",
+      "posted_at": "2026-12-16T13:42:25Z",
+      "hook_score": 26,
+      "publish_at": "2026-12-16T15:00:00Z"
+    },
+    {
+      "video_file": "output_1797428298_captioned_1797428298.mp4",
+      "title": "[FULL STORY] I lost my overtime over a missing parcel, then the audit cleared me.",
+      "subreddit": "boss_humiliation",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "HG1iRFqOWO0",
+      "url": "https://youtu.be/HG1iRFqOWO0",
+      "posted_at": "2026-12-16T13:39:36Z",
+      "family": "20261112-021312-boss_humiliation-a-hotel-front-desk-at-check-in",
+      "hook_score": 26,
+      "publish_at": "2026-12-16T15:00:00Z"
+    },
+    {
       "video_file": "output_1797387784_captioned_1797387784.mp4",
       "title": "[FULL STORY] I blamed Ethan because the launch mattered, and nobody trusts me now.",
       "subreddit": "boss_humiliation",
@@ -1176,19 +1201,6 @@
       "video_id": "1849813769572599",
       "url": "https://www.facebook.com/1272041649331476/videos/1849813769572599",
       "posted_at": "2026-12-16T02:26:53Z",
-      "hook_score": 13,
-      "publish_at": "2026-12-16T23:00:00Z"
-    },
-    {
-      "video_file": "output_1797387784_captioned_1797387784.mp4",
-      "title": "[FULL STORY] I blamed Ethan because the launch mattered, and nobody trusts me now.",
-      "subreddit": "boss_humiliation",
-      "platform": "youtube",
-      "status": "posted",
-      "video_id": "AhZypuqOckE",
-      "url": "https://youtu.be/AhZypuqOckE",
-      "posted_at": "2026-12-16T02:23:57Z",
-      "family": "20261112-021312-boss_humiliation-a-hotel-front-desk-at-check-in",
       "hook_score": 13,
       "publish_at": "2026-12-16T23:00:00Z"
     },
@@ -1275,6 +1287,19 @@
       "posted_at": "2026-12-13T18:50:15Z",
       "hook_score": 13,
       "publish_at": "2026-12-13T21:00:00Z"
+    },
+    {
+      "video_file": "output_1797387784_captioned_1797387784.mp4",
+      "title": "[FULL STORY] I blamed Ethan because the launch mattered, and nobody trusts me now.",
+      "subreddit": "boss_humiliation",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "AhZypuqOckE",
+      "url": "https://youtu.be/AhZypuqOckE",
+      "posted_at": "2026-12-16T02:23:57Z",
+      "family": "20261112-021312-boss_humiliation-a-hotel-front-desk-at-check-in",
+      "hook_score": 13,
+      "publish_at": "2026-12-16T23:00:00Z"
     },
     {
       "video_file": "output_1797179022_captioned_1797179022.mp4",
