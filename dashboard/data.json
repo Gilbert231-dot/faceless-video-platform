@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:14:21Z",
+  "generated_at": "2026-12-17T11:38:28Z",
   "total_stories": 367,
   "unused_stories": 125,
   "used_stories": 242,
@@ -32,7 +32,7 @@
       "unused": 13
     },
     {
-      "name": "AmItheAsshole",
+      "name": "tifu",
       "total": 11,
       "unused": 11
     },
@@ -42,7 +42,7 @@
       "unused": 11
     },
     {
-      "name": "tifu",
+      "name": "AmItheAsshole",
       "total": 11,
       "unused": 11
     },
@@ -52,7 +52,7 @@
       "unused": 9
     },
     {
-      "name": "TalesFromTheFrontDesk",
+      "name": "AITAH",
       "total": 5,
       "unused": 5
     },
@@ -62,7 +62,7 @@
       "unused": 5
     },
     {
-      "name": "AITAH",
+      "name": "TalesFromTheFrontDesk",
       "total": 5,
       "unused": 5
     },
@@ -873,19 +873,21 @@
     }
   ],
   "schedule": {
-    "next_index": 285
+    "next_index": 286
   },
   "youtube": {
     "privacy": "public",
     "slots": [
+      "21:00",
       "12:00",
       "18:00",
       "15:00",
       "23:00",
-      "21:00",
       "03:00"
     ],
     "next_publish_utc": [
+      "2026-12-17T21:00:00Z",
+      "2026-12-18T21:00:00Z",
       "2026-12-17T12:00:00Z",
       "2026-12-17T18:00:00Z",
       "2026-12-17T15:00:00Z",
@@ -893,7 +895,6 @@
       "2026-12-16T23:00:00Z",
       "2026-12-17T23:00:00Z",
       "2026-12-16T21:00:00Z",
-      "2026-12-17T21:00:00Z",
       "2026-12-16T18:00:00Z",
       "2026-12-16T15:00:00Z",
       "2026-12-16T12:00:00Z",
@@ -1170,6 +1171,31 @@
     ]
   },
   "videos": [
+    {
+      "video_file": "output_1797507268_captioned_1797507268.mp4",
+      "title": "[FULL STORY] I sat on the floor while Ethan paraded Jenna through Maya's class",
+      "subreddit": "infidelity_exposure",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "1702159465035969",
+      "url": "https://www.facebook.com/1272041649331476/videos/1702159465035969",
+      "posted_at": "2026-12-17T11:38:28Z",
+      "hook_score": 13,
+      "publish_at": "2026-12-17T21:00:00Z"
+    },
+    {
+      "video_file": "output_1797507268_captioned_1797507268.mp4",
+      "title": "[FULL STORY] I sat on the floor while Ethan paraded Jenna through Maya's class",
+      "subreddit": "infidelity_exposure",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "bfjG33h2vvY",
+      "url": "https://youtu.be/bfjG33h2vvY",
+      "posted_at": "2026-12-17T11:35:26Z",
+      "family": "20261110-102843-infidelity_exposure-a-gym-where-they-both-train",
+      "hook_score": 13,
+      "publish_at": "2026-12-17T21:00:00Z"
+    },
     {
       "video_file": "output_1797498308_captioned_1797498308.mp4",
       "title": "[FULL STORY] I found his affair, and the licensing board revoked his licence.",
