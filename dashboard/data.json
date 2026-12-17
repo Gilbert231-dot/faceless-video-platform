@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T18:04:08Z",
+  "generated_at": "2026-12-17T09:11:27Z",
   "total_stories": 367,
   "unused_stories": 125,
   "used_stories": 242,
   "low_bank": false,
   "threshold": 100,
   "days_of_stories": 62,
-  "runway_date": "2027-02-16",
+  "runway_date": "2027-02-17",
   "videos_per_day": 2,
   "oldest_added_at": null,
   "newest_added_at": null,
@@ -32,7 +32,7 @@
       "unused": 13
     },
     {
-      "name": "tifu",
+      "name": "AmItheAsshole",
       "total": 11,
       "unused": 11
     },
@@ -42,7 +42,7 @@
       "unused": 11
     },
     {
-      "name": "AmItheAsshole",
+      "name": "tifu",
       "total": 11,
       "unused": 11
     },
@@ -52,7 +52,7 @@
       "unused": 9
     },
     {
-      "name": "AITAH",
+      "name": "TalesFromTheFrontDesk",
       "total": 5,
       "unused": 5
     },
@@ -62,7 +62,7 @@
       "unused": 5
     },
     {
-      "name": "TalesFromTheFrontDesk",
+      "name": "AITAH",
       "total": 5,
       "unused": 5
     },
@@ -873,19 +873,21 @@
     }
   ],
   "schedule": {
-    "next_index": 284
+    "next_index": 285
   },
   "youtube": {
     "privacy": "public",
     "slots": [
+      "15:00",
       "23:00",
       "21:00",
       "12:00",
       "18:00",
-      "15:00",
       "03:00"
     ],
     "next_publish_utc": [
+      "2026-12-17T15:00:00Z",
+      "2026-12-18T15:00:00Z",
       "2026-12-16T23:00:00Z",
       "2026-12-17T23:00:00Z",
       "2026-12-16T21:00:00Z",
@@ -893,7 +895,6 @@
       "2026-12-16T18:00:00Z",
       "2026-12-17T12:00:00Z",
       "2026-12-16T15:00:00Z",
-      "2026-12-17T15:00:00Z",
       "2026-12-16T12:00:00Z",
       "2026-12-14T23:00:00Z",
       "2026-12-15T23:00:00Z",
@@ -1169,6 +1170,31 @@
   },
   "videos": [
     {
+      "video_file": "output_1797498308_captioned_1797498308.mp4",
+      "title": "[FULL STORY] I found his affair, and the licensing board revoked his licence.",
+      "subreddit": "infidelity_exposure",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "1186347307195389",
+      "url": "https://www.facebook.com/1272041649331476/videos/1186347307195389",
+      "posted_at": "2026-12-17T09:11:26Z",
+      "hook_score": 26,
+      "publish_at": "2026-12-17T15:00:00Z"
+    },
+    {
+      "video_file": "output_1797498308_captioned_1797498308.mp4",
+      "title": "[FULL STORY] I found his affair, and the licensing board revoked his licence.",
+      "subreddit": "infidelity_exposure",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "bcBk-K-Hbk0",
+      "url": "https://youtu.be/bcBk-K-Hbk0",
+      "posted_at": "2026-12-17T09:06:53Z",
+      "family": "20261110-102843-infidelity_exposure-a-gym-where-they-both-train",
+      "hook_score": 26,
+      "publish_at": "2026-12-17T15:00:00Z"
+    },
+    {
       "video_file": "output_1797444011_captioned_1797444011.mp4",
       "title": "[FULL STORY] I blamed Ethan because the launch mattered, and nobody trusts me now.",
       "subreddit": "boss_humiliation",
@@ -1177,19 +1203,6 @@
       "video_id": "4712453352301810",
       "url": "https://www.facebook.com/1272041649331476/videos/4712453352301810",
       "posted_at": "2026-12-16T18:04:08Z",
-      "hook_score": 13,
-      "publish_at": "2026-12-16T23:00:00Z"
-    },
-    {
-      "video_file": "output_1797444011_captioned_1797444011.mp4",
-      "title": "[FULL STORY] I blamed Ethan because the launch mattered, and nobody trusts me now.",
-      "subreddit": "boss_humiliation",
-      "platform": "youtube",
-      "status": "posted",
-      "video_id": "5a2NyjW-E9M",
-      "url": "https://youtu.be/5a2NyjW-E9M",
-      "posted_at": "2026-12-16T18:01:08Z",
-      "family": "20261112-021312-boss_humiliation-a-hotel-front-desk-at-check-in",
       "hook_score": 13,
       "publish_at": "2026-12-16T23:00:00Z"
     },
@@ -1276,6 +1289,19 @@
       "posted_at": "2026-12-14T19:04:13Z",
       "hook_score": 13,
       "publish_at": "2026-12-14T21:00:00Z"
+    },
+    {
+      "video_file": "output_1797444011_captioned_1797444011.mp4",
+      "title": "[FULL STORY] I blamed Ethan because the launch mattered, and nobody trusts me now.",
+      "subreddit": "boss_humiliation",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "5a2NyjW-E9M",
+      "url": "https://youtu.be/5a2NyjW-E9M",
+      "posted_at": "2026-12-16T18:01:08Z",
+      "family": "20261112-021312-boss_humiliation-a-hotel-front-desk-at-check-in",
+      "hook_score": 13,
+      "publish_at": "2026-12-16T23:00:00Z"
     },
     {
       "video_file": "output_1797266276_captioned_1797266276.mp4",
