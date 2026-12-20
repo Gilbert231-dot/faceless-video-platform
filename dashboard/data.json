@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T07:24:19Z",
+  "generated_at": "2026-12-20T09:34:01Z",
   "total_stories": 367,
   "unused_stories": 125,
   "used_stories": 242,
@@ -32,17 +32,17 @@
       "unused": 13
     },
     {
-      "name": "tifu",
-      "total": 11,
-      "unused": 11
-    },
-    {
       "name": "AmItheAsshole",
       "total": 11,
       "unused": 11
     },
     {
       "name": "relationship_advice",
+      "total": 11,
+      "unused": 11
+    },
+    {
+      "name": "tifu",
       "total": 11,
       "unused": 11
     },
@@ -873,25 +873,26 @@
     }
   ],
   "schedule": {
-    "next_index": 294
+    "next_index": 295
   },
   "youtube": {
     "privacy": "public",
     "slots": [
+      "21:00",
       "15:00",
       "23:00",
-      "21:00",
       "12:00",
       "18:00",
       "03:00"
     ],
     "next_publish_utc": [
+      "2026-12-20T21:00:00Z",
+      "2026-12-21T21:00:00Z",
       "2026-12-20T15:00:00Z",
       "2026-12-21T15:00:00Z",
       "2026-12-19T23:00:00Z",
       "2026-12-20T23:00:00Z",
       "2026-12-19T21:00:00Z",
-      "2026-12-20T21:00:00Z",
       "2026-12-19T12:00:00Z",
       "2026-12-19T18:00:00Z",
       "2026-12-19T15:00:00Z",
@@ -1184,6 +1185,31 @@
   },
   "videos": [
     {
+      "video_file": "output_1797759047_captioned_1797759047.mp4",
+      "title": "[FULL STORY] Raj carried Baxter out and we sat at the table while he smiled",
+      "subreddit": "family_betrayal_pet",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "1194082416564838",
+      "url": "https://www.facebook.com/1272041649331476/videos/1194082416564838",
+      "posted_at": "2026-12-20T09:34:01Z",
+      "hook_score": 13,
+      "publish_at": "2026-12-20T21:00:00Z"
+    },
+    {
+      "video_file": "output_1797759047_captioned_1797759047.mp4",
+      "title": "[FULL STORY] Raj carried Baxter out and we sat at the table while he smiled",
+      "subreddit": "family_betrayal_pet",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "RLqzlStJlxw",
+      "url": "https://youtu.be/RLqzlStJlxw",
+      "posted_at": "2026-12-20T09:31:41Z",
+      "family": "20261109-220000-family_betrayal_pet-a-shared-garden-with-next-door-s-dogs-on-the-other-side-of-t",
+      "hook_score": 13,
+      "publish_at": "2026-12-20T21:00:00Z"
+    },
+    {
       "video_file": "output_1797751248_captioned_1797751248.mp4",
       "title": "[FULL STORY] My brother had my dog put down, and it cost him his licence.",
       "subreddit": "family_betrayal_pet",
@@ -1192,19 +1218,6 @@
       "video_id": "1794419495355294",
       "url": "https://www.facebook.com/1272041649331476/videos/1794419495355294",
       "posted_at": "2026-12-20T07:24:19Z",
-      "hook_score": 26,
-      "publish_at": "2026-12-20T15:00:00Z"
-    },
-    {
-      "video_file": "output_1797751248_captioned_1797751248.mp4",
-      "title": "[FULL STORY] My brother had my dog put down, and it cost him his licence.",
-      "subreddit": "family_betrayal_pet",
-      "platform": "youtube",
-      "status": "posted",
-      "video_id": "Mmg93BlTDj8",
-      "url": "https://youtu.be/Mmg93BlTDj8",
-      "posted_at": "2026-12-20T07:21:43Z",
-      "family": "20261109-220000-family_betrayal_pet-a-shared-garden-with-next-door-s-dogs-on-the-other-side-of-t",
       "hook_score": 26,
       "publish_at": "2026-12-20T15:00:00Z"
     },
@@ -1291,6 +1304,19 @@
       "posted_at": "2026-12-17T13:40:25Z",
       "hook_score": 26,
       "publish_at": "2026-12-17T23:00:00Z"
+    },
+    {
+      "video_file": "output_1797751248_captioned_1797751248.mp4",
+      "title": "[FULL STORY] My brother had my dog put down, and it cost him his licence.",
+      "subreddit": "family_betrayal_pet",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "Mmg93BlTDj8",
+      "url": "https://youtu.be/Mmg93BlTDj8",
+      "posted_at": "2026-12-20T07:21:43Z",
+      "family": "20261109-220000-family_betrayal_pet-a-shared-garden-with-next-door-s-dogs-on-the-other-side-of-t",
+      "hook_score": 26,
+      "publish_at": "2026-12-20T15:00:00Z"
     },
     {
       "video_file": "output_1797507268_captioned_1797507268.mp4",
