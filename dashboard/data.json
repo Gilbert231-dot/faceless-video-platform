@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T12:15:25Z",
+  "generated_at": "2026-12-21T08:30:47Z",
   "total_stories": 367,
   "unused_stories": 125,
   "used_stories": 242,
   "low_bank": false,
   "threshold": 100,
   "days_of_stories": 62,
-  "runway_date": "2027-02-20",
+  "runway_date": "2027-02-21",
   "videos_per_day": 2,
   "oldest_added_at": null,
   "newest_added_at": null,
@@ -873,19 +873,21 @@
     }
   ],
   "schedule": {
-    "next_index": 296
+    "next_index": 297
   },
   "youtube": {
     "privacy": "public",
     "slots": [
+      "15:00",
       "23:00",
       "12:00",
       "18:00",
       "21:00",
-      "15:00",
       "03:00"
     ],
     "next_publish_utc": [
+      "2026-12-21T15:00:00Z",
+      "2026-12-22T15:00:00Z",
       "2026-12-20T23:00:00Z",
       "2026-12-21T23:00:00Z",
       "2026-12-20T12:00:00Z",
@@ -893,7 +895,6 @@
       "2026-12-20T21:00:00Z",
       "2026-12-21T21:00:00Z",
       "2026-12-20T15:00:00Z",
-      "2026-12-21T15:00:00Z",
       "2026-12-19T23:00:00Z",
       "2026-12-19T21:00:00Z",
       "2026-12-19T12:00:00Z",
@@ -1188,6 +1189,31 @@
   },
   "videos": [
     {
+      "video_file": "output_1797841649_captioned_1797841649.mp4",
+      "title": "[FULL STORY] I was fired over his forged delivery note, and the board banned him.",
+      "subreddit": "corporate_injustice",
+      "platform": "facebook",
+      "status": "posted",
+      "video_id": "1826022202864707",
+      "url": "https://www.facebook.com/1272041649331476/videos/1826022202864707",
+      "posted_at": "2026-12-21T08:30:47Z",
+      "hook_score": 26,
+      "publish_at": "2026-12-21T15:00:00Z"
+    },
+    {
+      "video_file": "output_1797841649_captioned_1797841649.mp4",
+      "title": "[FULL STORY] I was fired over his forged delivery note, and the board banned him.",
+      "subreddit": "corporate_injustice",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "5wMPWTbVIBk",
+      "url": "https://youtu.be/5wMPWTbVIBk",
+      "posted_at": "2026-12-21T08:28:21Z",
+      "family": "20261109-033150-corporate_injustice-a-solicitor-s-office-above-a-bank",
+      "hook_score": 26,
+      "publish_at": "2026-12-21T15:00:00Z"
+    },
+    {
       "video_file": "output_1797768649_captioned_1797768649.mp4",
       "title": "[FULL STORY] I put Baxter down because I was broke, and I lost my licence.",
       "subreddit": "family_betrayal_pet",
@@ -1196,19 +1222,6 @@
       "video_id": "1907427326935496",
       "url": "https://www.facebook.com/1272041649331476/videos/1907427326935496",
       "posted_at": "2026-12-20T12:15:25Z",
-      "hook_score": 13,
-      "publish_at": "2026-12-20T23:00:00Z"
-    },
-    {
-      "video_file": "output_1797768649_captioned_1797768649.mp4",
-      "title": "[FULL STORY] I put Baxter down because I was broke, and I lost my licence.",
-      "subreddit": "family_betrayal_pet",
-      "platform": "youtube",
-      "status": "posted",
-      "video_id": "oc6r3XFKHQg",
-      "url": "https://youtu.be/oc6r3XFKHQg",
-      "posted_at": "2026-12-20T12:12:00Z",
-      "family": "20261109-220000-family_betrayal_pet-a-shared-garden-with-next-door-s-dogs-on-the-other-side-of-t",
       "hook_score": 13,
       "publish_at": "2026-12-20T23:00:00Z"
     },
@@ -1295,6 +1308,19 @@
       "posted_at": "2026-12-18T10:04:40Z",
       "hook_score": 13,
       "publish_at": "2026-12-18T21:00:00Z"
+    },
+    {
+      "video_file": "output_1797768649_captioned_1797768649.mp4",
+      "title": "[FULL STORY] I put Baxter down because I was broke, and I lost my licence.",
+      "subreddit": "family_betrayal_pet",
+      "platform": "youtube",
+      "status": "posted",
+      "video_id": "oc6r3XFKHQg",
+      "url": "https://youtu.be/oc6r3XFKHQg",
+      "posted_at": "2026-12-20T12:12:00Z",
+      "family": "20261109-220000-family_betrayal_pet-a-shared-garden-with-next-door-s-dogs-on-the-other-side-of-t",
+      "hook_score": 13,
+      "publish_at": "2026-12-20T23:00:00Z"
     },
     {
       "video_file": "output_1797579660_captioned_1797579660.mp4",
