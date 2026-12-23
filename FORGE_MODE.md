@@ -146,8 +146,9 @@ step needed changing.
 - No CI run has rendered a forged family end to end yet: the workflow branch has never
   been exercised on a runner, and there is no forged mp4 anywhere.
 - Forging runs on its own now: `.github/workflows/forge_families.yml` calls
-  `forge_autopilot.py`, which forges one family, repairs it, and commits only a family
-  that `forge_recheck` calls publishable (plus the `FORGE_STATE.json` ledger). It runs
+  `forge_autopilot.py`, which forges one family, repairs it (prose and titles), and
+  commits only a family that `forge_recheck` calls publishable (plus the
+  `FORGE_STATE.json` ledger). It runs
   twice a day and stops when `FORGE_BANK_TARGET` (14) unused families are in the bank.
   The switch is the committed file `FORGE_AUTOPILOT` (`on`/`off`); it also needs
   `FORGE_MODE` to be `on`, and it does NOT stop when `AUTOMATION_PAUSED` exists — that

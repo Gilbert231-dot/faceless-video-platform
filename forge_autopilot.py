@@ -211,7 +211,12 @@ def finish_family(folder: Path, state: Path, style, model: str, rounds: int) -> 
             _repair_continuity(folder, model)
             if _sync_continuity(folder):
                 print("   continuity verdict updated from continuity.json")
-        rest = [b for b in blockers if b != "continuity"]
+        # --repair-family never rewrites titles (its plan says so). --retitle is the
+        # pass that does, so a titles blocker gets one retitle per round.
+        if any(b in ("titles", "title_hook") for b in blockers):
+            print("   titles failed the gate - retitling")
+            _retitle(folder, state, style, model)
+        rest = [b for b in blockers if b not in ("continuity", "titles", "title_hook")]
         if rest or missing:
             _repair_family(folder, state, style, model)
         elif "continuity" in blockers:
