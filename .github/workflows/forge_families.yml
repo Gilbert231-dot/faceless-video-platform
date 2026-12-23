@@ -1,0 +1,89 @@
+name: Forge New Story Families
+
+# Refills the forged-family bank without a person at the keyboard.
+#
+# forge_autopilot.py does the work: it forges a family with story_forge.py, repairs
+# what the forge's own repair passes can fix, and keeps ONLY a family that
+# forge_recheck calls publishable. The kept folder and the forge ledger
+# (FORGE_STATE.json) are committed back to main, where forge_mode.py picks them up.
+#
+# SWITCHES (committed files, not inputs, so the cron cannot forget them):
+#   FORGE_AUTOPILOT  on/off - this workflow does nothing unless it is 'on'
+#   FORGE_MODE       on/off - the forge only runs while the pipeline uses families
+#   AUTOMATION_PAUSED does NOT stop this job: pausing the video pipeline is how the
+#                     bank gets refilled before it is resumed.
+#
+# The bank target (unused families) is 14. When it is reached this job exits early
+# without spending a call.
+on:
+  schedule:
+    # Two runs a day so the free Groq daily token budget is spread out. GitHub's
+    # cron is best-effort and may start hours later; that is fine.
+    - cron: "0 2 * * *"
+    - cron: "0 14 * * *"
+  workflow_dispatch:
+    inputs:
+      families:
+        description: 'How many families to try to forge in this run'
+        required: false
+        default: '1'
+        type: string
+
+concurrency:
+  group: forge-families
+  cancel-in-progress: false
+
+permissions:
+  contents: write   # commits the new family and FORGE_STATE.json back to main
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+  PYTHONUNBUFFERED: '1'
+
+jobs:
+  forge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v5
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install the model client
+        run: pip install --quiet openai
+
+      - name: Set up the Groq key
+        run: |
+          if [ -z "${{ secrets.GROQ_API_KEY }}" ]; then
+            echo "❌ GROQ_API_KEY secret is empty - the forge cannot call the model."
+            exit 1
+          fi
+          echo "GROQ_API_KEY=${{ secrets.GROQ_API_KEY }}" >> "$GITHUB_ENV"
+
+      - name: Forge and gate
+        env:
+          FORGE_BANK_TARGET: '14'
+        run: |
+          FAMILIES="${{ inputs.families || '1' }}"
+          python forge_autopilot.py --families "$FAMILIES" --kept-file /tmp/kept_families.txt
+
+      - name: Commit the new families and the forge ledger
+        run: |
+          KEPT=()
+          if [ -s /tmp/kept_families.txt ]; then
+            while IFS= read -r line; do
+              [ -n "$line" ] && KEPT+=("$line")
+            done < /tmp/kept_families.txt
+          fi
+          if [ "${#KEPT[@]}" -eq 0 ]; then
+            echo "No new publishable family this run; only the forge ledger may have changed."
+            bash push_pipeline_state.sh "chore: forge ledger update" FORGE_STATE.json
+          else
+            echo "Committing ${#KEPT[@]} new family(ies) and the forge ledger."
+            bash push_pipeline_state.sh "chore: forge new story families" \
+              FORGE_STATE.json "${KEPT[@]}"
+          fi

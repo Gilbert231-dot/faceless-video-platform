@@ -145,10 +145,16 @@ step needed changing.
 
 - No CI run has rendered a forged family end to end yet: the workflow branch has never
   been exercised on a runner, and there is no forged mp4 anywhere.
-- Forging is still a desktop job. `story_forge.py` is tracked, but `verify_prototype.py`,
-  the repair scripts, `forge_live_fixture.py`, `forge_villain_scaffold.py` and
-  `style_card.json` are not, and `FORGE_STATE.json` is gitignored. A nightly "forge and
-  commit 2–3 families" workflow needs those committed first.
+- Forging runs on its own now: `.github/workflows/forge_families.yml` calls
+  `forge_autopilot.py`, which forges one family, repairs it, and commits only a family
+  that `forge_recheck` calls publishable (plus the `FORGE_STATE.json` ledger). It runs
+  twice a day and stops when `FORGE_BANK_TARGET` (14) unused families are in the bank.
+  The switch is the committed file `FORGE_AUTOPILOT` (`on`/`off`); it also needs
+  `FORGE_MODE` to be `on`, and it does NOT stop when `AUTOMATION_PAUSED` exists — that
+  is how the bank is refilled while the video pipeline is paused.
+  It needs `verify_prototype.py`, the villain passes, `forge_continuity_repair.py`,
+  `forge_live_fixture.py`, `forge_overlap_repair.py`, `style_card.json` and
+  `FORGE_STATE.json`, which are committed for that reason.
 - Two of the nine committed families were re-titled on 2026-12-11 because their narrator
   titles scored under the bar when spoken. Run `forge_recheck.py <folder>` (no
   `--account`) after any hand edit to `titles.json`.

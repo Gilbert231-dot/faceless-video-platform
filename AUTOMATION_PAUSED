@@ -1,0 +1,17 @@
+PAUSED — the daily video pipeline is switched OFF until the forged-family bank is refilled.
+
+Why: forge mode is on, but all committed families are already used in
+forge_days.json, so every scheduled run failed at "no unused family to render".
+The pipeline stays paused while new families are forged automatically.
+
+While this file exists at the repo root, the video pipeline refuses to render,
+so no render runs and no stories are consumed. The automatic forge
+(.github/workflows/forge_families.yml) keeps running: it is what refills the
+bank.
+
+TO RESUME (once enough new families are in forge_samples_wheels/):
+  * Delete this file on GitHub (repo root -> AUTOMATION_PAUSED -> trash icon ->
+    commit). The next scheduled run then renders the newest unused family.
+  * Or locally: delete AUTOMATION_PAUSED and run the pipeline as usual.
+
+Paused on: 2026-12-23 (empty forged-family bank).

@@ -1,0 +1,77 @@
+{
+  "mined_at": "2026-09-19T17:53:21+00:00",
+  "sources": 16,
+  "sentence_length": "median 8 words per sentence, most between 3 and 19 — aim YOUR typical sentence at 8, not at the top of that band (52 much longer stretches were punctuation-less transcription artifacts and are excluded)",
+  "hook_density": "0.52 questions to the listener per 100 words (about one every 192 words), plus 0.01 stock hook phrase(s) per 100 words, so the examples were not hooking every line",
+  "question_rate": "0.52 per 100 words (about one every 192 words)",
+  "stock_hook_rate": "0.01 per 100 words",
+  "opening_pattern": "starts mid-action in first person",
+  "opening_breakdown": {
+    "starts mid-action in first person": 12,
+    "opens with a number or amount": 3,
+    "opens with direct address to viewer": 0,
+    "opens with a scene-setting line": 0
+  },
+  "ending_style": "ends on a question to the viewer",
+  "title_pattern": "~70 characters, often opens with a short bracketed tag before the title",
+  "length_seconds": 393,
+  "avoid": [
+    "and honestly (used 3x across the examples — do not copy)"
+  ],
+  "signature_moves": [
+    "speaks directly to the viewer throughout",
+    "uses concrete numbers as evidence",
+    "conversational asides mid-story"
+  ],
+  "stock_phrases_found": {
+    "and honestly": 3
+  },
+  "example_openers": [
+    "I was 10 when my parents abandoned me on grandma's doorstep with a will be right back.",
+    "My cheating fiancé's friends attacked me after I refused to marry her.",
+    "My mother-in-law told my husband I stole her diamond ring, and he searched my belongings while I was sleeping.",
+    "but I could tell she thought I was overreacting.",
+    "My wife turned our wedding reception into her personal stage and danced like she's in a nightclub while my entire family watched.",
+    "My sister bragged about being the golden child."
+  ],
+  "example_closers": [
+    "House still smells like her sometimes, like power",
+    "Three women learned that consequences exist, and Dana learned that loyalty to her meant nothing if she couldn't offer the same to me.",
+    "That told me everything about how the family still saw me even"
+  ],
+  "tone": "casual, conversational, slightly dramatic, personal",
+  "pov": "first‑person singular",
+  "keep": [
+    "Start in the middle of an action to pull viewers in",
+    "Use short, punchy sentences (median ~8 words) for easy scrolling",
+    "Insert occasional questions to engage the viewer and create hook density",
+    "Maintain a personal, anecdotal narrative voice",
+    "End each piece with a question to prompt reflection or response"
+  ],
+  "drop": [
+    "Overuse of emojis or internet slang that feels forced",
+    "Repetitive filler phrases like 'you know' or 'like' that clutter the flow",
+    "Excessive exclamation marks that break the natural rhythm",
+    "Heavy reliance on rhetorical questions that dilute the main story"
+  ],
+  "lint": [
+    {
+      "severity": "conflict",
+      "field": "title_pattern",
+      "message": "it tells the writer to open titles with a bracketed tag, and the publishing pipeline adds the channel's label itself",
+      "fix": "a title carrying its own tag gets labelled twice - the forge strips this clause"
+    },
+    {
+      "severity": "note",
+      "field": "sentence_length",
+      "message": "the card's median is 8 words and the forge's own reference median is 9",
+      "fix": "one word of drift is expected when new material is added"
+    },
+    {
+      "severity": "note",
+      "field": "length_seconds",
+      "message": "the mined stories run 393s each, about 2060 words at the niche's own 5.2 words/second, and the forge writes 500-1500 words",
+      "fix": "a deliberate choice rather than a fault, so nothing is broken - it is the size of the gap between the niche and this channel"
+    }
+  ]
+}

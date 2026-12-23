@@ -1,0 +1,49 @@
+{
+  "recorded": "2026-10-31T21:44:00",
+  "thefts": {
+    "total": 6,
+    "clean": 43,
+    "seen": 45,
+    "closers": 1,
+    "dirty": [
+      "_live_broken_fixture",
+      "ab-20b"
+    ]
+  },
+  "claims": {
+    "total": 228,
+    "possible": 34,
+    "clean": 3,
+    "seen": 45,
+    "closers": 10,
+    "dirty": [
+      "20260918-024316-neighbour_theft-a-call-centre",
+      "20260918-030523-boss_humiliation-a-gym",
+      "20260918-032152-bureaucratic_wall-a-construction-site",
+      "20260918-032152-infidelity_exposure-a-car-dealership",
+      "20260918-033650-neighbour_theft-a-market-stall-row",
+      "20260918-034120-family_betrayal_pet-a-courier-depot",
+      "20260918-035104-corporate_injustice-a-high-school",
+      "20260918-052614-infidelity_exposure-a-wedding-venue",
+      "20260918-053000-neighbour_theft-a-small-accounting-firm",
+      "20260918-053535-bureaucratic_wall-a-hospital-ward",
+      "20260918-122922-family_betrayal_pet-a-car-dealership",
+      "20260919-035701-corporate_injustice-a-nursing-home",
+      "20260919-063740-parental_favouritism-a-construction-site",
+      "20260919-072426-parental_favouritism-a-taxi-rank",
+      "20260919-130720-family_betrayal_pet-a-call-centre",
+      "20260919-133845-boss_humiliation-a-university-department",
+      "20260919-182657-family_betrayal_pet-a-courier-depot",
+      "20260919-183955-corporate_injustice-a-high-school",
+      "20260919-190145-infidelity_exposure-a-taxi-rank",
+      "20260919-192944-bureaucratic_wall-a-call-centre",
+      "20260920-031726-neighbour_theft-a-landlord-s-portfolio",
+      "20260921-014947-corporate_injustice-a-market-stall-row",
+      "20260921-020429-corporate_injustice-a-market-stall-row",
+      "20260921-023554-family_betrayal_pet-a-gym",
+      "20260923-063042-corporate_injustice-a-church-community",
+      "ab-120b",
+      "ab-20b"
+    ]
+  }
+}

@@ -38,7 +38,8 @@ local_downloads/
 # story_forge.py prototype output — manufactured sample families, never input
 # to the pipeline and never committed
 forge_samples/
-# Local-only story tooling: never committed, never part of the pipeline
+# story_forge.py is tracked (force-added) for the automatic forge in CI; the
+# rest of this block stays local-only.
 story_forge.py
 vibe_miner.py
 forge_index.py
@@ -54,8 +55,9 @@ _bystander_baseline.py
 # Spelled as the tool actually writes it: the old all-lowercase rule only matched
 # on case-insensitive filesystems (Windows/macOS), so on a Linux checkout the
 # ledger would have become an untracked file.
-FORGE_STATE.json
-style_card.json
+# FORGE_STATE.json and style_card.json are tracked now: the automatic forge in
+# CI (.github/workflows/forge_families.yml) needs the anti-repetition ledger and
+# the voice card, and writes the ledger back to main after each run.
 vibe_notes.md
 # Downloaded example audio from a miner run (~56 MB last time): local scratch,
 # never committed, and the transcripts inside it are already cached separately.
@@ -72,3 +74,11 @@ _*.py
 # The local voice engine's requirements (chatterbox) must ship: the workflow's
 # install step reads it, and *.txt is ignored above.
 !requirements-tts.txt
+
+# The b-roll forge's library: large, and owned by the creators it was
+# downloaded from, so it must never be committed. The tool itself stays
+# visible (untracked) until it is either adopted or dropped.
+broll_library/
+
+# the local voice engine's virtualenv (py 3.11 + torch), not part of the repo
+.venv*/

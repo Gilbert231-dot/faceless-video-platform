@@ -1,0 +1,12 @@
+{
+  "result": "pass",
+  "checked": "2026-12-22T23:20:52",
+  "files": {
+    "verify_prototype.py": "c0b1c30de8b13e2f8e7b933f5ce70848980eb50f3f73fd1517f7cd9355dfd955",
+    "story_forge.py": "ca691e7a499d93a086d17530adafa580a4dabaadba032c4617fdf664feaa472f",
+    "forge_continuity_repair.py": "bfc245a41c3366c6a03e9eee68af31c742bdfe8be0a0f76f5cc40d4a83efa499",
+    "forge_overlap_repair.py": "640c805ef7640c5c7c7d5b97d385430d7cc6558b2a8b458a55851bd578117109",
+    "forge_live_fixture.py": "324131a693bd5a7b79c1d68b8c792ab9a13e9a80f49fcff7587ab75df9d9f988",
+    "forge_villain_scaffold.py": "f22aedf1413be57c9a4b4834d8f84cf614c2caae36d1824ab1d0b29d98724ee9"
+  }
+}
