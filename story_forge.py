@@ -3510,6 +3510,9 @@ def _is_excuse_sentence(s: str) -> bool:
 # summaries with a voice, which is what was asked for.
 TITLE_MAX_CHARS = 72
 TITLE_MAX_WORDS = 15
+# How many repair calls one title pass may spend. One call fixed part of the list
+# and left the rest failing in the first live run; each retry repairs what is left.
+TITLE_REPAIR_ATTEMPTS = 3
 
 # Outcome vocabulary, and a REQUIREMENT rather than a ban: the title has to say how
 # it ended, so this is what proves it did. Every construction carries its own
@@ -3547,6 +3550,11 @@ _TITLE_OUTCOME_RES = (
     r"\b(?:%s) (?:him|her|them|his|her|their)\b" % _TITLE_ANSWERED,
     # ...or they are its subject: "he was fined".
     r"\b(?:he|she|they) (?:was|were|got|has been|had been) (?:%s)\b" % _TITLE_ANSWERED,
+    # ...or the person who answered is named instead of a pronoun: "Victor was
+    # fined $2,500". First-person subjects are excluded, because "I was fired" is
+    # the narrator's loss, not the ending this rule asks for.
+    r"\b(?!i\b|we\b|us\b|my\b)[A-Za-z]+ (?:was|were|got|has been|had been) (?:%s)\b"
+    % _TITLE_ANSWERED,
     # ...or the narrator got them there: "I got my cousin kicked out", "the board
     # made my family repay me".
     r"\b(?:got|had|made) (?:him|her|them|my \w+) (?:%s|kicked out|repay|pay|refund|"
@@ -3570,7 +3578,7 @@ _TITLE_OUTCOME_RES = (
     r"\bcost (?:him|her|them) \$?[\d,]+",
     # ...or it took something off them, or their own people turned. Both name the
     # other side as the one who paid, so neither can pass the narrator's own loss.
-    r"\b(?:he|she|they) lost (?:his|her|their) (?:%s)\b" % _TITLE_COST_LOSSES,
+    r"\b(?:he|she|they) lost (?:his|her|their) (?:\w+\s+){0,2}(?:%s)\b" % _TITLE_COST_LOSSES,
     r"\b(?:our|his|her|their|the) family cut (?:him|her|them) off\b",
 )
 # What it cost the offender. This is the mirror of the narrator's list: the same
@@ -3582,9 +3590,14 @@ _TITLE_COST_RES = (
     r"\bI (?:was|got|have been|had been) (?:%s)\b" % _TITLE_ANSWERED,
     r"\b(?:%s) (?:me|my)\b" % _TITLE_ANSWERED,
     r"\bI got (?:kicked out|thrown out|let go)\b",
-    # What it took off them: "I lost my job", "it cost me the promotion".
-    r"\bI lost (?:my|the) (?:%s)\b" % _TITLE_COST_LOSSES,
-    r"\bcost me (?:my|the) (?:%s)\b" % _TITLE_COST_LOSSES,
+    # What it took off them: "I lost my job", "I lost my caretaker licence", "it
+    # cost me the promotion". A modifier may sit between the possessive and the
+    # loss ("my caretaker licence", "my old job"), which a live title used.
+    r"\bI lost (?:my|the) (?:\w+\s+){0,2}(?:%s)\b" % _TITLE_COST_LOSSES,
+    # A coordinated verb shares the opening "I": "I packed the bowls and lost my
+    # caretaker licence" - the cost is still the narrator's own loss.
+    r"\b(?:and|then)\s+lost (?:my|the) (?:\w+\s+){0,2}(?:%s)\b" % _TITLE_COST_LOSSES,
+    r"\bcost me (?:my|the) (?:\w+\s+){0,2}(?:%s)\b" % _TITLE_COST_LOSSES,
     r"\bcost me \$?[\d,]+\b",
     r"\bmy \w+(?: \w+)? (?:was|got) (?:revoked|suspended|cancelled|canceled|"
     r"terminated|withdrawn|taken)\b",
@@ -4041,7 +4054,12 @@ def title_audit(titles: dict, texts: dict | None = None) -> dict:
                 issues.append("it never says how it ended. The narrator's title states the "
                               "wrong and the vindication on the same line - who was made "
                               "to answer, what came back - so the listener knows the ending "
-                              "before they commit to the story.")
+                              "before they commit to the story. Add the ending in a form the "
+                              "checker can see: a verdict on them ('he was fined', 'the board "
+                              "fired her', '<name> was fined', 'they were evicted'), what it "
+                              "took off them ('it cost him his licence', 'he lost his job', "
+                              "'the family cut him off'), or what came back to you ('I got my "
+                              "deposit back', 'the court cleared me').")
             else:
                 _at = _title_first_hit(title, _TITLE_OUTCOME_RES)
                 _split = _TITLE_CLAUSE_RE.search(title)
@@ -4076,7 +4094,12 @@ def title_audit(titles: dict, texts: dict | None = None) -> dict:
                               "It has to open by naming what they did.")
             if exc is None:
                 issues.append("it carries no trace of the excuse, so it reads as a flat "
-                              "confession rather than a person defending themselves.")
+                              "confession rather than a person defending themselves. Add a "
+                              "plain excuse clause the checker can see: 'because ...', 'to "
+                              "keep ...', 'to protect ...', 'for my family', 'after he ...', "
+                              "'I had to ...', 'I needed to ...', 'I told myself ...', 'I only "
+                              "wanted ...', 'I was protecting ...', 'they made me ...', "
+                              "'anyone would have ...' or 'they deserved it'.")
             if adm is not None and exc is not None and exc < adm:
                 issues.append("the excuse arrives before the admission, so the listener "
                               "meets the defence first. The admission comes first, always.")
@@ -4194,19 +4217,30 @@ def title_prompts(texts: dict, style_card: dict | None,
               "bystander": "THE ACCOUNT OF THE ONE WHO WATCHED"}
     wanted = [k for k in _TITLE_ACCOUNTS if k in texts]
     duties = []
+    _ending_forms = ("a verdict on them ('he was fined', 'the board fired her', "
+                     "'<name> was fined', 'they were evicted'), what it took off them "
+                     "('it cost him his licence', 'he lost his job', 'the family cut him "
+                     "off'), or what came back to you ('I got my deposit back', 'the court "
+                     "cleared me')")
+    _excuse_forms = ("'because ...', 'to keep ...', 'to protect ...', 'for my family', "
+                     "'after he ...', 'I had to ...', 'I needed to ...', 'I told myself ...', "
+                     "'I only wanted ...', 'I was protecting ...', 'they made me ...', "
+                     "'anyone would have ...' or 'they deserved it'")
     if "origin" in texts:
         _ln = str(((arch or {}).get("title_note")) or "").strip()
         if _ln:
             # This shape's hook IS the disproportion, so the house duty to withhold
             # the outcome would erase the only reason to stop scrolling. Replaced,
             # not appended, so the writer is never handed both orders at once.
-            duties.append("- " + _ln)
+            duties.append("- " + _ln + " Put the ending in a form the checker can see: "
+                          + _ending_forms + ".")
         else:
             duties.append(
                 "- The narrator's title states the wrong that started it AND how it "
                 "ended, in that order: the wrong first, what it cost them last, so it "
                 "answers the offender's title line for line. Name the vindication in "
                 "plain words: who was made to answer, what came back, what it cost them. "
+                "Put the ending in a form the checker can see: " + _ending_forms + ". "
                 "A title that opens on the punishment has spent its one line before it "
                 "has said what was done. The listener is meant to know the ending before "
                 "they commit, so a title that only describes the fight is incomplete. Do "
@@ -4221,7 +4255,8 @@ def title_prompts(texts: dict, style_card: dict | None,
             "have them back - because the listener is meant to know how this ended for "
             "them too. Take the cost from what they say happened to them; never invent "
             "one. It has to read as regret for something they actually did - never as "
-            "triumph, and never as a denial.")
+            "triumph, and never as a denial. Carry the excuse as a plain clause the "
+            "checker can see: " + _excuse_forms + ".")
     if "bystander" in texts:
         duties.append(
             "- The onlooker's title is what they saw from where they stood, in a light, "
@@ -4274,7 +4309,29 @@ Reply with ONE JSON object and nothing else - no prose, no markdown fence:
     return system, user
 
 
-def title_repair_prompts(titles: dict, issues: list) -> tuple[str, str]:
+def _title_fact_note(bible) -> str:
+    """The few facts a title repair may use, so a fix never invents an ending."""
+    if not isinstance(bible, dict):
+        return ""
+    parts = []
+
+    def _add(label, value):
+        text = _title_clean(value) if isinstance(value, str) else ""
+        if text:
+            parts.append("%s: %s" % (label, text[:400]))
+
+    _add("the wrong", bible.get("the_injustice"))
+    _add("how it ended", bible.get("vindication"))
+    _add("what the offender was hiding", bible.get("villains_secret"))
+    for key, label in (("narrator", "the narrator"), ("villain", "the person who did it")):
+        node = bible.get(key)
+        if isinstance(node, dict):
+            _add(label, node.get("name"))
+    return "\n".join(parts)
+
+
+def title_repair_prompts(titles: dict, issues: list,
+                         facts: str = "") -> tuple[str, str]:
     system = ("You are a headline editor for a spoken first-person story channel. You fix "
               "exactly the problems you are given and change nothing else. Every title "
               "must stay a single sentence, first person, under 72 characters and 15 "
@@ -4285,12 +4342,23 @@ def title_repair_prompts(titles: dict, issues: list) -> tuple[str, str]:
               "says a title opens flat as a spoken line, rewrite its opening words so "
               "the concrete wrong - who did it and what they did, with the number, the "
               "price or the name - lands first, keep whatever the title already earns, "
-              "and keep every duty the line already met.")
+              "and keep every duty the line already met. "
+              "For the narrator's ending, use a form the checker can see: a verdict on "
+              "them ('he was fined', 'the board fired her', '<name> was fined', 'they "
+              "were evicted'), what it took off them ('it cost him his licence', 'he lost "
+              "his job', 'the family cut him off'), or what came back to you ('I got my "
+              "deposit back', 'the court cleared me'). For the villain's excuse, add a "
+              "plain clause: 'because ...', 'to keep ...', 'to protect ...', 'for my "
+              "family', 'after he ...', 'I had to ...', 'I needed to ...', 'I told myself "
+              "...', 'I only wanted ...', 'I was protecting ...', 'they made me ...', "
+              "'anyone would have ...' or 'they deserved it'.")
     lines = []
     for account, title in titles.items():
         if account in _TITLE_ACCOUNTS:
             lines.append("%s -> \"%s\"" % (account, title))
     user = ("The three titles and the account each belongs to:\n" + "\n".join(lines)
+            + (("\n\nWhat the family's record says (use only facts from the titles "
+                "and this record):\n" + facts) if facts else "")
             + "\n\nFix ONLY these problems:\n"
             + "\n".join("- " + i for i in issues)
             + "\n\nReply with ONE JSON object and nothing else:\n"
@@ -4304,13 +4372,14 @@ def title_pass(gen, texts: dict, style_card: dict | None = None,
                verbose: bool = True, onlookers: int = 0,
                arch: dict | None = None,
                bible: dict | None = None) -> tuple[dict, dict, dict]:
-    """Write the titles and correct them once against the audit.
+    """Write the titles and correct them against the audit, up to TITLE_REPAIR_ATTEMPTS.
 
     The pass corrects the rules and the spoken opener in the same call: a title that
-    meets every rule and still opens flat is bought one rewrite, and the rewrite is
-    kept only if it improves on the draft.
+    meets every rule and still opens flat is bought a rewrite, and the rewrite is
+    kept only if it improves on the best draft so far. When a repair fixes only part
+    of the list, the next call is given what is still wrong.
 
-    Returns (titles, audit, info). A rejected rewrite keeps the first draft rather
+    Returns (titles, audit, info). A rejected rewrite keeps the earlier draft rather
     than the attempted fix, same contract as the other repair passes here.
     """
     sys_p, usr_p = title_prompts(texts, style_card, onlookers, arch=arch)
@@ -4336,40 +4405,79 @@ def title_pass(gen, texts: dict, style_card: dict | None = None,
         info["reason"] = "audit clean - no repair needed"
         return titles, audit, info
 
-    sys_r, usr_r = title_repair_prompts(titles, info["issues"])
-    try:
-        fixed = title_texts(gen.chat_json(sys_r, usr_r, tag="titles:repair"))
-    except Exception as exc:
-        info["reason"] = "repair call failed: %s" % type(exc).__name__
-        return titles, audit, info
-    fixed = {k: v for k, v in fixed.items() if k in titles}
-    after = _titles_audited(fixed, texts, bible)
-    n_after = title_shortfall(after)
-    h_after = title_hook_shortfall(after)
-    info["violations_after"] = n_after
-    info["hook_after"] = h_after
-    if len(fixed) < len(titles):
-        info["reason"] = "rewrite dropped an account"
-    elif (n_after, h_after) >= (info["violations_before"], info["hook_before"]):
-        # Rules first, openers second: the rewrite is kept when it starts fewer titles
-        # on the rules, or holds them and lands more openers. Nothing else is a gain.
-        info["reason"] = ("rewrite did not improve on the first draft "
-                          "(problems %d -> %d, flat openers %d -> %d)"
-                          % (info["violations_before"], n_after,
-                             info["hook_before"], h_after))
-    else:
-        info.update({"applied": True,
-                     "fixed": info["violations_before"] - n_after,
-                     "hook_fixed": max(0, info["hook_before"] - h_after)})
+    # Up to TITLE_REPAIR_ATTEMPTS repair calls. The first call often fixes only part
+    # of the list (measured: 5 problems -> 3), so each retry is given what is STILL
+    # wrong and works from the best set so far. A rewrite is adopted only when it
+    # improves the pair (rule problems, flat openers); otherwise the earlier draft
+    # stays, same contract as the other repair passes.
+    facts = _title_fact_note(bible)
+    best_titles, best_audit = titles, audit
+    best_key = (info["violations_before"], info["hook_before"])
+    last_reason = ""
+    clean = False
+    calls = 0
+    for attempt in range(1, TITLE_REPAIR_ATTEMPTS + 1):
+        cur_issues = (title_issues(best_audit)
+                      + _title_truth_lines(best_audit.get("truth"))
+                      + title_hook_issues(best_audit))
+        if not cur_issues:
+            clean = True
+            break
+        sys_r, usr_r = title_repair_prompts(best_titles, cur_issues, facts)
+        try:
+            fixed = title_texts(gen.chat_json(sys_r, usr_r, tag="titles:repair"))
+        except Exception as exc:
+            last_reason = "repair call failed: %s" % type(exc).__name__
+            break
+        calls = attempt
+        fixed = {k: v for k, v in fixed.items() if k in best_titles}
+        if len(fixed) < len(best_titles):
+            last_reason = "rewrite dropped an account"
+            break
+        after = _titles_audited(fixed, texts, bible)
+        n_after = title_shortfall(after)
+        h_after = title_hook_shortfall(after)
+        if (n_after, h_after) < best_key:
+            best_titles, best_audit = fixed, after
+            best_key = (n_after, h_after)
+            info.update({"applied": True,
+                         "fixed": info["violations_before"] - n_after,
+                         "hook_fixed": max(0, info["hook_before"] - h_after)})
+            if verbose:
+                print("      \U0001f9f9 titles repair %d/%d: problems %d -> %d, flat "
+                      "openers %d -> %d"
+                      % (attempt, TITLE_REPAIR_ATTEMPTS, info["violations_before"],
+                         n_after, info["hook_before"], h_after))
+            if n_after == 0 and h_after == 0:
+                clean = True
+                last_reason = ""
+                break
+            last_reason = ("%d problem(s) left after repair" % n_after)
+        else:
+            last_reason = ("rewrite did not improve on the draft "
+                           "(problems %d -> %d, flat openers %d -> %d)"
+                           % (best_key[0], n_after, best_key[1], h_after))
+            break
+    n_final = title_shortfall(best_audit)
+    h_final = title_hook_shortfall(best_audit)
+    info["violations_after"] = n_final
+    info["hook_after"] = h_final
+    info["repair_calls"] = calls
+    if not info.get("applied"):
+        info["reason"] = last_reason or (
+            "rewrite did not improve on the first draft "
+            "(problems %d -> %d, flat openers %d -> %d)"
+            % (info["violations_before"], n_final, info["hook_before"], h_final))
         if verbose:
-            print("      \U0001f9f9 titles repair: problems %d -> %d, flat openers "
-                  "%d -> %d" % (info["violations_before"], n_after,
-                                info["hook_before"], h_after))
-        return fixed, after, info
-    if verbose:
-        print("      \u21bb title repair rejected (%s) - keeping the first draft"
-              % info["reason"])
-    return titles, audit, info
+            print("      \u21bb title repair rejected (%s) - keeping the first draft"
+                  % info["reason"])
+        return titles, audit, info
+    if not clean:
+        info["reason"] = ("title repair stopped after %d call(s) with %d problem(s) "
+                          "left" % (calls, n_final))
+    elif verbose and calls == 0:
+        print("      titles repair not needed - the earlier fix is clean")
+    return best_titles, best_audit, info
 
 
 def arch_for_folder(folder) -> dict | None:
@@ -4461,8 +4569,17 @@ def retitle_family(gen, folder, style_card: dict | None = None,
                           % folder)
         return {}, {}, info
     onlookers = folder_onlookers(folder)
+    bible = None
+    bp = folder / "bible.json"
+    if bp.exists():
+        try:
+            bible = json.loads(bp.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            bible = None
     titles, audit, run_info = title_pass(gen, texts, style_card, verbose,
-                                         onlookers=onlookers, arch=arch_for_folder(folder))
+                                         onlookers=onlookers,
+                                         arch=arch_for_folder(folder),
+                                         bible=bible if isinstance(bible, dict) else None)
     info.update(run_info)
     tpath = folder / "titles.json"
     existing = read_title_file(tpath)
@@ -15311,6 +15428,27 @@ def selftest() -> int:
                       for p in _TITLE_OUTCOME_RES))
     check("titles: lost trust counts as what it cost them",
           any(re.search(p, "and nobody trusts me now", re.I) for p in _TITLE_COST_RES))
+    # Regression: the first CI-forged family failed the narrator on "Victor was
+    # fined $2,500" (a named subject, not a pronoun) and the villain on "I packed
+    # the bowls and lost my caretaker license" (coordinated verb, modified loss).
+    _ci_texts = {"origin": "I had bowls. Victor took them. Victor was fined $2,500.",
+                 "villain": "I packed the bowls. I lost my caretaker license.",
+                 "bystander": "I watched Victor lock the bowls away."}
+    _ci_titles = {"origin": "I lost Bruno\u2019s bowls, relinquished them, and Victor "
+                            "was fined $2,500",
+                  "villain": "I packed the bowls because I had to, and lost my caretaker "
+                             "license",
+                  "bystander": "I watched Victor lock the bowls away while Maya delivered "
+                               "packages"}
+    _t_ci = title_audit(_ci_titles, _ci_texts)
+    check("titles: a named subject who answered counts as the ending",
+          _t_ci["origin"]["ok"] is True, str(_t_ci["origin"]))
+    check("titles: a coordinated loss with a modifier counts as the cost",
+          _t_ci["villain"]["ok"] is True and _t_ci["villain"]["cost"] is True,
+          str(_t_ci["villain"]))
+    check("titles: teeth - the narrator's own firing is still not an ending",
+          not any(re.search(p, "I was fired over a rota mistake", re.I)
+                  for p in _TITLE_OUTCOME_RES))
 
     _one = {"origin": "The regulator ordered the builder to fund the repair and pay me "
                       "$2,500."}
@@ -15532,6 +15670,10 @@ def selftest() -> int:
           "Never label the account" in _t_words)
     check("titles: the writer is told the prompt text is not to be reused",
           "never reuse or paraphrase any wording from these instructions" in _t_words)
+    check("titles: the writer is given ending forms the checker can see",
+          "Put the ending in a form the checker can see" in _t_words)
+    check("titles: the writer is given excuse clauses the checker can see",
+          "Carry the excuse as a plain clause the checker can see" in _t_words)
     _t_body = title_prompts({"origin": "ORIGIN BODY"}, None)
     check("titles: an account with no POV asks only for the narrator's title",
           "Write the 1 title(s)" in _t_body[1] and "villain" not in _t_body[1])
@@ -15548,6 +15690,47 @@ def selftest() -> int:
           and "titles:repair" in _t_stub.seen_tags, str(_t_ti))
     check("titles: a landing opener is not sent to the repair call",
           title_hook_issues(_t_loud_hook) == [], str(title_hook_issues(_t_loud_hook)))
+
+    class _StepRepairStub(_StubGenerator):
+        """First repair fixes only the narrator; the second fixes the villain."""
+
+        def __init__(self):
+            super().__init__("x")
+            self.repairs = 0
+
+        def chat(self, system, user, **kw):
+            if "title card for a faceless" in system:
+                self.seen_tags.append(kw.get("tag", ""))
+                return ('{"origin": {"title": "I packed his bowls and he got what he '
+                        'deserved"}, "villain": {"title": "I packed the bowls and lost '
+                        'my caretaker license"}, "bystander": {"title": "I watched '
+                        'Victor lock the bowls away while Maya delivered packages"}}')
+            if "headline editor" in system:
+                self.seen_tags.append(kw.get("tag", ""))
+                self.repairs += 1
+                if self.repairs == 1:
+                    return ('{"origin": {"title": "I lost Bruno\u2019s bowls, and Victor '
+                            'was fined $2,500"}, "villain": {"title": "I packed the '
+                            'bowls and lost my caretaker license"}, "bystander": '
+                            '{"title": "I watched Victor lock the bowls away while Maya '
+                            'delivered packages"}}')
+                return ('{"origin": {"title": "I lost Bruno\u2019s bowls, and Victor '
+                        'was fined $2,500"}, "villain": {"title": "I packed the bowls '
+                        'because I had to, and lost my caretaker license"}, '
+                        '"bystander": {"title": "I watched Victor lock the bowls away '
+                        'while Maya delivered packages"}}')
+            return super().chat(system, user, **kw)
+
+    _step = _StepRepairStub()
+    _step_titles, _step_audit, _step_info = title_pass(_step, _ci_texts, None,
+                                                       verbose=False)
+    check("titles: a partial repair is kept and the next repair fixes what is left",
+          _step.repairs == 2 and _step_info.get("applied") is True
+          and _step_info.get("violations_after") == 0 and _step_audit["ok"] is True,
+          str(_step_info))
+    check("titles: the repair brief carries the family's own facts",
+          "What the family's record says" in title_repair_prompts(
+              {"origin": "a"}, ["x"], "how it ended: the board fined him")[1])
 
     # The opener is scored as the render speaks it: the title, then the account's own
     # first words. Measured on the title alone, a short flat title is refused even when
