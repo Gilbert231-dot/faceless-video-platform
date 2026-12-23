@@ -49,7 +49,8 @@
     "rant_confession_revenge|a corner shop that runs on one till|a regular who knows every staff member by name|the mother-in-law who rewrote the guest list|switched the router off mid-game and would not say sorry|a seat at the table",
     "bureaucratic_wall|a university admissions office|a carer on a fixed income|the department that took over the case in April|closed the account while a payment was clearing|the child's school place",
     "rant_confession_revenge|a block of flats with one working lift|a new parent running on three hours of sleep|the uncle who laughed through the toast|ate the last slice and left the empty box in the fridge|the last slice",
-    "bureaucratic_wall|a benefits office with one working window|a disabled tenant in a first-floor flat|the council's contractor's subcontractor|put the wrong date on the refusal and would not amend it|a winter without heating"
+    "bureaucratic_wall|a benefits office with one working window|a disabled tenant in a first-floor flat|the council's contractor's subcontractor|put the wrong date on the refusal and would not amend it|a winter without heating",
+    "family_betrayal_pet|the family house at Christmas, four weeks after|a carer whose only company was the dog|the father who would not move the wedding|bagged his bowls and bed before the narrator got home|one day to be left alone"
   ],
   "used_names": [
     "Aiden Cruz",
@@ -159,7 +160,8 @@
     "Mira Santos",
     "Mira Singh",
     "Tom Whitaker",
-    "Nina Brooks"
+    "Nina Brooks",
+    "Victor Patel"
   ],
   "archetype_counts": {
     "boss_humiliation": 5,
@@ -167,7 +169,7 @@
     "parental_favouritism": 8,
     "infidelity_exposure": 6,
     "bureaucratic_wall": 6,
-    "family_betrayal_pet": 4,
+    "family_betrayal_pet": 5,
     "corporate_injustice": 6,
     "petty_domestic": 4,
     "rant_confession_revenge": 5
@@ -462,15 +464,6 @@
       "stock_phrases": 0
     },
     {
-      "at": "2026-09-19T19:01:45+00:00",
-      "archetype": "infidelity_exposure",
-      "premise": "Betrayal exposed at the moment it costs the betrayer most — a widow running the family business at a taxi rank, up against the contractor who was overpaid: framed for a mistake they reported (at stake: a medical bill they cannot absorb; won by a cost that came back to the right person).",
-      "out": "D:\\Desktop\\faceless_project\\forge_ab\\proof\\20260919-190145-infidelity_exposure-a-taxi-rank",
-      "overall": 8,
-      "publishable": true,
-      "stock_phrases": 0
-    },
-    {
       "at": "2026-09-23T06:30:42+00:00",
       "archetype": "corporate_injustice",
       "premise": "Corporate injustice -> vindicated exit — a night-shift supervisor at a church community, up against a business partner: evicted on a technicality they were never told about (at stake: their right to stay in the country; won by a cost that came back to the right person).",
@@ -516,33 +509,6 @@
       "stock_phrases": 0
     },
     {
-      "at": "2026-09-24T09:51:19+00:00",
-      "archetype": "petty_domestic",
-      "premise": "Small household grievance -> pettiness out of all proportion, told calmly -> the other person ends up out — the only name on the lease at a flat shared with two cousins who both work nights, up against the brother's girlfriend who moved in temporarily: floods the bathroom floor every single morning (at stake: a clean glass nobody else has used; won by a spreadsheet is kept of every time it happened, colour-coded by day).",
-      "out": "D:\\Desktop\\faceless_project\\forge_ab\\_scratch\\resume_scrub_test",
-      "overall": 8,
-      "publishable": false,
-      "stock_phrases": 0
-    },
-    {
-      "at": "2026-09-24T09:51:19+00:00",
-      "archetype": "petty_domestic",
-      "premise": "Small household grievance -> pettiness out of all proportion, told calmly -> the other person ends up out — the only name on the lease at a flat shared with two cousins who both work nights, up against the brother's girlfriend who moved in temporarily: floods the bathroom floor every single morning (at stake: a clean glass nobody else has used; won by a spreadsheet is kept of every time it happened, colour-coded by day).",
-      "out": "D:\\Desktop\\faceless_project\\forge_ab\\_scratch\\resume_scrub_test",
-      "overall": 8,
-      "publishable": false,
-      "stock_phrases": 0
-    },
-    {
-      "at": "2026-09-24T11:37:44+00:00",
-      "archetype": "petty_domestic",
-      "premise": "Small household grievance -> pettiness out of all proportion, told calmly -> the other person ends up out — a freelancer working from the kitchen table at the family house, now that both parents work away, up against the sibling who still has a key and uses it: locks the bathroom door through the narrator's alarm (at stake: the last of the milk; won by the one who laughed at the spreadsheet asks for a copy of it, months later).",
-      "out": "D:\\Desktop\\faceless_project\\faceless-video-platform\\forge_samples\\20260924-113744-petty_domestic-the-family-house-now-that-both-parents-work-away",
-      "overall": 8,
-      "publishable": false,
-      "stock_phrases": 0
-    },
-    {
       "at": "2026-10-20T21:17:51+00:00",
       "archetype": "rant_confession_revenge",
       "premise": "Microscopic trigger -> the narrator confesses a months-long, life-wrecking, absurdly disproportionate payback -> flat smug mic-drop — a 22-year-old on their first job at a wedding the family has argued about for a year, up against the uncle who laughed through the toast: put the narrator at the far end of the table (at stake: one Sunday where nobody would be angry; won by an inheritance the villain loses when a missing signature surfaces).",
@@ -567,15 +533,6 @@
       "out": "D:\\Desktop\\faceless_project\\faceless-video-platform\\forge_samples\\20261020-211751-rant_confession_revenge-a-wedding-the-family-has-argued-about-for-a-year",
       "overall": 8,
       "publishable": true,
-      "stock_phrases": 0
-    },
-    {
-      "at": "2026-10-20T21:17:51+00:00",
-      "archetype": "rant_confession_revenge",
-      "premise": "Microscopic trigger -> the narrator confesses a months-long, life-wrecking, absurdly disproportionate payback -> flat smug mic-drop — a 22-year-old on their first job at a wedding the family has argued about for a year, up against the uncle who laughed through the toast: put the narrator at the far end of the table (at stake: one Sunday where nobody would be angry; won by an inheritance the villain loses when a missing signature surfaces).",
-      "out": "D:\\Desktop\\faceless_project\\faceless-video-platform\\forge_samples\\20261020-211751-rant_confession_revenge-a-wedding-the-family-has-argued-about-for-a-year",
-      "overall": 8,
-      "publishable": false,
       "stock_phrases": 0
     },
     {
@@ -705,84 +662,12 @@
       "stock_phrases": 0
     },
     {
-      "at": "2026-11-12T02:13:12+00:00",
-      "archetype": "boss_humiliation",
-      "premise": "Humiliated over something trivial -> the narrator is proved right — the one who trained the new supervisor at a hotel front desk at check-in, up against the owner's daughter who runs the floor: called out for a missed delivery the driver marked as refused (at stake: the overtime that pays the rent; won by the badge record showing who was on the floor).",
-      "out": "D:\\Desktop\\faceless_project\\faceless-video-platform\\forge_samples_wheels\\20261112-021312-boss_humiliation-a-hotel-front-desk-at-check-in",
-      "overall": 8,
-      "publishable": true,
-      "stock_phrases": 0
-    },
-    {
-      "at": "2026-11-09T03:31:50+00:00",
-      "archetype": "corporate_injustice",
-      "premise": "Corporate injustice -> vindicated exit — a manager on a handshake and a rolling contract at a solicitor's office above a bank, up against the managing director's nephew: blamed for a delivery the driver logged under someone else's name (at stake: the promise of the shop when the owner retired; won by a former apprentice who now runs a depot and has one vacancy).",
-      "out": "D:\\Desktop\\faceless_project\\faceless-video-platform\\forge_samples_wheels\\20261109-033150-corporate_injustice-a-solicitor-s-office-above-a-bank",
-      "overall": 8,
-      "publishable": false,
-      "stock_phrases": 0
-    },
-    {
-      "at": "2026-11-10T10:28:43+00:00",
-      "archetype": "infidelity_exposure",
-      "premise": "Betrayal exposed at the moment it costs the betrayer most — the one who looks after the other's mother at a gym where they both train, up against the husband whose mother thinks he is at work: brought the other person to the narrator's own birthday (at stake: their mother's opinion of them; won by the carol service, where the reading is done in pairs).",
-      "out": "D:\\Desktop\\faceless_project\\faceless-video-platform\\forge_samples_wheels\\20261110-102843-infidelity_exposure-a-gym-where-they-both-train",
-      "overall": 8,
-      "publishable": false,
-      "stock_phrases": 0
-    },
-    {
-      "at": "2026-11-09T22:17:40+00:00",
-      "archetype": "neighbour_theft",
-      "premise": "Neighbour steals what the narrator pays for -> exposed by evidence — a landlord with six flats and one water bill at a park of static caravans with one meter, up against the neighbour who works for the water company: diverted a drain so the narrator's garden floods (at stake: the tenancy that renews in April; won by the utility's engineer, who reads the meter and says it out loud).",
-      "out": "D:\\Desktop\\faceless_project\\faceless-video-platform\\forge_samples_wheels\\20261109-221740-neighbour_theft-a-park-of-static-caravans-with-one-meter",
-      "overall": 8,
-      "publishable": false,
-      "stock_phrases": 0
-    },
-    {
-      "at": "2026-11-09T22:00:00+00:00",
-      "archetype": "family_betrayal_pet",
-      "premise": "Family betrays the one thing the narrator loves — the one who walked him twice a day for eleven years at a shared garden with next door's dogs on the other side of the fence, up against the sibling who gave his bed to a neighbour's puppy: had him put down during a shift and did not ring (at stake: a Sunday without a comment about it; won by the father has to tell the guests why the narrator is not there).",
-      "out": "D:\\Desktop\\faceless_project\\faceless-video-platform\\forge_samples_wheels\\20261109-220000-family_betrayal_pet-a-shared-garden-with-next-door-s-dogs-on-the-other-side-of-t",
-      "overall": 9,
-      "publishable": false,
-      "stock_phrases": 0
-    },
-    {
-      "at": "2026-11-10T09:45:59+00:00",
-      "archetype": "parental_favouritism",
-      "premise": "Parental favouritism -> the overlooked child stops paying — the one who came back from the city to hold it together at a christening the narrator arranged, up against the brother-in-law who has opinions about how it should all be done: got a phone call at work to go and collect the favourite's car (at stake: a thank-you that is not followed by a request; won by the favourite is asked to explain the arrangement to the family and cannot).",
-      "out": "D:\\Desktop\\faceless_project\\faceless-video-platform\\forge_samples_wheels\\20261110-094559-parental_favouritism-a-christening-the-narrator-arranged",
-      "overall": 8,
-      "publishable": false,
-      "stock_phrases": 0
-    },
-    {
       "at": "2026-11-13T01:49:41+00:00",
       "archetype": "petty_domestic",
       "premise": "Small household grievance -> pettiness out of all proportion, told calmly -> the other person ends up out — the one who cooks for everyone at a small flat with a balcony nobody else uses, up against a cousin who uses the spare room as a storage unit: puts washing on the narrator's drying rack and leaves it there (at stake: one quiet evening; won by the tenancy is in the narrator's name, so the flatmate is served notice and moves out).",
       "out": "D:\\Desktop\\faceless_project\\faceless-video-platform\\forge_samples_wheels\\20261113-014941-petty_domestic-a-small-flat-with-a-balcony-nobody-else-uses",
       "overall": 9,
       "publishable": true,
-      "stock_phrases": 0
-    },
-    {
-      "at": "2026-11-13T02:14:38+00:00",
-      "archetype": "rant_confession_revenge",
-      "premise": "Microscopic trigger -> the narrator confesses a months-long, life-wrecking, absurdly disproportionate payback -> flat smug mic-drop — a regular who knows every staff member by name at a corner shop that runs on one till, up against the mother-in-law who rewrote the guest list: switched the router off mid-game and would not say sorry (at stake: a seat at the table; won by a licence review the villain never bothered to renew).",
-      "out": "D:\\Desktop\\faceless_project\\faceless-video-platform\\forge_samples_wheels\\20261113-021438-rant_confession_revenge-a-corner-shop-that-runs-on-one-till",
-      "overall": 7,
-      "publishable": false,
-      "stock_phrases": 0
-    },
-    {
-      "at": "2026-11-13T02:14:38+00:00",
-      "archetype": "rant_confession_revenge",
-      "premise": "Microscopic trigger -> the narrator confesses a months-long, life-wrecking, absurdly disproportionate payback -> flat smug mic-drop — a regular who knows every staff member by name at a corner shop that runs on one till, up against the mother-in-law who rewrote the guest list: switched the router off mid-game and would not say sorry (at stake: a seat at the table; won by a licence review the villain never bothered to renew).",
-      "out": "D:\\Desktop\\faceless_project\\faceless-video-platform\\forge_samples_wheels\\20261113-021438-rant_confession_revenge-a-corner-shop-that-runs-on-one-till",
-      "overall": 7,
-      "publishable": false,
       "stock_phrases": 0
     },
     {
@@ -808,6 +693,15 @@
       "archetype": "bureaucratic_wall",
       "premise": "Faceless institution says no -> the narrator makes it their problem — a disabled tenant in a first-floor flat at a benefits office with one working window, up against the council's contractor's subcontractor: put the wrong date on the refusal and would not amend it (at stake: a winter without heating; won by a subject access request that produces the missing document).",
       "out": "D:\\Desktop\\faceless_project\\faceless-video-platform\\forge_samples_wheels\\20261222-234725-bureaucratic_wall-a-benefits-office-with-one-working-window",
+      "overall": 8,
+      "publishable": false,
+      "stock_phrases": 0
+    },
+    {
+      "at": "2026-12-23T08:28:00+00:00",
+      "archetype": "family_betrayal_pet",
+      "premise": "Family betrays the one thing the narrator loves — a carer whose only company was the dog at the family house at Christmas, four weeks after, up against the father who would not move the wedding: bagged his bowls and bed before the narrator got home (at stake: one day to be left alone; won by the aunt has to admit who told the family first).",
+      "out": "/home/runner/work/faceless-video-platform/faceless-video-platform/forge_samples_wheels/20261223-082800-family_betrayal_pet-the-family-house-at-christmas-four-weeks-after",
       "overall": 8,
       "publishable": false,
       "stock_phrases": 0
@@ -852,7 +746,8 @@
       "a corner shop that runs on one till": 1,
       "a university admissions office": 1,
       "a block of flats with one working lift": 1,
-      "a benefits office with one working window": 1
+      "a benefits office with one working window": 1,
+      "the family house at Christmas, four weeks after": 1
     },
     "narrator_role": {
       "a single parent of two": 2,
@@ -888,7 +783,8 @@
       "a regular who knows every staff member by name": 1,
       "a carer on a fixed income": 1,
       "a new parent running on three hours of sleep": 1,
-      "a disabled tenant in a first-floor flat": 1
+      "a disabled tenant in a first-floor flat": 1,
+      "a carer whose only company was the dog": 1
     },
     "injustice": {
       "evicted on a technicality they were never told about": 3,
@@ -921,7 +817,8 @@
       "switched the router off mid-game and would not say sorry": 1,
       "closed the account while a payment was clearing": 1,
       "ate the last slice and left the empty box in the fridge": 1,
-      "put the wrong date on the refusal and would not amend it": 1
+      "put the wrong date on the refusal and would not amend it": 1,
+      "bagged his bowls and bed before the narrator got home": 1
     },
     "stakes": {
       "the only income in the household": 3,
@@ -954,7 +851,8 @@
       "a seat at the table": 1,
       "the child's school place": 1,
       "the last slice": 1,
-      "a winter without heating": 1
+      "a winter without heating": 1,
+      "one day to be left alone": 1
     }
   },
   "used_closing_questions": [
@@ -1001,6 +899,12 @@
     "Do you think I should have taken the public route, or was it too risky to expose the department that way?",
     "Do you think the system should let us flag a pending payment before it auto‑closes an account?",
     "Did I do the right thing by taking it public, even though it cost Tom his contract and left my landlord with a permanent note on my tenancy?",
-    "What do you think?"
+    "What do you think?",
+    "What would you have done if someone stole your pet’s things and blamed you in front of the whole family?",
+    "So, you think we should have spoken up that night, even if it meant rocking the wedding prep?",
+    "How would you respond if a trusted coworker blamed you for a pet’s disappearance during a family celebration?",
+    "Do you think staying silent ever protects anyone in a moment like that?",
+    "What would you do if you discovered a coworker had hidden evidence that could save an innocent animal?",
+    "What would have happened if I had spoken up that night?"
   ]
 }
