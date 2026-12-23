@@ -387,6 +387,40 @@ def gate_wiring():
     return problems
 
 
+# A minimal stand-in for the local corpus. A CI checkout has no forge_samples/
+# (it is gitignored on purpose), but the gate self-test drives entry points that
+# list that folder and one that copies this exact fixture name. The files carry no
+# copied or paraphrased sentences between accounts, so the two offline counts read
+# zero on them.
+MIN_CORPUS_NAME = ("20261020-211751-rant_confession_revenge-"
+                   "a-wedding-the-family-has-argued-about-for-a-year")
+MIN_CORPUS = {
+    "origin.md": (
+        "The bakery on Elm Street opened at seven that Tuesday morning. "
+        "I waited outside with my envelope of receipts. "
+        "Nobody answered the locked door for forty minutes.\n"),
+    "villain_pov.md": (
+        "I unlocked the side entrance and switched on the ovens at seven. "
+        "The envelope on the counter belonged to the auditor. "
+        "I signed for it in the ledger.\n"),
+    "bystander_pov.md": (
+        "From the bus stop across the road, the shutters stayed down. "
+        "The delivery van arrived and parked on the yellow line. "
+        "A man in a grey coat waved the driver away.\n"),
+    "family.json": json.dumps({"archetype": "rant_confession_revenge"},
+                              indent=2) + "\n",
+    "bible.json": "{}\n",
+}
+
+
+def _write_min_corpus(samples):
+    folder = os.path.join(samples, MIN_CORPUS_NAME)
+    os.makedirs(folder, exist_ok=True)
+    for name, body in MIN_CORPUS.items():
+        with io.open(os.path.join(folder, name), "w", encoding="utf-8") as fh:
+            fh.write(body)
+
+
 def scratch_tree():
     """A throwaway copy of the code and the corpus the checks need. Caller deletes."""
     base = tempfile.mkdtemp(prefix="forge_gate_selftest_")
@@ -396,6 +430,8 @@ def scratch_tree():
             shutil.copy2(src, os.path.join(base, name))
     if os.path.isdir(SAMPLES):
         shutil.copytree(SAMPLES, os.path.join(base, "forge_samples"))
+    else:
+        _write_min_corpus(os.path.join(base, "forge_samples"))
     with io.open(os.path.join(base, "_gate_runner.py"), "w", encoding="utf-8") as fh:
         fh.write(RUNNER)
     return base

@@ -49,9 +49,14 @@ jobs:
         uses: actions/checkout@v5
 
       - name: Set up Python
+        # 3.14 matches the interpreter the gate stamp (verify_gate_stamp.json) was
+        # recorded with. The stamp hashes the gate's syntax tree, whose dump changes
+        # between Python minors, so a different minor re-runs the 4-minute gate
+        # self-test on every run. Any minor still works: the self-test now builds a
+        # small fixture when forge_samples/ is absent.
         uses: actions/setup-python@v5
         with:
-          python-version: '3.12'
+          python-version: '3.14'
 
       - name: Install the model client
         run: pip install --quiet openai
